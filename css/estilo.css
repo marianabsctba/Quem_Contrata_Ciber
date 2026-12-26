@@ -79,3 +79,4 @@ summary { cursor: pointer; font-weight: 600; }
   .abrir { justify-self: start; }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+.lista .data { display: block; margin-top: 2px; }

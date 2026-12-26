@@ -6,6 +6,7 @@ Empresas de cibersegurança e fabricantes que contratam no Brasil, com o link of
 
 - `dados/empresas.json` é a lista, feita à mão a partir do site oficial de cada empresa.
 - `robo/atualizar.js` roda todo dia no GitHub Actions. Ele confere os links e lê as vagas das empresas que usam plataforma com lista pública: Gupy, InHire, Sólides, Greenhouse, Lever, Ashby, SmartRecruiters, Workday, Oracle, Recruitee, Breezy, Workable, BambooHR e Quickin.
+- `robo/datas.js` lê a data de publicação e a de atualização de cada vaga, como a fonte informa. Quem só informa a publicação fica só com ela.
 - `robo/mercado.js` procura vagas de ciber em qualquer empresa, nas buscas públicas da Gupy e do Sólides e nas contas do InHire listadas em `dados/inhire.json`.
 - `dados/vagas.json` é o resultado. Se uma leitura falha, fica a última que deu certo, com a data dela.
 - A página é estática, sem rastreio e sem servidor.

@@ -4,6 +4,7 @@ const fs = require('node:fs'), path = require('node:path');
 const { esperar, buscar, emFila } = require('./rede');
 const { leitores } = require('./plataformas');
 const { fontes } = require('./mercado');
+const { dia, datasDe, completarDatas } = require('./datas');
 const { ehEntrada, noBrasil, naAmericaLatina, ehCiber, ehBanco, paginaInexistente } = require('./filtros');
 
 const PASTA = path.join(__dirname, '..', 'dados'), SAIDA = path.join(PASTA, 'vagas.json');
@@ -39,7 +40,7 @@ function escolher(vagas, empresa) {
     if (latina) s.latam = true;
     if (ehBanco(titulo)) s.banco = true;
     else if (ehEntrada(titulo)) s.entrada = true;
-    saida.push(s);
+    saida.push(Object.assign(s, datasDe(v, dia(Date.now()))));
   }
   return saida.sort((a, b) => a.titulo.localeCompare(b.titulo, 'pt-BR') || a.url.localeCompare(b.url));
 }
@@ -102,6 +103,10 @@ async function principal() {
       else if (!cheio) await esperar(1500);
     }),
   ]);
+  const juntas = (lista, geral) => [...Object.values(lista), ...Object.values(geral || {})].flatMap((x) => x.vagas || []);
+  const abertas = juntas(depois, mercado);
+  await completarDatas(abertas, new Map(juntas(antes, salvo.mercado).map((v) => [v.url, v])), dia(Date.now()));
+  console.log(`datas ${abertas.filter((v) => v.publicada || v.antes).length}/${abertas.length}`);
   const todas = Object.values(depois), rapidas = empresas.filter((e) => e.plataforma && !devagar(e));
   const lidas = rapidas.filter((e) => depois[e.id]?.lido === hoje).length, comLeitura = rapidas.length;
   console.log(`links ok ${todas.filter((x) => x.link === 'ok').length}/${empresas.length}; leituras ${lidas}/${comLeitura}; vagas ${todas.reduce((s, x) => s + (x.vagas?.length || 0), 0)}`);

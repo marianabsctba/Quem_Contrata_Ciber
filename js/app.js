@@ -43,13 +43,19 @@
     return partes.join(' · ') || 'Brasil';
   }
 
+  /* Nem toda fonte diz quando a vaga foi atualizada. Sem isso, vale só a data de publicação. */
+  function quando(v) {
+    if (v.publicada) return `Publicada em ${data(v.publicada)}${v.atualizada ? ` · atualizada em ${data(v.atualizada)}` : ''}`;
+    return v.antes ? `Publicada antes de ${data(v.antes)}` : 'Data não informada';
+  }
+
   function itemVaga(v) {
     const li = criar('li'), texto = criar('div');
     texto.append(criar('strong', '', v.titulo));
     const linha = criar('span', 'linha');
     linha.append(criar('span', 'quem', v.empresa.nome), ` · ${lugar(v)}`);
     if (v.banco) linha.append(' · Banco de talentos');
-    texto.append(linha);
+    texto.append(linha, criar('span', 'linha data', quando(v)));
     li.append(texto, link(v.url, 'Ver vaga', v.titulo));
     return li;
   }

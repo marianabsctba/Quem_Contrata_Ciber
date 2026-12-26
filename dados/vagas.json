@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-26T15:01:15.963Z",
+ "atualizado": "2026-12-26T17:40:09.309Z",
  "empresas": {
   "ogasec": {
    "link": "ok",
@@ -13,7 +13,7 @@
    "conferido": "2026-12-26"
   },
   "hackone": {
-   "link": "bloqueia-robo",
+   "link": "ok",
    "conferido": "2026-12-26"
   },
   "solyd": {
@@ -21,50 +21,64 @@
    "conferido": "2026-12-26"
   },
   "segura-ex-senhasegura": {
-   "link": "bloqueia-robo",
+   "link": "ok",
    "conferido": "2026-12-26",
    "vagas": [
     {
      "titulo": "Account Executive Brazil - Farmer (Hybrid - SP)",
      "local": "BR",
      "url": "https://segura.inhire.app/vagas/cadee39a-cfa0-488f-8bf4-58b06b5f7431/account-executive-brazil-farmer-hybrid-sp",
-     "remoto": true
+     "remoto": true,
+     "publicada": "2026-12-15",
+     "atualizada": "2026-12-23"
     },
     {
      "titulo": "Harness Engineer (Brazil - Remote)",
      "local": "BR",
      "url": "https://segura.inhire.app/vagas/53489964-8b64-43f9-8573-71ea7c6c7a0b/harness-engineer-brazil-remote",
-     "remoto": true
+     "remoto": true,
+     "publicada": "2026-12-04",
+     "atualizada": "2026-12-18"
     },
     {
      "titulo": "Senior AI Engineer (Agent Identity)",
      "local": "BR",
      "url": "https://segura.inhire.app/vagas/4b8b7a00-110a-4f81-bd80-bcb42b221c11/senior-ai-engineer-agent-identity",
      "remoto": true,
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-11-30",
+     "atualizada": "2026-12-24"
     },
     {
      "titulo": "Senior Customer Success Engineer [Hybrid - SP]",
      "local": "São Paulo, SP, BR",
-     "url": "https://segura.inhire.app/vagas/a45c7f4d-b77c-48cb-b49d-570908d6f952/senior-customer-success-engineer-hybrid-sp"
+     "url": "https://segura.inhire.app/vagas/a45c7f4d-b77c-48cb-b49d-570908d6f952/senior-customer-success-engineer-hybrid-sp",
+     "publicada": "2026-11-13",
+     "atualizada": "2026-12-04"
     },
     {
      "titulo": "Senior Product Manager - Remote/Br",
      "local": "BR",
      "url": "https://segura.inhire.app/vagas/1c3e4a70-1ce0-41a8-99d6-d92368273219/senior-product-manager-remote-br",
-     "remoto": true
+     "remoto": true,
+     "publicada": "2026-12-14",
+     "atualizada": "2026-12-23"
     },
     {
      "titulo": "Senior Software Engineer",
      "local": "BR",
      "url": "https://segura.inhire.app/vagas/9365577c-6651-4c73-b1c5-d6e020ab7726/senior-software-engineer",
-     "remoto": true
+     "remoto": true,
+     "publicada": "2026-09-18",
+     "atualizada": "2026-12-23"
     },
     {
      "titulo": "Senior Software Engineer - Remote/Brazil",
      "local": "BR",
      "url": "https://segura.inhire.app/vagas/e138b95e-ae84-4e30-8ed4-9690107689b7/senior-software-engineer-remote-brazil",
-     "remoto": true
+     "remoto": true,
+     "publicada": "2026-12-14",
+     "atualizada": "2026-12-26"
     }
    ],
    "lido": "2026-12-26"
@@ -87,13 +101,15 @@
      "url": "https://convisoappsec.gupy.io/jobs/12863842",
      "remoto": true,
      "ciber": true,
-     "entrada": true
+     "entrada": true,
+     "publicada": "2026-11-13"
     },
     {
      "titulo": "Senior Account Manager - Remote",
      "local": "Brasil",
      "url": "https://convisoappsec.gupy.io/jobs/12990180",
-     "remoto": true
+     "remoto": true,
+     "publicada": "2026-12-04"
     }
    ],
    "lido": "2026-12-26"
@@ -115,14 +131,16 @@
      "local": "BR",
      "url": "https://gocache.inhire.app/vagas/215829a3-7abd-4d5d-9476-a69f20afe5eb/banco-de-talentos-l-geral",
      "remoto": true,
-     "banco": true
+     "banco": true,
+     "publicada": "2026-04-28"
     },
     {
      "titulo": "Banco de Talentos l TECH",
      "local": "BR",
      "url": "https://gocache.inhire.app/vagas/58b0a410-4f6e-40d1-b14c-7141791fa187/banco-de-talentos-l-tech",
      "remoto": true,
-     "banco": true
+     "banco": true,
+     "publicada": "2026-04-28"
     }
    ],
    "lido": "2026-12-26"
@@ -164,7 +182,8 @@
      "local": "São Paulo, SP",
      "url": "https://vultuscyber.vagas.solides.com.br/vaga/961346",
      "remoto": true,
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-12-02"
     },
     {
      "titulo": "Analista de Segurança Pleno (Redteam) - Banco de Talentos",
@@ -172,13 +191,15 @@
      "url": "https://vultuscyber.vagas.solides.com.br/vaga/967215",
      "remoto": true,
      "ciber": true,
-     "banco": true
+     "banco": true,
+     "publicada": "2026-12-15"
     },
     {
      "titulo": "Executivo(a) de Contas | Field Sales – Cibersegurança",
      "local": "São Paulo, SP",
      "url": "https://vultuscyber.vagas.solides.com.br/vaga/965451",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-12-09"
     }
    ],
    "lido": "2026-12-26"
@@ -215,7 +236,8 @@
      "titulo": "Estágio em Comunicação e Marketing Digital",
      "local": "",
      "url": "https://lumiun.vagas.solides.com.br/vaga/4852",
-     "entrada": true
+     "entrada": true,
+     "publicada": "2019-02-10"
     }
    ],
    "lido": "2026-12-26"
@@ -252,33 +274,38 @@
      "titulo": "🟡Desenvolvedor(a) de FPGA - Criptografia e Redes de Alto Desempenho | HÍBRIDO-CAMPINAS/SP",
      "local": "Campinas, SP, Brasil",
      "url": "https://kryptus.gupy.io/jobs/12766891",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-10-23"
     },
     {
      "titulo": "🟡Desenvolvedor(a) de Software Embarcado — Defesa | PRESENCIAL-CAMPINAS/SP",
      "local": "Campinas, SP, Brasil",
-     "url": "https://kryptus.gupy.io/jobs/12725060"
+     "url": "https://kryptus.gupy.io/jobs/12725060",
+     "publicada": "2026-10-14"
     },
     {
      "titulo": "🟢Especialista em Segurança da Informação — MSS (Mensageria Microsoft e AntiSpam) - REMOTO",
      "local": "Brasil",
      "url": "https://kryptus.gupy.io/jobs/13052030",
      "remoto": true,
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-12-18"
     },
     {
      "titulo": "Banco de Talentos (exclusivo PCD)",
      "local": "Campinas, SP, Brasil",
      "url": "https://kryptus.gupy.io/jobs/700814",
      "remoto": true,
-     "banco": true
+     "banco": true,
+     "publicada": "2021-02-17"
     },
     {
      "titulo": "Banco de Talentos Kryptus",
      "local": "Campinas, SP, Brasil",
      "url": "https://kryptus.gupy.io/jobs/554502",
      "remoto": true,
-     "banco": true
+     "banco": true,
+     "publicada": "2020-10-30"
     }
    ],
    "lido": "2026-12-26"
@@ -290,24 +317,28 @@
     {
      "titulo": "ANALISTA DE SUPORTE PL",
      "local": "São Paulo, SP, Brasil",
-     "url": "https://sejadinamo.gupy.io/jobs/12730302"
+     "url": "https://sejadinamo.gupy.io/jobs/12730302",
+     "publicada": "2026-11-05"
     },
     {
      "titulo": "BANCO DE TALENTOS - DINAMO",
      "local": "Brasil",
      "url": "https://sejadinamo.gupy.io/jobs/10871792",
      "remoto": true,
-     "banco": true
+     "banco": true,
+     "publicada": "2026-02-19"
     },
     {
      "titulo": "ENGENHEIRO DE SOLUÇÕES/ PRE VENDAS (SOLUTIONS ENGINNER)",
      "local": "São Paulo, SP, Brasil",
-     "url": "https://sejadinamo.gupy.io/jobs/12990982"
+     "url": "https://sejadinamo.gupy.io/jobs/12990982",
+     "publicada": "2026-12-08"
     },
     {
      "titulo": "GERENTE COMERCIAL SR – FARMER",
      "local": "São Paulo, SP, Brasil",
-     "url": "https://sejadinamo.gupy.io/jobs/11496563"
+     "url": "https://sejadinamo.gupy.io/jobs/11496563",
+     "publicada": "2026-12-04"
     }
    ],
    "lido": "2026-12-26"
@@ -332,24 +363,28 @@
      "titulo": "Analista de Sucesso ao Cliente Jr - Porto Alegre (presencial)",
      "local": "Porto Alegre, RS",
      "url": "https://privacytools.vagas.solides.com.br/vaga/969175",
-     "entrada": true
+     "entrada": true,
+     "publicada": "2026-12-21"
     },
     {
      "titulo": "Analista Implantação de Sistemas JR - Porto Alegre (presencial)",
      "local": "Porto Alegre, RS",
      "url": "https://privacytools.vagas.solides.com.br/vaga/959817",
-     "entrada": true
+     "entrada": true,
+     "publicada": "2026-11-30"
     },
     {
      "titulo": "Analista Implantação de Sistemas PL - Porto Alegre (presencial)",
      "local": "Porto Alegre, RS",
-     "url": "https://privacytools.vagas.solides.com.br/vaga/959843"
+     "url": "https://privacytools.vagas.solides.com.br/vaga/959843",
+     "publicada": "2026-11-29"
     },
     {
      "titulo": "BDR JR - Porto Alegre (presencial)",
      "local": "Porto Alegre, RS",
      "url": "https://privacytools.vagas.solides.com.br/vaga/958057",
-     "entrada": true
+     "entrada": true,
+     "publicada": "2026-11-24"
     }
    ],
    "lido": "2026-12-26"
@@ -362,17 +397,20 @@
      "titulo": "Banco de Talentos - Área Comercial SaaS B2B",
      "local": "Marília, SP",
      "url": "https://dponet.vagas.solides.com.br/vaga/802185",
-     "banco": true
+     "banco": true,
+     "publicada": "2026-03-02"
     },
     {
      "titulo": "Executivo de Vendas Enterprise",
      "local": "São Paulo, SP",
-     "url": "https://dponet.vagas.solides.com.br/vaga/965234"
+     "url": "https://dponet.vagas.solides.com.br/vaga/965234",
+     "publicada": "2026-12-09"
     },
     {
      "titulo": "SDR - Pré-vendas",
      "local": "Marília, SP",
-     "url": "https://dponet.vagas.solides.com.br/vaga/965190"
+     "url": "https://dponet.vagas.solides.com.br/vaga/965190",
+     "publicada": "2026-12-09"
     }
    ],
    "lido": "2026-12-26"
@@ -405,14 +443,16 @@
      "url": "https://sejaefi.gupy.io/jobs/11330578",
      "remoto": true,
      "ciber": true,
-     "entrada": true
+     "entrada": true,
+     "publicada": "2026-12-23"
     },
     {
      "titulo": "Pessoa Engenheira de Cibersegurança Pleno",
      "local": "Brasil",
      "url": "https://sejaefi.gupy.io/jobs/11330655",
      "remoto": true,
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-12-23"
     }
    ],
    "lido": "2026-12-26"
@@ -435,7 +475,9 @@
      "titulo": "Customer Success Operations Intern",
      "local": "São Paulo, SP, BR",
      "url": "https://unico.inhire.app/vagas/f58b4b77-33af-48f2-8c69-32b223c53a8e/customer-success-operations-intern",
-     "entrada": true
+     "entrada": true,
+     "publicada": "2026-11-04",
+     "atualizada": "2026-12-14"
     }
    ],
    "lido": "2026-12-26"
@@ -448,26 +490,34 @@
      "titulo": "Analista Legal Pleno",
      "local": "BR",
      "url": "https://certta.inhire.app/vagas/b41efd9b-fe2e-4be8-9d6a-d3f25c0c28bc/analista-legal-pleno",
-     "remoto": true
+     "remoto": true,
+     "publicada": "2026-12-23",
+     "atualizada": "2026-12-26"
     },
     {
      "titulo": "Banco de Talentos – Pessoas com Deficiência (PCD)",
      "local": "BR",
      "url": "https://certta.inhire.app/vagas/b5cb4c08-db6f-4269-b4fb-d0c65b45ba2b/banco-de-talentos-pessoas-com-deficiencia-pcd",
      "remoto": true,
-     "banco": true
+     "banco": true,
+     "publicada": "2026-04-16",
+     "atualizada": "2026-06-02"
     },
     {
      "titulo": "BDR Sênior (Vaga Afirmativa para Mulheres)",
      "local": "BR",
      "url": "https://certta.inhire.app/vagas/76db6493-dfa4-4eef-8451-bcf52f6eb53b/bdr-senior-vaga-afirmativa-para-mulheres",
-     "remoto": true
+     "remoto": true,
+     "publicada": "2026-11-30",
+     "atualizada": "2026-12-25"
     },
     {
      "titulo": "Design Lead",
      "local": "BR",
      "url": "https://certta.inhire.app/vagas/72123b67-0f4e-426f-9857-edbe55d87954/design-lead",
-     "remoto": true
+     "remoto": true,
+     "publicada": "2026-10-29",
+     "atualizada": "2026-12-25"
     }
    ],
    "lido": "2026-12-26"
@@ -490,18 +540,24 @@
      "titulo": "Banco de Talentos Incognia",
      "local": "Brazil",
      "url": "https://boards.greenhouse.io/incognia/jobs/4231019009?gh_jid=4231019009",
-     "banco": true
+     "banco": true,
+     "publicada": "2026-04-23",
+     "atualizada": "2026-12-18"
     },
     {
      "titulo": "Business Development Representative - BDR",
      "local": "Brasil",
-     "url": "https://boards.greenhouse.io/incognia/jobs/4239080009?gh_jid=4239080009"
+     "url": "https://boards.greenhouse.io/incognia/jobs/4239080009?gh_jid=4239080009",
+     "publicada": "2026-05-29",
+     "atualizada": "2026-11-30"
     },
     {
      "titulo": "Security Engineer (Blue Team)",
      "local": "Brazil",
      "url": "https://boards.greenhouse.io/incognia/jobs/4394625009?gh_jid=4394625009",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-09-03",
+     "atualizada": "2026-10-23"
     }
    ],
    "lido": "2026-12-26"
@@ -514,28 +570,32 @@
      "titulo": "Analista de GRC Corporativo Sênior - Implementação de IA",
      "local": "São Paulo, Brasil",
      "url": "https://jobs.smartrecruiters.com/Experian/744000166294024",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-12-09"
     },
     {
      "titulo": "Especialista de Prevencao a Fraude I",
      "local": "São Paulo, Brasil",
      "url": "https://jobs.smartrecruiters.com/Experian/744000160288009",
      "remoto": true,
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-11-06"
     },
     {
      "titulo": "IAM Continuous Assurance Engineer (Brazil based only)",
      "local": "São Paulo, Brasil",
      "url": "https://jobs.smartrecruiters.com/Experian/744000163746098",
      "remoto": true,
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-11-25"
     },
     {
      "titulo": "IAM Continuous Assurance Manager (Brazil based only)",
      "local": "São Paulo, SP, Brasil",
      "url": "https://jobs.smartrecruiters.com/Experian/744000160272616",
      "remoto": true,
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-11-06"
     }
    ],
    "lido": "2026-12-26"
@@ -548,13 +608,15 @@
      "titulo": "RiskOps Analyst (Threat-Intelligence)",
      "local": "Indaiatuba, SP, Brasil",
      "url": "https://topazbrasil.gupy.io/jobs/12279249",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-09-25"
     },
     {
      "titulo": "Sr Information Security Analyst",
      "local": "Indaiatuba, SP, Brasil",
      "url": "https://topazbrasil.gupy.io/jobs/12813946",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-12-21"
     }
    ],
    "lido": "2026-12-26"
@@ -573,7 +635,8 @@
      "titulo": "SECURITY DELIVERY SPECIALIST",
      "local": "São Paulo, SP, Brasil",
      "url": "https://valid.gupy.io/jobs/12898913",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-11-16"
     }
    ],
    "lido": "2026-12-26"
@@ -596,7 +659,9 @@
      "titulo": "Analista de Segurança da Informação Sênior",
      "local": "Porto Alegre, RS, BR",
      "url": "https://safeweb.inhire.app/vagas/2c6d578e-47df-4a13-b6c5-a432a1c3b0b2/analista-de-seguranca-da-informacao-senior",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-12-04",
+     "atualizada": "2026-12-17"
     }
    ],
    "lido": "2026-12-26"
@@ -647,56 +712,64 @@
      "titulo": "Analista Comercial JR",
      "local": "São Paulo, SP",
      "url": "https://securityfirst.vagas.solides.com.br/vaga/945507",
-     "entrada": true
+     "entrada": true,
+     "publicada": "2026-10-27"
     },
     {
      "titulo": "Analista de Infraestrutura Pleno",
      "local": "São Paulo, SP",
-     "url": "https://securityfirst.vagas.solides.com.br/vaga/908465"
+     "url": "https://securityfirst.vagas.solides.com.br/vaga/908465",
+     "publicada": "2026-08-20"
     },
     {
      "titulo": "Analista de Segurança da Informação Sênior (Governança) - (RJ)",
      "local": "Rio de Janeiro, RJ",
      "url": "https://securityfirst.vagas.solides.com.br/vaga/886265",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-07-15"
     },
     {
      "titulo": "Analista de SOC Jr 1",
      "local": "São Paulo, SP",
      "url": "https://securityfirst.vagas.solides.com.br/vaga/923370",
      "ciber": true,
-     "entrada": true
+     "entrada": true,
+     "publicada": "2026-09-16"
     },
     {
      "titulo": "Analista de SOC Pleno (N2)",
      "local": "São Paulo, SP",
      "url": "https://securityfirst.vagas.solides.com.br/vaga/923473",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-09-16"
     },
     {
      "titulo": "Analista Segurança da Informação Pleno",
      "local": "São Paulo, SP",
      "url": "https://securityfirst.vagas.solides.com.br/vaga/952133",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-11-11"
     },
     {
      "titulo": "Analista SOC Jr (Governança)",
      "local": "São Paulo, SP",
      "url": "https://securityfirst.vagas.solides.com.br/vaga/919861",
      "ciber": true,
-     "entrada": true
+     "entrada": true,
+     "publicada": "2026-09-10"
     },
     {
      "titulo": "Auditor Junior",
      "local": "São Paulo, SP",
      "url": "https://securityfirst.vagas.solides.com.br/vaga/936852",
-     "entrada": true
+     "entrada": true,
+     "publicada": "2026-10-12"
     }
    ],
    "lido": "2026-12-26"
   },
   "infomach": {
-   "link": "bloqueia-robo",
+   "link": "ok",
    "conferido": "2026-12-26"
   },
   "fasthelp": {
@@ -723,19 +796,25 @@
      "titulo": "Analista de Segurança da Informação 2 - Gestão de Identidades e Acessos (IAM/PAM)",
      "local": "São Paulo, SP, BR",
      "url": "https://tempest.inhire.app/vagas/5bd1a253-89ec-4ceb-8d8f-fe992c75d706/analista-de-seguranca-da-informacao-2-gestao-de-identidades-e-acessos-iam-pam",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-09-01",
+     "atualizada": "2026-12-24"
     },
     {
      "titulo": "Analista de Segurança da Informação 2 - ZTNA",
      "local": "São Paulo, SP, BR",
      "url": "https://tempest.inhire.app/vagas/51cb04d2-2944-43c9-ba91-58b1940057e5/analista-de-seguranca-da-informacao-2-ztna",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-08-21",
+     "atualizada": "2026-12-19"
     },
     {
      "titulo": "Banco de Talentos Comercial (AM & MAM)",
      "local": "São Paulo, SP, BR",
      "url": "https://tempest.inhire.app/vagas/c3287c2e-811e-45f1-9ede-50b63ed6749d/banco-de-talentos-comercial-am-mam",
-     "banco": true
+     "banco": true,
+     "publicada": "2026-10-02",
+     "atualizada": "2026-10-06"
     }
    ],
    "lido": "2026-12-26"
@@ -747,43 +826,50 @@
     {
      "titulo": "Analista de Alianças e Parcerias (Comercial)",
      "local": "Brasília, DF, Brasil",
-     "url": "https://ishtecnologia.gupy.io/jobs/11150797"
+     "url": "https://ishtecnologia.gupy.io/jobs/11150797",
+     "publicada": "2026-05-18"
     },
     {
      "titulo": "Analista de Ciberdefesa (Blue Team - 12x36 Diurno)",
      "local": "Brasília, DF, Brasil",
      "url": "https://ishtecnologia.gupy.io/jobs/12929586",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-12-18"
     },
     {
      "titulo": "Analista de Inteligência de Ameaças (CTI)",
      "local": "Brasília, DF, Brasil",
      "url": "https://ishtecnologia.gupy.io/jobs/13054052",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-12-18"
     },
     {
      "titulo": "Analista de Network Security (Redes)",
      "local": "Brasília, DF, Brasil",
      "url": "https://ishtecnologia.gupy.io/jobs/13010005",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-12-18"
     },
     {
      "titulo": "Analista de Network Security (WAF)",
      "local": "Brasília, DF, Brasil",
      "url": "https://ishtecnologia.gupy.io/jobs/12941505",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-12-10"
     },
     {
      "titulo": "Analista de Resposta a Incidentes (DFIR)",
      "local": "Brasília, DF, Brasil",
      "url": "https://ishtecnologia.gupy.io/jobs/13054399",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-12-18"
     },
     {
      "titulo": "Especialista em Ciberdefesa",
      "local": "Brasília, DF, Brasil",
      "url": "https://ishtecnologia.gupy.io/jobs/13011970",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-12-18"
     }
    ],
    "lido": "2026-12-26"
@@ -797,13 +883,17 @@
      "local": "BR",
      "url": "https://clavis.inhire.app/vagas/b103a2cc-89ba-424a-b615-1fef66fee105/analista-de-operacoes-de-seguranca-defesa-mss",
      "remoto": true,
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-11-11",
+     "atualizada": "2026-12-04"
     },
     {
      "titulo": "Analista/Técnico de Operações de Segurança - InfraSec/MSS - Presencial RJ",
      "local": "Itaguaí, RJ, BR",
      "url": "https://clavis.inhire.app/vagas/b052856b-536c-457a-88b7-31918ec7a354/analista-tecnico-de-operacoes-de-seguranca-infrasec-mss-presencial-rj",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-10-21",
+     "atualizada": "2026-12-07"
     }
    ],
    "lido": "2026-12-26"
@@ -816,74 +906,97 @@
      "titulo": "Analista de Entrega de Serviços de Cibersegurança (SDA) Pleno",
      "local": "São Paulo, SP, BR",
      "url": "https://asper.inhire.app/vagas/55be6275-411c-4d7a-ab4d-e3b10279e115/analista-de-entrega-de-servicos-de-ciberseguranca-sda-pleno",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-12-09",
+     "atualizada": "2026-12-17"
     },
     {
      "titulo": "Analista de Gestão de Entrega de Serviços Pleno",
      "local": "São Paulo, SP, BR",
-     "url": "https://asper.inhire.app/vagas/c7540cf7-2e0a-47d4-ba3a-d1592a507c5f/analista-de-gestao-de-entrega-de-servicos-pleno"
+     "url": "https://asper.inhire.app/vagas/c7540cf7-2e0a-47d4-ba3a-d1592a507c5f/analista-de-gestao-de-entrega-de-servicos-pleno",
+     "publicada": "2026-10-23",
+     "atualizada": "2026-12-03"
     },
     {
      "titulo": "Analista de Proteção Cibernética Pleno",
      "local": "São Paulo, SP, BR",
      "url": "https://asper.inhire.app/vagas/550a9bc2-887a-4064-921a-8ecdc262f0e0/analista-de-protecao-cibernetica-pleno",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-12-07"
     },
     {
      "titulo": "Analista Sailpoint Sênior",
      "local": "São Paulo, SP, BR",
      "url": "https://asper.inhire.app/vagas/9f8458f2-fb56-4b2d-b11e-891787f6c450/analista-sailpoint-senior",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-12-23"
     },
     {
      "titulo": "Analista Sênior de FP&A",
      "local": "São Paulo, SP, BR",
-     "url": "https://asper.inhire.app/vagas/ab181e9d-4f58-41dd-aad1-370bd398a6f1/analista-senior-de-fp-a"
+     "url": "https://asper.inhire.app/vagas/ab181e9d-4f58-41dd-aad1-370bd398a6f1/analista-senior-de-fp-a",
+     "publicada": "2026-10-21",
+     "atualizada": "2026-12-03"
     },
     {
      "titulo": "Assistente de Infraestrutura - DF",
      "local": "São Paulo, SP, BR",
-     "url": "https://asper.inhire.app/vagas/8fba3f1a-a275-4efa-b1d6-6ad98557e74e/assistente-de-infraestrutura-df"
+     "url": "https://asper.inhire.app/vagas/8fba3f1a-a275-4efa-b1d6-6ad98557e74e/assistente-de-infraestrutura-df",
+     "publicada": "2026-11-25",
+     "atualizada": "2026-12-18"
     },
     {
      "titulo": "Especialista em Proteção de Dados e Criptografia (KMS)",
      "local": "São Paulo, SP, BR",
      "url": "https://asper.inhire.app/vagas/204b2608-0211-4517-9ada-81df5db6525a/especialista-em-protecao-de-dados-e-criptografia-kms",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-11-25",
+     "atualizada": "2026-12-02"
     },
     {
      "titulo": "Especialista em Segurança de Redes",
      "local": "São Paulo, SP, BR",
      "url": "https://asper.inhire.app/vagas/499b13a5-b780-4dcb-8066-2dc5eb0437fd/especialista-em-seguranca-de-redes",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-12-09"
     },
     {
      "titulo": "Especialista em Serviços de Cibersegurança (SDM)",
      "local": "São Paulo, SP, BR",
      "url": "https://asper.inhire.app/vagas/eea75e75-1aec-40af-b667-63981d6a526e/especialista-em-servicos-de-ciberseguranca-sdm",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-10-21",
+     "atualizada": "2026-11-16"
     },
     {
      "titulo": "Especialista SailPoint",
      "local": "São Paulo, SP, BR",
      "url": "https://asper.inhire.app/vagas/cfbcd863-2a30-4f92-a347-ef286f7d80ae/especialista-sailpoint",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-10-21",
+     "atualizada": "2026-12-10"
     },
     {
      "titulo": "Gerente de Contas Sênior",
      "local": "São Paulo, SP, BR",
-     "url": "https://asper.inhire.app/vagas/9c75f736-cdf9-4360-8ca2-fe8a432a2473/gerente-de-contas-senior"
+     "url": "https://asper.inhire.app/vagas/9c75f736-cdf9-4360-8ca2-fe8a432a2473/gerente-de-contas-senior",
+     "publicada": "2026-12-04",
+     "atualizada": "2026-12-09"
     },
     {
      "titulo": "Pré Vendas Júnior - Gov",
      "local": "São Paulo, SP, BR",
      "url": "https://asper.inhire.app/vagas/dc2acdf6-c0d1-4d03-849a-a513cb4772a8/pre-vendas-junior-gov",
-     "entrada": true
+     "entrada": true,
+     "publicada": "2026-11-25",
+     "atualizada": "2026-12-22"
     },
     {
      "titulo": "Pré Vendas Sênior - Gov",
      "local": "São Paulo, SP, BR",
-     "url": "https://asper.inhire.app/vagas/950f7c6a-d166-47a9-85e8-4e19e5dc3481/pre-vendas-senior-gov"
+     "url": "https://asper.inhire.app/vagas/950f7c6a-d166-47a9-85e8-4e19e5dc3481/pre-vendas-senior-gov",
+     "publicada": "2026-11-24",
+     "atualizada": "2026-12-22"
     }
    ],
    "lido": "2026-12-26"
@@ -895,64 +1008,75 @@
     {
      "titulo": "Analista de Pré-Vendas Sênior",
      "local": "São Paulo, SP, Brasil",
-     "url": "https://redbeltsecurity.gupy.io/jobs/11956393"
+     "url": "https://redbeltsecurity.gupy.io/jobs/11956393",
+     "publicada": "2026-08-10"
     },
     {
      "titulo": "Analista de Threat Intelligence Pleno",
      "local": "São Paulo, SP, Brasil",
      "url": "https://redbeltsecurity.gupy.io/jobs/11139208",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-04-15"
     },
     {
      "titulo": "Consultor de Projetos Pleno",
      "local": "São Paulo, SP, Brasil",
-     "url": "https://redbeltsecurity.gupy.io/jobs/12541474"
+     "url": "https://redbeltsecurity.gupy.io/jobs/12541474",
+     "publicada": "2026-10-07"
     },
     {
      "titulo": "Consultor de Segurança da Informação Pleno",
      "local": "São Paulo, SP, Brasil",
      "url": "https://redbeltsecurity.gupy.io/jobs/11587991",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-08-04"
     },
     {
      "titulo": "Consultor de Segurança da Informação Sênior",
      "local": "Brasília, DF, Brasil",
      "url": "https://redbeltsecurity.gupy.io/jobs/12824310",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-11-04"
     },
     {
      "titulo": "Consultor de Segurança em Nuvem Microsoft Pleno",
      "local": "São Paulo, SP, Brasil",
      "url": "https://redbeltsecurity.gupy.io/jobs/12434367",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-09-10"
     },
     {
      "titulo": "Consultor GRC Sênior (TPRM)",
      "local": "São Paulo, SP, Brasil",
      "url": "https://redbeltsecurity.gupy.io/jobs/12540947",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-10-07"
     },
     {
      "titulo": "Consultor IAM Pleno",
      "local": "São Paulo, SP, Brasil",
      "url": "https://redbeltsecurity.gupy.io/jobs/12601319",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-10-07"
     },
     {
      "titulo": "Consultor SIEM Sênior",
      "local": "São Paulo, SP, Brasil",
      "url": "https://redbeltsecurity.gupy.io/jobs/12896126",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-12-11"
     },
     {
      "titulo": "Product Manager Pleno",
      "local": "São Paulo, SP, Brasil",
-     "url": "https://redbeltsecurity.gupy.io/jobs/12680542"
+     "url": "https://redbeltsecurity.gupy.io/jobs/12680542",
+     "publicada": "2026-10-09"
     },
     {
      "titulo": "Radar de Talentos Redbelt - #RedTalent",
      "local": "São Paulo, SP, Brasil",
-     "url": "https://redbeltsecurity.gupy.io/jobs/12726388"
+     "url": "https://redbeltsecurity.gupy.io/jobs/12726388",
+     "publicada": "2026-10-14"
     }
    ],
    "lido": "2026-12-26"
@@ -964,7 +1088,8 @@
     {
      "titulo": "Analista de Infraestrutura Pleno",
      "local": "São Paulo, BR",
-     "url": "https://jobs.quickin.io/sek/jobs/6b184ef65007f600122cab31"
+     "url": "https://jobs.quickin.io/sek/jobs/6b184ef65007f600122cab31",
+     "publicada": "2026-12-08"
     }
    ],
    "lido": "2026-12-26"
@@ -981,56 +1106,65 @@
      "titulo": "ADVOGADO PL- Privacidade & Proteção de Dados",
      "local": "São Paulo, SP, Brasil",
      "url": "https://stefanini.gupy.io/jobs/12480529",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-09-18"
     },
     {
      "titulo": "Analista Administrativo Pré-vendas Pleno - Telecom & Cybersecurity",
      "local": "São Paulo, SP, Brasil",
      "url": "https://stefanini.gupy.io/jobs/12951033",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-11-27"
     },
     {
      "titulo": "Analista de Cyber Threat Intelligence (CTI) Sênior",
      "local": "São Paulo, SP, Brasil",
      "url": "https://stefanini.gupy.io/jobs/13021860",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-12-14"
     },
     {
      "titulo": "Analista de SOC Pleno",
      "local": "Belo Horizonte, MG, Brasil",
      "url": "https://stefanini.gupy.io/jobs/13069686",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-12-22"
     },
     {
      "titulo": "ANALISTA PMO SR (Cibersegurança)",
      "local": "São Paulo, SP, Brasil",
      "url": "https://stefanini.gupy.io/jobs/13014796",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-12-10"
     },
     {
      "titulo": "ANALISTA SEGURANÇA DA INFORMAÇÃO PL/SR",
      "local": "São Paulo, SP, Brasil",
      "url": "https://stefanini.gupy.io/jobs/13021865",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-12-22"
     },
     {
      "titulo": "ANALISTA SEGURANCA GRC SR (Cyber)",
      "local": "São Paulo, SP, Brasil",
      "url": "https://stefanini.gupy.io/jobs/12833848",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-11-05"
     },
     {
      "titulo": "Analista SOC N2 - Monitoramento",
      "local": "São Paulo, SP, Brasil",
      "url": "https://stefanini.gupy.io/jobs/13021859",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-12-14"
     },
     {
      "titulo": "Site Reliability Engineer (SRE) - GCP, Plataforma e DevSecOps",
      "local": "Brasil",
      "url": "https://stefanini.gupy.io/jobs/12825161",
      "remoto": true,
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-11-03"
     }
    ],
    "lido": "2026-12-26"
@@ -1047,13 +1181,15 @@
      "titulo": "Analista de Segurança da Informação Pleno - Zscaler",
      "local": "São Paulo, SP, Brasil",
      "url": "https://novaredbrasil.gupy.io/jobs/12881853",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-11-12"
     },
     {
      "titulo": "Gerente de OT Security",
      "local": "São Paulo, SP, Brasil",
      "url": "https://novaredbrasil.gupy.io/jobs/12982954",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-12-03"
     }
    ],
    "lido": "2026-12-26"
@@ -1070,23 +1206,27 @@
      "titulo": "Analista de Segurança da Informação - N2 (12x36 - Noturno)",
      "local": "São Paulo, SP, Brasil",
      "url": "https://netsecurity.gupy.io/jobs/11485616",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-06-12"
     },
     {
      "titulo": "Analista de SOC - Tier III",
      "local": "São Paulo, SP, Brasil",
      "url": "https://netsecurity.gupy.io/jobs/12955526",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-11-27"
     },
     {
      "titulo": "Analista Fiscal",
      "local": "São Paulo, SP, Brasil",
-     "url": "https://netsecurity.gupy.io/jobs/13060066"
+     "url": "https://netsecurity.gupy.io/jobs/13060066",
+     "publicada": "2026-12-21"
     },
     {
      "titulo": "Executivo(a) de Contas",
      "local": "São Paulo, SP, Brasil",
-     "url": "https://netsecurity.gupy.io/jobs/12538729"
+     "url": "https://netsecurity.gupy.io/jobs/12538729",
+     "publicada": "2026-09-25"
     }
    ],
    "lido": "2026-12-26"
@@ -1102,52 +1242,61 @@
     {
      "titulo": "ANALISTA DE DETECÇÃO E TRIAGEM DE INCIDENTES",
      "local": "Petrópolis, RJ",
-     "url": "https://futurevagas.vagas.solides.com.br/vaga/967929"
+     "url": "https://futurevagas.vagas.solides.com.br/vaga/967929",
+     "publicada": "2026-12-15"
     },
     {
      "titulo": "ANALISTA DE DETECÇÃO E TRIAGEM DE INCIDENTES - PRESENCIAL",
      "local": "Rio de Janeiro, RJ",
-     "url": "https://futurevagas.vagas.solides.com.br/vaga/970636"
+     "url": "https://futurevagas.vagas.solides.com.br/vaga/970636",
+     "publicada": "2026-12-22"
     },
     {
      "titulo": "ANALISTA DE MONITORAMENTO, DETECÇÃO E RESPOSTA (PRESENCIAL - BH/MG)",
      "local": "Belo Horizonte, MG",
-     "url": "https://futurevagas.vagas.solides.com.br/vaga/970619"
+     "url": "https://futurevagas.vagas.solides.com.br/vaga/970619",
+     "publicada": "2026-12-22"
     },
     {
      "titulo": "ANALISTA DE SEGURANÇA CIBERNÉTICA (PRESENCIAL - BH/MG)",
      "local": "Belo Horizonte, MG",
      "url": "https://futurevagas.vagas.solides.com.br/vaga/970613",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-12-22"
     },
     {
      "titulo": "ANALISTA DE VULNERABILIDADES - PRESENCIAL (BH)",
      "local": "Belo Horizonte, MG",
      "url": "https://futurevagas.vagas.solides.com.br/vaga/947049",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-11-02"
     },
     {
      "titulo": "ANALISTA SÊNIOR DE SEGURANÇA DA INFORMAÇÃO COM FOCO EM ENDPOINT, ANTISPAM E DLP",
      "local": "Rio de Janeiro, RJ",
      "url": "https://futurevagas.vagas.solides.com.br/vaga/854900",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-05-25"
     },
     {
      "titulo": "BANCO DE TALENTOS FUTURE",
      "local": "Petrópolis, RJ",
      "url": "https://futurevagas.vagas.solides.com.br/vaga/233496",
-     "banco": true
+     "banco": true,
+     "publicada": "2023-03-22"
     },
     {
      "titulo": "ESPECIALISTA DE ENGENHARIA E SUPORTE A FERRAMENTAS (NETWORK SECURITY)",
      "local": "Petrópolis, RJ",
      "url": "https://futurevagas.vagas.solides.com.br/vaga/821086",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-03-30"
     },
     {
      "titulo": "GERENTE TÉCNICO DO CONTRATO",
      "local": "Rio de Janeiro, RJ",
-     "url": "https://futurevagas.vagas.solides.com.br/vaga/939530"
+     "url": "https://futurevagas.vagas.solides.com.br/vaga/939530",
+     "publicada": "2026-10-15"
     }
    ],
    "lido": "2026-12-26"
@@ -1165,14 +1314,16 @@
      "local": "São Paulo, SP, Brasil",
      "url": "https://netconn.gupy.io/jobs/9632383",
      "ciber": true,
-     "banco": true
+     "banco": true,
+     "publicada": "2025-08-05"
     },
     {
      "titulo": "Banco de Talentos - Tecnologia / Cibersegurança",
      "local": "São Paulo, SP, Brasil",
      "url": "https://netconn.gupy.io/jobs/9050705",
      "ciber": true,
-     "banco": true
+     "banco": true,
+     "publicada": "2025-04-29"
     }
    ],
    "lido": "2026-12-26"
@@ -1185,124 +1336,146 @@
      "titulo": "Analista de Governança de Serviços de TI PL Cooperado",
      "local": "Pinhais, PR",
      "url": "https://solonetwork.vagas.solides.com.br/vaga/966559",
-     "remoto": true
+     "remoto": true,
+     "publicada": "2026-12-14"
     },
     {
      "titulo": "Analista de Infraestrutura em Nuvem SR",
      "local": "São Paulo, SP",
-     "url": "https://solonetwork.vagas.solides.com.br/vaga/960261"
+     "url": "https://solonetwork.vagas.solides.com.br/vaga/960261",
+     "publicada": "2026-11-29"
     },
     {
      "titulo": "Analista de Proteção de Redes SR",
      "local": "São Paulo, SP",
      "url": "https://solonetwork.vagas.solides.com.br/vaga/943046",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-10-23"
     },
     {
      "titulo": "Analista de Segurança de Dados e Informações PL - Cooperado",
      "local": "Pinhais, PR",
      "url": "https://solonetwork.vagas.solides.com.br/vaga/887083",
      "remoto": true,
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-07-16"
     },
     {
      "titulo": "Analista de Suporte Cloud Sênior – Cooperado",
      "local": "Pinhais, PR",
-     "url": "https://solonetwork.vagas.solides.com.br/vaga/878109"
+     "url": "https://solonetwork.vagas.solides.com.br/vaga/878109",
+     "publicada": "2026-07-02"
     },
     {
      "titulo": "Analista de Suporte Cloud SR - Cooperado",
      "local": "São Paulo, SP",
-     "url": "https://solonetwork.vagas.solides.com.br/vaga/943056"
+     "url": "https://solonetwork.vagas.solides.com.br/vaga/943056",
+     "publicada": "2026-10-23"
     },
     {
      "titulo": "Analista de Triagem e Contenção de Incidentes JR (2)",
      "local": "Pinhais, PR",
      "url": "https://solonetwork.vagas.solides.com.br/vaga/959102",
-     "entrada": true
+     "entrada": true,
+     "publicada": "2026-11-26"
     },
     {
      "titulo": "Analista de Triagem e Contenção de Incidentes JR (3)",
      "local": "Pinhais, PR",
      "url": "https://solonetwork.vagas.solides.com.br/vaga/959103",
-     "entrada": true
+     "entrada": true,
+     "publicada": "2026-11-26"
     },
     {
      "titulo": "Analista DevOps SR - Cooperado",
      "local": "Pinhais, PR",
      "url": "https://solonetwork.vagas.solides.com.br/vaga/953843",
-     "remoto": true
+     "remoto": true,
+     "publicada": "2026-11-15"
     },
     {
      "titulo": "Analista SAM PL",
      "local": "Pinhais, PR",
-     "url": "https://solonetwork.vagas.solides.com.br/vaga/947674"
+     "url": "https://solonetwork.vagas.solides.com.br/vaga/947674",
+     "publicada": "2026-11-03"
     },
     {
      "titulo": "Arquiteto de Soluções Cloud SR - Cooperado",
      "local": "Pinhais, PR",
-     "url": "https://solonetwork.vagas.solides.com.br/vaga/958050"
+     "url": "https://solonetwork.vagas.solides.com.br/vaga/958050",
+     "publicada": "2026-11-25"
     },
     {
      "titulo": "Arquiteto(a) / Especialista de Infraestrutura – 3º Nível",
      "local": "Pinhais, PR",
-     "url": "https://solonetwork.vagas.solides.com.br/vaga/968113"
+     "url": "https://solonetwork.vagas.solides.com.br/vaga/968113",
+     "publicada": "2026-12-17"
     },
     {
      "titulo": "Assistente Comercial",
      "local": "Pinhais, PR",
-     "url": "https://solonetwork.vagas.solides.com.br/vaga/968910"
+     "url": "https://solonetwork.vagas.solides.com.br/vaga/968910",
+     "publicada": "2026-12-17"
     },
     {
      "titulo": "Banco de Talentos – Cibersegurança (Solo Iron)",
      "local": "Pinhais, PR",
      "url": "https://solonetwork.vagas.solides.com.br/vaga/962863",
      "ciber": true,
-     "banco": true
+     "banco": true,
+     "publicada": "2026-12-04"
     },
     {
      "titulo": "Banco de Talentos – Comercial (Vendas de Tecnologia)",
      "local": "Pinhais, PR",
      "url": "https://solonetwork.vagas.solides.com.br/vaga/962852",
-     "banco": true
+     "banco": true,
+     "publicada": "2026-12-04"
     },
     {
      "titulo": "Banco de Talentos – Pessoas com Deficiência (PCD)",
      "local": "Pinhais, PR",
      "url": "https://solonetwork.vagas.solides.com.br/vaga/962709",
-     "banco": true
+     "banco": true,
+     "publicada": "2026-12-04"
     },
     {
      "titulo": "Banco de Talentos – Suporte ao Cliente (Cloud e Infraestrutura)",
      "local": "Pinhais, PR",
      "url": "https://solonetwork.vagas.solides.com.br/vaga/962864",
-     "banco": true
+     "banco": true,
+     "publicada": "2026-12-04"
     },
     {
      "titulo": "Consultor Funcional Dynamics 365 SR – Cooperado",
      "local": "Pinhais, PR",
-     "url": "https://solonetwork.vagas.solides.com.br/vaga/946200"
+     "url": "https://solonetwork.vagas.solides.com.br/vaga/946200",
+     "publicada": "2026-10-28"
     },
     {
      "titulo": "Coordenador(a) de T.I Corporativa",
      "local": "Pinhais, PR",
-     "url": "https://solonetwork.vagas.solides.com.br/vaga/966553"
+     "url": "https://solonetwork.vagas.solides.com.br/vaga/966553",
+     "publicada": "2026-12-14"
     },
     {
      "titulo": "Engenheiro(a) de Dados Pleno",
      "local": "Pinhais, PR",
      "url": "https://solonetwork.vagas.solides.com.br/vaga/960306",
-     "remoto": true
+     "remoto": true,
+     "publicada": "2026-11-30"
     },
     {
      "titulo": "Supervisor de Dados - Cooperado",
      "local": "Pinhais, PR",
-     "url": "https://solonetwork.vagas.solides.com.br/vaga/967453"
+     "url": "https://solonetwork.vagas.solides.com.br/vaga/967453",
+     "publicada": "2026-12-15"
     },
     {
      "titulo": "Supervisor de Delivery",
      "local": "Pinhais, PR",
-     "url": "https://solonetwork.vagas.solides.com.br/vaga/904486"
+     "url": "https://solonetwork.vagas.solides.com.br/vaga/904486",
+     "publicada": "2026-08-16"
     }
    ],
    "lido": "2026-12-26"
@@ -1315,13 +1488,15 @@
      "titulo": "Analista de Segurança da Informação PL- Gestão de Vulnerabilidades",
      "local": "Belém, PA",
      "url": "https://qostecnologia.vagas.solides.com.br/vaga/963832",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-12-07"
     },
     {
      "titulo": "Banco de talentos QOS",
      "local": "Recife, PE",
      "url": "https://qostecnologia.vagas.solides.com.br/vaga/951220",
-     "banco": true
+     "banco": true,
+     "publicada": "2026-11-10"
     }
    ],
    "lido": "2026-12-26"
@@ -1333,7 +1508,9 @@
     {
      "titulo": "Analista Sênior - OT",
      "local": "São Paulo, SP, BR",
-     "url": "https://tripla.inhire.app/vagas/6ee321c1-d1a1-47a4-b379-bea452588915/analista-senior-ot"
+     "url": "https://tripla.inhire.app/vagas/6ee321c1-d1a1-47a4-b379-bea452588915/analista-senior-ot",
+     "publicada": "2026-11-03",
+     "atualizada": "2026-12-22"
     },
     {
      "titulo": "Consultor de segurança da informação Júnior",
@@ -1341,13 +1518,17 @@
      "url": "https://tripla.inhire.app/vagas/1104223e-d17c-466e-8e6e-7dcdfc9ae032/consultor-de-seguranca-da-informacao-junior",
      "remoto": true,
      "ciber": true,
-     "entrada": true
+     "entrada": true,
+     "publicada": "2026-10-20",
+     "atualizada": "2026-12-26"
     },
     {
      "titulo": "Consultor em Gestão de Acessos (IAM)",
      "local": "São Paulo, SP, BR",
      "url": "https://tripla.inhire.app/vagas/696460bf-2ad0-4002-98d2-fa8f2258c3dc/consultor-em-gestao-de-acessos-iam",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-09-25",
+     "atualizada": "2026-12-25"
     }
    ],
    "lido": "2026-12-26"
@@ -1361,11 +1542,11 @@
    "conferido": "2026-12-26"
   },
   "solor": {
-   "link": "bloqueia-robo",
+   "link": "ok",
    "conferido": "2026-12-26"
   },
   "shield-security": {
-   "link": "bloqueia-robo",
+   "link": "ok",
    "conferido": "2026-12-26"
   },
   "vigilant": {
@@ -1389,7 +1570,7 @@
    "conferido": "2026-12-26"
   },
   "ol-tecnologia": {
-   "link": "bloqueia-robo",
+   "link": "ok",
    "conferido": "2026-12-26"
   },
   "aser-security": {
@@ -1442,13 +1623,17 @@
      "titulo": "Analista de Segurança da Informação Sênior | Incident Response (CSIR)",
      "local": "São Paulo, SP, BR",
      "url": "https://csptech.inhire.app/vagas/67405f3d-b90b-4bc2-b44c-9128813dfcbe/analista-de-seguranca-da-informacao-senior-incident-response-csir",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-11-17",
+     "atualizada": "2026-11-25"
     },
     {
      "titulo": "Especialista de SI - Sailpoint I Híbrido RJ",
      "local": "Rio de Janeiro, RJ, BR",
      "url": "https://csptech.inhire.app/vagas/f7633689-2d2a-4b1d-b11f-06e42ee1f467/especialista-de-si-sailpoint-i-hibrido-rj",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-11-19",
+     "atualizada": "2026-11-26"
     }
    ],
    "lido": "2026-12-26"
@@ -1479,19 +1664,22 @@
      "titulo": "Analista de Governança (Segurança da Informação)",
      "local": "São Paulo, SP, Brasil",
      "url": "https://vagaslogicalisbrasil.gupy.io/jobs/12837003",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-11-10"
     },
     {
      "titulo": "Cyber Security Automation (SIEM/SOAR)",
      "local": "Barueri, SP, Brasil",
      "url": "https://vagaslogicalisbrasil.gupy.io/jobs/12453223",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-09-25"
     },
     {
      "titulo": "Security Specialist (Cisco)",
      "local": "São Paulo, SP, Brasil",
      "url": "https://vagaslogicalisbrasil.gupy.io/jobs/13038261",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-12-21"
     }
    ],
    "lido": "2026-12-26"
@@ -1510,7 +1698,8 @@
      "titulo": "Analista de SOC I - Monitoramento",
      "local": "Florianópolis, SC, Brasil",
      "url": "https://teltecsolutions.gupy.io/jobs/13074164",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-12-23"
     }
    ],
    "lido": "2026-12-26"
@@ -1528,13 +1717,15 @@
      "local": "Belo Horizonte, MG",
      "url": "https://itone.vagas.solides.com.br/vaga/951245",
      "ciber": true,
-     "banco": true
+     "banco": true,
+     "publicada": "2026-11-09"
     },
     {
      "titulo": "Analista de Segurança de Redes Sênior | Firewall Fortinet e Palo Alto",
      "local": "Belo Horizonte, MG",
      "url": "https://itone.vagas.solides.com.br/vaga/960616",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-12-01"
     }
    ],
    "lido": "2026-12-26"
@@ -1547,26 +1738,30 @@
      "titulo": "Administrador de Cibersegurança - Natal RN",
      "local": "Natal, RN, Brasil",
      "url": "https://vempralanlink.gupy.io/jobs/12694243",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-10-13"
     },
     {
      "titulo": "Administrador em segurança da informação – Sênior",
      "local": "Brasil",
      "url": "https://vempralanlink.gupy.io/jobs/12842537",
      "remoto": true,
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-11-05"
     },
     {
      "titulo": "Analista de Rede e Segurança da Informação - Vitória ES",
      "local": "Vitória, ES, Brasil",
      "url": "https://vempralanlink.gupy.io/jobs/13042447",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-12-17"
     },
     {
      "titulo": "Coordenador de Cybersegurança - Natal RN",
      "local": "Natal, RN, Brasil",
      "url": "https://vempralanlink.gupy.io/jobs/12694652",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-10-13"
     }
    ],
    "lido": "2026-12-26"
@@ -1585,13 +1780,15 @@
      "titulo": "Analista de Segurança Sênior - Tecnologia da Informação (Fortinet)",
      "local": "Belo Horizonte, MG",
      "url": "https://altasnet.vagas.solides.com.br/vaga/951651",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-11-11"
     },
     {
      "titulo": "Executivo de Vendas Hunter | TI e Cybersecurity",
      "local": "Belo Horizonte, MG",
      "url": "https://altasnet.vagas.solides.com.br/vaga/948493",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-11-05"
     }
    ],
    "lido": "2026-12-26"
@@ -1631,7 +1828,7 @@
    "lido": "2026-12-26"
   },
   "algar": {
-   "link": "bloqueia-robo",
+   "link": "ok",
    "conferido": "2026-12-26",
    "vagas": [
     {
@@ -1639,45 +1836,52 @@
      "local": "Brasil",
      "url": "https://algar.gupy.io/jobs/13075584",
      "remoto": true,
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-12-24"
     },
     {
      "titulo": "Analista de Privacidade e Governança de Dados | Pleno",
      "local": "Uberlândia, MG, Brasil",
      "url": "https://algar.gupy.io/jobs/13073271",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-12-24"
     },
     {
      "titulo": "Analista de Vulnerabilidades e Evidências | Blue Team (Pleno)",
      "local": "Uberlândia, MG, Brasil",
      "url": "https://algar.gupy.io/jobs/13075394",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-12-24"
     },
     {
      "titulo": "Analista Sênior de AppSec e Cloud",
      "local": "Brasil",
      "url": "https://algar.gupy.io/jobs/13075760",
      "remoto": true,
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-12-24"
     },
     {
      "titulo": "Analista Sênior de Defesa e Gestão do SOC - BlueTeam",
      "local": "Brasil",
      "url": "https://algar.gupy.io/jobs/13075546",
      "remoto": true,
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-12-24"
     },
     {
      "titulo": "Analista Sênior de Resposta a Incidentes e Evidências",
      "local": "Uberlândia, MG, Brasil",
      "url": "https://algar.gupy.io/jobs/13075489",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-12-24"
     },
     {
      "titulo": "Encarregado(a) de Dados (DPO) | Sênior",
      "local": "Uberlândia, MG, Brasil",
      "url": "https://algar.gupy.io/jobs/13075267",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-12-24"
     }
    ],
    "lido": "2026-12-26"
@@ -1702,20 +1906,23 @@
      "titulo": "22645-Analista de Segurança da Informação",
      "local": "São Paulo, SP, Brasil",
      "url": "https://globalhitss.gupy.io/jobs/13018971",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-12-22"
     },
     {
      "titulo": "22811-Analista de Segurança da Informação RACF JR",
      "local": "Brasília, DF, Brasil",
      "url": "https://globalhitss.gupy.io/jobs/12892566",
      "ciber": true,
-     "entrada": true
+     "entrada": true,
+     "publicada": "2026-11-19"
     },
     {
      "titulo": "22849-Especialista de Segurança da Informação",
      "local": "São Paulo, SP, Brasil",
      "url": "https://globalhitss.gupy.io/jobs/12994807",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-12-18"
     }
    ],
    "lido": "2026-12-26"
@@ -1791,19 +1998,24 @@
      "titulo": "Analista de Cybersecurity | ZTNA| Híbrido",
      "local": "São Paulo, SP, BR",
      "url": "https://vonbz.inhire.app/vagas/3b99dfe7-4450-46ac-bde7-459559dd00b4/analista-de-cybersecurity-ztna-hibrido",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-09-30",
+     "atualizada": "2026-12-02"
     },
     {
      "titulo": "Especialista em Proteção de Dados e Criptografia (KMS) | Híbrido | PJ | Cybersecurity",
      "local": "São Paulo, SP, BR",
      "url": "https://vonbz.inhire.app/vagas/1c098df0-44c2-4b6b-93cb-ce3599b91c2f/especialista-em-protecao-de-dados-e-criptografia-kms-hibrido-pj-cybersecurity",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-12-24"
     },
     {
      "titulo": "Especialista em SailPoint | Híbrido | PJ | Cybersecurity",
      "local": "São Paulo, SP, BR",
      "url": "https://vonbz.inhire.app/vagas/f829cabf-0792-4d78-ad55-55fe914af89c/especialista-em-sailpoint-hibrido-pj-cybersecurity",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-08-06",
+     "atualizada": "2026-12-07"
     }
    ],
    "lido": "2026-12-26"
@@ -1825,24 +2037,28 @@
      "local": "São Paulo, SP",
      "url": "https://ibliss.vagas.solides.com.br/vaga/963599",
      "ciber": true,
-     "entrada": true
+     "entrada": true,
+     "publicada": "2026-12-06"
     },
     {
      "titulo": "Arquiteto(a) de Soluções em Cibersegurança – Pré-Vendas de Serviços",
      "local": "São Paulo, SP",
      "url": "https://ibliss.vagas.solides.com.br/vaga/927082",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-09-23"
     },
     {
      "titulo": "Consultor de Segurança Ofensiva Sênior",
      "local": "São Paulo, SP",
      "url": "https://ibliss.vagas.solides.com.br/vaga/963598",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-12-06"
     },
     {
      "titulo": "Executivo de Vendas Senior",
      "local": "São Paulo, SP",
-     "url": "https://ibliss.vagas.solides.com.br/vaga/957379"
+     "url": "https://ibliss.vagas.solides.com.br/vaga/957379",
+     "publicada": "2026-11-23"
     }
    ],
    "lido": "2026-12-26"
@@ -1860,7 +2076,7 @@
    "conferido": "2026-12-26"
   },
   "resh": {
-   "link": "ok",
+   "link": "sem-resposta",
    "conferido": "2026-12-26"
   },
   "guardsi": {
@@ -1871,50 +2087,61 @@
      "titulo": "dasdsad",
      "local": "",
      "url": "https://guardsi.inhire.app/vagas/27e7771f-513c-4655-99af-7ca23ad5278d/dasdsad",
-     "remoto": true
+     "remoto": true,
+     "publicada": "2023-12-01"
     },
     {
      "titulo": "divulgacaotest",
      "local": "Acrelândia, AC, BR",
-     "url": "https://guardsi.inhire.app/vagas/a9d1c2db-94e2-451b-a91f-e2ccfd3881cd/divulgacaotest"
+     "url": "https://guardsi.inhire.app/vagas/a9d1c2db-94e2-451b-a91f-e2ccfd3881cd/divulgacaotest",
+     "publicada": "2025-02-26"
     },
     {
      "titulo": "oi",
      "local": "AD",
      "url": "https://guardsi.inhire.app/vagas/d6c8efa6-0432-40ab-9c86-ef739da8e123/oi",
-     "remoto": true
+     "remoto": true,
+     "publicada": "2025-10-06"
     },
     {
      "titulo": "test",
      "local": "Assis Brasil, AC, BR",
-     "url": "https://guardsi.inhire.app/vagas/6e7dea34-2c58-497d-b826-10af8d8aea6b/test"
+     "url": "https://guardsi.inhire.app/vagas/6e7dea34-2c58-497d-b826-10af8d8aea6b/test",
+     "publicada": "2025-09-24",
+     "atualizada": "2025-09-29"
     },
     {
      "titulo": "Vaga - Teste",
      "local": "BR",
      "url": "https://guardsi.inhire.app/vagas/7368a39c-d8ea-43ab-ac18-2bb02870c0fd/vaga-teste",
-     "remoto": true
+     "remoto": true,
+     "publicada": "2025-02-26"
     },
     {
      "titulo": "Vaga completa",
      "local": "Assis Brasil, AC, BR",
-     "url": "https://guardsi.inhire.app/vagas/0f1867fa-2f17-45ce-9c80-45e2dbf36a72/vaga-completa"
+     "url": "https://guardsi.inhire.app/vagas/0f1867fa-2f17-45ce-9c80-45e2dbf36a72/vaga-completa",
+     "publicada": "2025-09-29"
     },
     {
      "titulo": "Vaga de teste",
      "local": "Acrelândia, AC, BR",
-     "url": "https://guardsi.inhire.app/vagas/a331cd1a-2edf-4f65-81d9-33f1d8881630/vaga-de-teste"
+     "url": "https://guardsi.inhire.app/vagas/a331cd1a-2edf-4f65-81d9-33f1d8881630/vaga-de-teste",
+     "publicada": "2026-03-04"
     },
     {
      "titulo": "vaga teste",
      "local": "BR",
      "url": "https://guardsi.inhire.app/vagas/f2818d19-c6a7-4483-aaca-5d49b0c93a87/vaga-teste",
-     "remoto": true
+     "remoto": true,
+     "publicada": "2024-08-12"
     },
     {
      "titulo": "vaga TESTX",
      "local": "Água Branca, AL, BR",
-     "url": "https://guardsi.inhire.app/vagas/3a532bbf-0738-4a83-993d-1a50a3c2b995/vaga-testx"
+     "url": "https://guardsi.inhire.app/vagas/3a532bbf-0738-4a83-993d-1a50a3c2b995/vaga-testx",
+     "publicada": "2025-02-24",
+     "atualizada": "2025-09-26"
     }
    ],
    "lido": "2026-12-26"
@@ -1939,81 +2166,105 @@
      "titulo": "Analista de Infraestrutura - Serviço de Tratamento de Incidentes de Segurança da Informação (24x) - Rio de Janeiro",
      "local": "Rio de Janeiro, RJ, BR",
      "url": "https://deloitte.inhire.app/vagas/a9879688-1cd1-487d-951b-a2be04206e6e/analista-de-infraestrutura-servico-de-tratamento-de-incidentes-de-seguranca-da-informacao-24x-rio-de-janeiro",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-10-02",
+     "atualizada": "2026-12-22"
     },
     {
      "titulo": "Analista de Segurança da Informação - Processos e Governança de SI | Brasil",
      "local": "Recife, PE, BR",
      "url": "https://deloitte.inhire.app/vagas/c0aeb9d8-b1b3-4f08-aa07-8ee803346f1a/analista-de-seguranca-da-informacao-processos-e-governanca-de-si-brasil",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-12-18",
+     "atualizada": "2026-12-22"
     },
     {
      "titulo": "Analista de Segurança da Informação (Desenvolvimento de Aplicações) Pleno - Rio de Janeiro",
      "local": "Rio de Janeiro, RJ, BR",
      "url": "https://deloitte.inhire.app/vagas/953def9b-64f6-47aa-8d5a-410f0490f5e2/analista-de-seguranca-da-informacao-desenvolvimento-de-aplicacoes-pleno-rio-de-janeiro",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-12-10",
+     "atualizada": "2026-12-17"
     },
     {
      "titulo": "Analista de Segurança da Informação (Especialista em Incidentes) Sênior - Brasil",
      "local": "Rio de Janeiro, RJ, BR",
      "url": "https://deloitte.inhire.app/vagas/0be3a6e6-9bbf-4bfc-a3d6-0b8760ec1d85/analista-de-seguranca-da-informacao-especialista-em-incidentes-senior-brasil",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-12-18",
+     "atualizada": "2026-12-23"
     },
     {
      "titulo": "Analista de Segurança da Informação Especializado em Análise de Segurança da Informação Sênior - Brasil",
      "local": "Recife, PE, BR",
      "url": "https://deloitte.inhire.app/vagas/b830434c-aa5b-4521-af67-ae2b28fab91e/analista-de-seguranca-da-informacao-especializado-em-analise-de-seguranca-da-informacao-senior-brasil",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-12-18"
     },
     {
      "titulo": "Analista de Segurança da Informação Júnior | São Paulo",
      "local": "São Paulo, SP, BR",
      "url": "https://deloitte.inhire.app/vagas/16c5093d-83f8-4408-8654-f1701aaa942c/analista-de-seguranca-da-informacao-junior-sao-paulo",
      "ciber": true,
-     "entrada": true
+     "entrada": true,
+     "publicada": "2026-12-18",
+     "atualizada": "2026-12-24"
     },
     {
      "titulo": "Analista em Segurança da Informação - Serviço Especializado de Gestão de Continuidade de Negócios Sênior | Brasil",
      "local": "Recife, PE, BR",
      "url": "https://deloitte.inhire.app/vagas/35e25c40-1b3b-479b-87f4-f3b6cca5f7c2/analista-em-seguranca-da-informacao-servico-especializado-de-gestao-de-continuidade-de-negocios-senior-brasil",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-12-18"
     },
     {
      "titulo": "Arquiteto(a) CSIRT - Serviço Especializado para Automação Industrial e Predial - Brasil",
      "local": "Rio de Janeiro, RJ, BR",
      "url": "https://deloitte.inhire.app/vagas/41625ad9-a410-4431-b188-7e277c017a6b/arquiteto-a-csirt-servico-especializado-para-automacao-industrial-e-predial-brasil",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-11-10",
+     "atualizada": "2026-12-15"
     },
     {
      "titulo": "Banco de Talent | Analista de Segurança da Informação Sênior | Afirmativa para Pessoas com Deficiência - Brasil",
      "local": "BR",
      "url": "https://deloitte.inhire.app/vagas/fd69f827-6081-4a03-b702-4cdaaa041488/banco-de-talent-analista-de-seguranca-da-informacao-senior-afirmativa-para-pessoas-com-deficiencia-brasil",
      "remoto": true,
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-08-14",
+     "atualizada": "2026-12-15"
     },
     {
      "titulo": "Consultor de Gestão de Vulnerabilidades Sênior - Rio de Janeiro",
      "local": "Rio de Janeiro, RJ, BR",
      "url": "https://deloitte.inhire.app/vagas/4dfdda92-0fbf-46c3-85eb-d155bdf36304/consultor-de-gestao-de-vulnerabilidades-senior-rio-de-janeiro",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-12-10",
+     "atualizada": "2026-12-21"
     },
     {
      "titulo": "Consultor(a) CSIRT - Serviço de Tratamento de Incidentes de Segurança da Informação - Rio de Janeiro",
      "local": "Rio de Janeiro, RJ, BR",
      "url": "https://deloitte.inhire.app/vagas/67bb4215-0aeb-4bf9-b242-192be0eb60ad/consultor-a-csirt-servico-de-tratamento-de-incidentes-de-seguranca-da-informacao-rio-de-janeiro",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-12-10",
+     "atualizada": "2026-12-16"
     },
     {
      "titulo": "Consultor(a) CyberArk PAM Sênior - Brasil",
      "local": "Recife, PE, BR",
      "url": "https://deloitte.inhire.app/vagas/291ac36b-e88d-464f-9ec9-fdfb714fe49c/consultor-a-cyberark-pam-senior-brasil",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-12-07",
+     "atualizada": "2026-12-10"
     },
     {
      "titulo": "Consultor(a) de Segurança da Informação - Serviço Especializado para Nuvem - Brasil",
      "local": "Recife, PE, BR",
      "url": "https://deloitte.inhire.app/vagas/56a03293-3354-4f6e-afd8-2be5a763012f/consultor-a-de-seguranca-da-informacao-servico-especializado-para-nuvem-brasil",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-12-10",
+     "atualizada": "2026-12-14"
     }
    ],
    "lido": "2026-12-26"
@@ -2034,31 +2285,41 @@
      "titulo": "Analista SecOps & FinOps Pleno (Azure)",
      "local": "São Paulo, SP, BR",
      "url": "https://kpmg.inhire.app/vagas/b388ccd9-3763-41d7-9929-c6d6f33ecdab/analista-secops-finops-pleno-azure",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-10-15",
+     "atualizada": "2026-12-02"
     },
     {
      "titulo": "Consultor Pleno - Financial Risk Management (FRM) | Regulatório, GRC e Controles",
      "local": "São Paulo, SP, BR",
      "url": "https://kpmg.inhire.app/vagas/5b0e10d4-3dba-49d2-8efd-6453e06cd12c/consultor-pleno-financial-risk-management-frm-regulatorio-grc-e-controles",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-10-09",
+     "atualizada": "2026-11-23"
     },
     {
      "titulo": "Consultor Sênior - Financial Risk Management (FRM) | Regulatório, GRC e Controles",
      "local": "São Paulo, SP, BR",
      "url": "https://kpmg.inhire.app/vagas/8072a12e-beed-40ef-901a-d59a2a170663/consultor-senior-financial-risk-management-frm-regulatorio-grc-e-controles",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-11-23",
+     "atualizada": "2026-12-11"
     },
     {
      "titulo": "Consultor sênior em Pentest e Segurança Ofensiva",
      "local": "São Paulo, SP, BR",
      "url": "https://kpmg.inhire.app/vagas/43fad2af-ec3e-49cd-ab77-4c9582039767/consultor-senior-em-pentest-e-seguranca-ofensiva",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-10-23",
+     "atualizada": "2026-12-15"
     },
     {
      "titulo": "Gerente - Cyber Security Microsoft",
      "local": "São Paulo, SP, BR",
      "url": "https://kpmg.inhire.app/vagas/b019b8dc-49b5-4f8f-a7d9-74f596162e39/gerente-cyber-security-microsoft",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-10-26",
+     "atualizada": "2026-12-01"
     }
    ],
    "lido": "2026-12-26"
@@ -2104,7 +2365,8 @@
      "titulo": "Cyber Incident Response Analyst - Night Shift",
      "local": "São Paulo, Brazil",
      "url": "https://apply.workable.com/j/9CAAB588D0",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-12-15"
     }
    ],
    "lido": "2026-12-26"
@@ -2130,7 +2392,7 @@
    "lido": "2026-12-26"
   },
   "zup": {
-   "link": "bloqueia-robo",
+   "link": "ok",
    "conferido": "2026-12-26",
    "vagas": [],
    "lido": "2026-12-26"
@@ -2193,7 +2455,7 @@
    "conferido": "2026-12-26"
   },
   "aiqon": {
-   "link": "bloqueia-robo",
+   "link": "ok",
    "conferido": "2026-12-26"
   },
   "esy": {
@@ -2220,7 +2482,7 @@
    "conferido": "2026-12-26"
   },
   "td-synnex": {
-   "link": "ok",
+   "link": "bloqueia-robo",
    "conferido": "2026-12-26",
    "vagas": [],
    "lido": "2026-12-26",
@@ -2249,7 +2511,8 @@
      "titulo": "Gerente de Produtos / Cibersegurança",
      "local": "São Paulo, SP, BR",
      "url": "https://wdcnetworks.inhire.app/vagas/c6a33fe2-3fc8-4c03-9e1a-e2d4ad32b553/gerente-de-produtos-ciberseguranca",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-11-24"
     }
    ],
    "lido": "2026-12-26"
@@ -2268,7 +2531,9 @@
      "titulo": "Analista de Serviços SR (Security)",
      "local": "São Paulo, SP, BR",
      "url": "https://brasoftware.inhire.app/vagas/3cbce922-4bc7-43af-b3de-811fda3cc232/analista-de-servicos-sr-security",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-05-12",
+     "atualizada": "2026-11-13"
     }
    ],
    "lido": "2026-12-26"
@@ -2312,7 +2577,9 @@
      "local": "Remote (US/CAN/LATAM)",
      "url": "https://job-boards.greenhouse.io/securityscorecard/jobs/8324966",
      "remoto": true,
-     "latam": true
+     "latam": true,
+     "publicada": "2026-10-26",
+     "atualizada": "2026-11-11"
     },
     {
      "titulo": "Senior Security Engineer",
@@ -2320,7 +2587,9 @@
      "url": "https://job-boards.greenhouse.io/securityscorecard/jobs/8334213",
      "remoto": true,
      "ciber": true,
-     "latam": true
+     "latam": true,
+     "publicada": "2026-10-29",
+     "atualizada": "2026-11-20"
     },
     {
      "titulo": "Senior Security Engineer, Internet Scanning & Detection",
@@ -2328,14 +2597,17 @@
      "url": "https://job-boards.greenhouse.io/securityscorecard/jobs/8417741",
      "remoto": true,
      "ciber": true,
-     "latam": true
+     "latam": true,
+     "publicada": "2026-11-25",
+     "atualizada": "2026-12-04"
     },
     {
      "titulo": "Senior Staff Site Reliability Engineer",
      "local": "Remote (US/CAN/LATAM)",
      "url": "https://job-boards.greenhouse.io/securityscorecard/jobs/8350285",
      "remoto": true,
-     "latam": true
+     "latam": true,
+     "publicada": "2026-11-20"
     }
    ],
    "lido": "2026-12-26"
@@ -2438,7 +2710,8 @@
      "titulo": "Sales Apprentice",
      "local": "São Paulo, SP, Brazil, BR",
      "url": "https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/25002",
-     "entrada": true
+     "entrada": true,
+     "publicada": "2026-11-24"
     }
    ],
    "lido": "2026-12-26"
@@ -2644,21 +2917,23 @@
    "falha": "429 em crowdstrike.wd5.myworkdayjobs.com"
   },
   "check-point": {
-   "link": "bloqueia-robo",
+   "link": "sem-resposta",
    "conferido": "2026-12-26",
    "vagas": [
     {
      "titulo": "Advanced Technical Account Manager",
      "local": "São Paulo, SP, Brasil",
      "url": "https://jobs.smartrecruiters.com/CheckPointSoftwareTechnologies2/744000165258469",
-     "remoto": true
+     "remoto": true,
+     "publicada": "2026-12-04"
     },
     {
      "titulo": "Security Engineer",
      "local": "Brasília, DF, Brasil",
      "url": "https://jobs.smartrecruiters.com/CheckPointSoftwareTechnologies2/744000166297839",
      "remoto": true,
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-12-09"
     }
    ],
    "lido": "2026-12-26"
@@ -2688,13 +2963,15 @@
      "titulo": "Channel Account Executive - MSSP (Spanish, Portuguese, and English)",
      "local": "Brazil",
      "url": "https://jobs.ashbyhq.com/sophos/5320f5d9-00f6-4b5f-a3db-ea6ecbbad790",
-     "remoto": true
+     "remoto": true,
+     "publicada": "2026-11-20"
     },
     {
      "titulo": "Senior Customer Success Manager (Bilingual - Spanish/Portuguese and English)",
      "local": "Brazil",
      "url": "https://jobs.ashbyhq.com/sophos/95f0f4c3-3ce6-42fd-acd8-fb140f4bb282",
-     "remoto": true
+     "remoto": true,
+     "publicada": "2026-11-19"
     }
    ],
    "lido": "2026-12-26"
@@ -2712,12 +2989,14 @@
     {
      "titulo": "DevOps Engineer",
      "local": "São Paulo, Brazil, Santa Rita Do Sapucai, Brazil",
-     "url": "https://jobs.lever.co/watchguard/b698ed83-2778-4841-893e-a5dd310abd7d"
+     "url": "https://jobs.lever.co/watchguard/b698ed83-2778-4841-893e-a5dd310abd7d",
+     "publicada": "2026-10-20"
     },
     {
      "titulo": "Senior Software Engineer",
      "local": "São Paulo, Brazil, Santa Rita Do Sapucai, Brazil",
-     "url": "https://jobs.lever.co/watchguard/8e510500-bfac-402b-b90a-b740114577b0"
+     "url": "https://jobs.lever.co/watchguard/8e510500-bfac-402b-b90a-b740114577b0",
+     "publicada": "2026-12-17"
     }
    ],
    "lido": "2026-12-26"
@@ -2730,12 +3009,15 @@
      "titulo": "Sales Account Executive - Majors",
      "local": "Remote - Brazil",
      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5324872007",
-     "remoto": true
+     "remoto": true,
+     "publicada": "2026-12-17"
     },
     {
      "titulo": "Senior Sales Engineer - Brazil",
      "local": "Brazil - Update Location",
-     "url": "https://job-boards.greenhouse.io/zscaler/jobs/5324892007"
+     "url": "https://job-boards.greenhouse.io/zscaler/jobs/5324892007",
+     "publicada": "2026-12-16",
+     "atualizada": "2026-12-17"
     }
    ],
    "lido": "2026-12-26"
@@ -2747,22 +3029,30 @@
     {
      "titulo": "Channel Solutions Engineer",
      "local": "Brazil",
-     "url": "https://www.netskope.com/company/careers/open-positions/?gh_jid=8446456"
+     "url": "https://www.netskope.com/company/careers/open-positions/?gh_jid=8446456",
+     "publicada": "2026-12-09",
+     "atualizada": "2026-12-16"
     },
     {
      "titulo": "Solutions Engineer",
      "local": "Brazil",
-     "url": "https://www.netskope.com/company/careers/open-positions/?gh_jid=8446454"
+     "url": "https://www.netskope.com/company/careers/open-positions/?gh_jid=8446454",
+     "publicada": "2026-12-08",
+     "atualizada": "2026-12-16"
     },
     {
      "titulo": "Staff Site Reliability Engineer",
      "local": "Brazil",
-     "url": "https://www.netskope.com/company/careers/open-positions/?gh_jid=8155681"
+     "url": "https://www.netskope.com/company/careers/open-positions/?gh_jid=8155681",
+     "publicada": "2026-08-25",
+     "atualizada": "2026-12-15"
     },
     {
      "titulo": "Territory Sales Manager (Mid-Market)",
      "local": "Brazil",
-     "url": "https://www.netskope.com/company/careers/open-positions/?gh_jid=8446653"
+     "url": "https://www.netskope.com/company/careers/open-positions/?gh_jid=8446653",
+     "publicada": "2026-12-04",
+     "atualizada": "2026-12-16"
     }
    ],
    "lido": "2026-12-26"
@@ -2781,23 +3071,30 @@
      "titulo": "Business Development Representative (BDR), LATAM Portuguese Speaking",
      "local": "Hybrid",
      "url": "https://boards.greenhouse.io/cloudflare/jobs/8234270?gh_jid=8234270",
-     "latam": true
+     "latam": true,
+     "publicada": "2026-09-29",
+     "atualizada": "2026-12-04"
     },
     {
      "titulo": "Business Development Representative (BDR), LATAM Spanish Speaking",
      "local": "Hybrid",
      "url": "https://boards.greenhouse.io/cloudflare/jobs/7991345?gh_jid=7991345",
-     "latam": true
+     "latam": true,
+     "publicada": "2026-06-11",
+     "atualizada": "2026-12-04"
     },
     {
      "titulo": "Senior Enterprise Account Executive - Brazil",
      "local": "Hybrid",
-     "url": "https://boards.greenhouse.io/cloudflare/jobs/8442777?gh_jid=8442777"
+     "url": "https://boards.greenhouse.io/cloudflare/jobs/8442777?gh_jid=8442777",
+     "publicada": "2026-12-04"
     },
     {
      "titulo": "Senior Solutions Engineer, Cloudflare One (SASE/SSE) - Brazil",
      "local": "Distributed",
-     "url": "https://boards.greenhouse.io/cloudflare/jobs/8415399?gh_jid=8415399"
+     "url": "https://boards.greenhouse.io/cloudflare/jobs/8415399?gh_jid=8415399",
+     "publicada": "2026-11-24",
+     "atualizada": "2026-12-16"
     }
    ],
    "lido": "2026-12-26"
@@ -2867,7 +3164,8 @@
     {
      "titulo": "Regional Alliance Manager, Brazil",
      "local": "S.AMER",
-     "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8465389"
+     "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8465389",
+     "publicada": "2026-12-11"
     }
    ],
    "lido": "2026-12-26"
@@ -2880,7 +3178,7 @@
    "lido": "2026-12-26"
   },
   "beyondtrust": {
-   "link": "ok",
+   "link": "bloqueia-robo",
    "vagas": [],
    "lido": "2026-12-26",
    "conferido": "2026-12-26"
@@ -2892,7 +3190,8 @@
     {
      "titulo": "Regional Sales Director - LATAM",
      "local": "Home Office (Brazil), Brazil",
-     "url": "https://jobs.ashbyhq.com/delinea/fa00bc9c-676d-450b-b131-1dc48d8cddc8"
+     "url": "https://jobs.ashbyhq.com/delinea/fa00bc9c-676d-450b-b131-1dc48d8cddc8",
+     "publicada": "2026-12-15"
     }
    ],
    "lido": "2026-12-26"
@@ -2926,7 +3225,9 @@
     {
      "titulo": "Commercial Named Account Executive, Brazil",
      "local": "São Paulo, Brazil",
-     "url": "https://job-boards.greenhouse.io/yubico/jobs/4462783009"
+     "url": "https://job-boards.greenhouse.io/yubico/jobs/4462783009",
+     "publicada": "2026-11-10",
+     "atualizada": "2026-12-22"
     }
    ],
    "lido": "2026-12-26"
@@ -2963,13 +3264,17 @@
      "titulo": "Technical Support Engineer - Bilingual English/Portuguese – Brasil/ São Paulo (Remote)",
      "local": "Brazil - Remote",
      "url": "https://job-boards.greenhouse.io/tenableinc/jobs/5511752008",
-     "remoto": true
+     "remoto": true,
+     "publicada": "2026-12-15",
+     "atualizada": "2026-12-21"
     },
     {
      "titulo": "Territory Account Manager - Enterprise",
      "local": "Brazil - Remote",
      "url": "https://job-boards.greenhouse.io/tenableinc/jobs/5510497008",
-     "remoto": true
+     "remoto": true,
+     "publicada": "2026-12-14",
+     "atualizada": "2026-12-21"
     }
    ],
    "lido": "2026-12-26"
@@ -3023,7 +3328,9 @@
      "titulo": "Principal Solutions Architect, Security Specialist",
      "local": "Brazil",
      "url": "https://jobs.elastic.co/jobs?gh_jid=8011801&gh_jid=8011801",
-     "ciber": true
+     "ciber": true,
+     "publicada": "2026-06-18",
+     "atualizada": "2026-12-08"
     }
    ],
    "lido": "2026-12-26"
@@ -3093,67 +3400,91 @@
     {
      "titulo": "Customer Onboarding Consultant (Fluent in English)",
      "local": "São Paulo, Brazil",
-     "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8761421002"
+     "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8761421002",
+     "publicada": "2026-08-28",
+     "atualizada": "2026-11-25"
     },
     {
      "titulo": "Customer Onboarding Manager (Hybrid in São Paulo) (Fluent in English)",
      "local": "São Paulo, Brazil",
-     "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8970533002"
+     "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8970533002",
+     "publicada": "2026-12-03",
+     "atualizada": "2026-12-08"
     },
     {
      "titulo": "Customer Success Manager (SMB) (Hybrid) (Fluent in English)",
      "local": "São Paulo, Brazil",
-     "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8549019002"
+     "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8549019002",
+     "publicada": "2026-05-15",
+     "atualizada": "2026-12-21"
     },
     {
      "titulo": "Customer Success Team Lead (SMB) (Hybrid) (Fluent in English)",
      "local": "São Paulo, Brazil",
-     "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8842510002"
+     "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8842510002",
+     "publicada": "2026-09-24",
+     "atualizada": "2026-12-22"
     },
     {
      "titulo": "Customer Success Team Lead (Tech Touch) (Hybrid) (Fluent in English)",
      "local": "São Paulo, Brazil",
-     "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8842515002"
+     "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8842515002",
+     "publicada": "2026-09-24",
+     "atualizada": "2026-11-25"
     },
     {
      "titulo": "Global Talent Operations Specialist (Hybrid) (Fluent in English)",
      "local": "São Paulo, Brazil",
-     "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8982610002"
+     "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8982610002",
+     "publicada": "2026-12-11",
+     "atualizada": "2026-12-18"
     },
     {
      "titulo": "IT Core Support (Position located in São Paulo) (Fluent in English)",
      "local": "São Paulo, Brazil",
-     "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8986914002"
+     "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8986914002",
+     "publicada": "2026-12-16"
     },
     {
      "titulo": "Senior Data Engineer (Remote in Brazil)",
      "local": "Brazil",
-     "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8831373002"
+     "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8831373002",
+     "publicada": "2026-09-24",
+     "atualizada": "2026-11-25"
     },
     {
      "titulo": "Senior Software Engineer (Fluent in English)",
      "local": "São Paulo, Brazil",
-     "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8962860002"
+     "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8962860002",
+     "publicada": "2026-11-25"
     },
     {
      "titulo": "Snr. Manager, Customer Success (SMB) (Hybrid) (Fluent in English)",
      "local": "São Paulo, Brazil",
-     "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8618415002"
+     "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8618415002",
+     "publicada": "2026-07-02",
+     "atualizada": "2026-12-22"
     },
     {
      "titulo": "Snr. Site Reliability Engineer (Remote in Brazil)",
      "local": "São Paulo, Brazil",
-     "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8857067002"
+     "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8857067002",
+     "publicada": "2026-09-30",
+     "atualizada": "2026-11-25"
     },
     {
      "titulo": "Snr. Software Engineer",
      "local": "São Paulo, Brazil",
-     "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8943062002"
+     "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8943062002",
+     "publicada": "2026-11-13",
+     "atualizada": "2026-11-25"
     },
     {
      "titulo": "Staff Site Reliability Engineer (Remote in Brazil)",
      "local": "São Paulo, Brazil",
-     "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8857082002"
+     "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8857082002",
+     "publicada": "2026-09-30",
+     "atualizada": "2026-11-25"
     }
    ],
    "lido": "2026-12-26"
@@ -3189,7 +3520,7 @@
    "lido": "2026-12-26"
   },
   "lumu": {
-   "link": "bloqueia-robo",
+   "link": "ok",
    "conferido": "2026-12-26"
   },
   "darktrace": {
@@ -3247,13 +3578,17 @@
      "titulo": "Manager, Solutions Support Engineering - São Paulo (SP), Brazil",
      "local": "Remote - Brazil",
      "url": "https://www.wiz.io/careers/job/4709330006/:title?gh_jid=4709330006",
-     "remoto": true
+     "remoto": true,
+     "publicada": "2026-09-08",
+     "atualizada": "2026-12-16"
     },
     {
      "titulo": "Solutions Support Engineer, São Paulo (SP), Brazil",
      "local": "Remote - Brazil",
      "url": "https://www.wiz.io/careers/job/4710117006/:title?gh_jid=4710117006",
-     "remoto": true
+     "remoto": true,
+     "publicada": "2026-09-03",
+     "atualizada": "2026-11-20"
     }
    ],
    "lido": "2026-12-26"
@@ -3266,7 +3601,8 @@
      "titulo": "Senior Solutions Engineer - Portuguese Speaking",
      "local": "Brazil - Remote, Brazil",
      "url": "https://jobs.ashbyhq.com/Snyk/ae1dc86c-8dba-48d0-b6b5-cf71f735e422",
-     "remoto": true
+     "remoto": true,
+     "publicada": "2026-11-20"
     }
    ],
    "lido": "2026-12-26"
@@ -3352,7 +3688,8 @@
     {
      "titulo": "Account Executive, LatAm - Brazil",
      "local": "Sao Paulo, Brazil",
-     "url": "https://www.rubrik.com/company/careers/departments/job.8399431?gh_jid=8399431"
+     "url": "https://www.rubrik.com/company/careers/departments/job.8399431?gh_jid=8399431",
+     "publicada": "2026-12-14"
     }
    ],
    "lido": "2026-12-26"
@@ -3410,6 +3747,7 @@
      "local": "Itabira, Minas Gerais, Brasil",
      "url": "https://valenetcarreiras.gupy.io/jobs/12740065",
      "ciber": true,
+     "publicada": "2026-11-27",
      "empresa": "Valenet Carreiras",
      "pagina": "https://valenetcarreiras.gupy.io/"
     },
@@ -3419,6 +3757,7 @@
      "url": "https://cxpbrasil.gupy.io/jobs/12975915",
      "ciber": true,
      "entrada": true,
+     "publicada": "2026-12-02",
      "empresa": "CXP Brasil",
      "pagina": "https://cxpbrasil.gupy.io/"
     },
@@ -3428,6 +3767,7 @@
      "url": "https://kryptus.gupy.io/jobs/13052030",
      "remoto": true,
      "ciber": true,
+     "publicada": "2026-12-18",
      "empresa": "Kryptus",
      "pagina": "https://kryptus.gupy.io/"
     },
@@ -3437,6 +3777,7 @@
      "url": "https://mtpbrasil.gupy.io/jobs/13054097",
      "remoto": true,
      "ciber": true,
+     "publicada": "2026-12-21",
      "empresa": "MTP Métodos e Tecnologia – Brasil",
      "pagina": "https://mtpbrasil.gupy.io/"
     },
@@ -3445,6 +3786,7 @@
      "local": "São Paulo, São Paulo, Brasil",
      "url": "https://globalhitss.gupy.io/jobs/13018971",
      "ciber": true,
+     "publicada": "2026-12-22",
      "empresa": "Hitss Brasil",
      "pagina": "https://globalhitss.gupy.io/"
     },
@@ -3454,6 +3796,7 @@
      "url": "https://globalhitss.gupy.io/jobs/12892566",
      "ciber": true,
      "entrada": true,
+     "publicada": "2026-11-19",
      "empresa": "Hitss Brasil",
      "pagina": "https://globalhitss.gupy.io/"
     },
@@ -3462,6 +3805,7 @@
      "local": "São Paulo, São Paulo, Brasil",
      "url": "https://globalhitss.gupy.io/jobs/12994807",
      "ciber": true,
+     "publicada": "2026-12-18",
      "empresa": "Hitss Brasil",
      "pagina": "https://globalhitss.gupy.io/"
     },
@@ -3470,6 +3814,7 @@
      "local": "Natal, Rio Grande do Norte, Brasil",
      "url": "https://vempralanlink.gupy.io/jobs/12694243",
      "ciber": true,
+     "publicada": "2026-10-13",
      "empresa": "Lanlink Informática",
      "pagina": "https://vempralanlink.gupy.io/"
     },
@@ -3479,6 +3824,7 @@
      "url": "https://vempralanlink.gupy.io/jobs/12842537",
      "remoto": true,
      "ciber": true,
+     "publicada": "2026-11-05",
      "empresa": "Lanlink Informática",
      "pagina": "https://vempralanlink.gupy.io/"
     },
@@ -3487,6 +3833,7 @@
      "local": "São Paulo, São Paulo, Brasil",
      "url": "https://stefanini.gupy.io/jobs/12480529",
      "ciber": true,
+     "publicada": "2026-09-18",
      "empresa": "Stefanini Group",
      "pagina": "https://stefanini.gupy.io/"
     },
@@ -3495,6 +3842,7 @@
      "local": "São Paulo, São Paulo, Brasil",
      "url": "https://stefanini.gupy.io/jobs/12951033",
      "ciber": true,
+     "publicada": "2026-11-27",
      "empresa": "Stefanini Group",
      "pagina": "https://stefanini.gupy.io/"
     },
@@ -3503,6 +3851,7 @@
      "local": "São Paulo, São Paulo, Brasil",
      "url": "https://abtatividades.gupy.io/jobs/11957551",
      "ciber": true,
+     "publicada": "2026-08-05",
      "empresa": "ABT Atividades",
      "pagina": "https://abtatividades.gupy.io/"
     },
@@ -3511,6 +3860,7 @@
      "local": "São Paulo, São Paulo, Brasil",
      "url": "https://genial.gupy.io/jobs/12937354",
      "ciber": true,
+     "publicada": "2026-11-24",
      "empresa": "Genial Investimentos",
      "pagina": "https://genial.gupy.io/"
     },
@@ -3519,6 +3869,7 @@
      "local": "Brasília, Distrito Federal, Brasil",
      "url": "https://ishtecnologia.gupy.io/jobs/12929586",
      "ciber": true,
+     "publicada": "2026-12-18",
      "empresa": "ISH Tecnologia",
      "pagina": "https://ishtecnologia.gupy.io/"
     },
@@ -3527,6 +3878,7 @@
      "local": "Cuiabá, Mato Grosso, Brasil",
      "url": "https://visioncybersecurity.gupy.io/jobs/12203240",
      "ciber": true,
+     "publicada": "2026-09-25",
      "empresa": "Vision Cybersecurity",
      "pagina": "https://visioncybersecurity.gupy.io/"
     },
@@ -3535,6 +3887,7 @@
      "local": "São Paulo, São Paulo, Brasil",
      "url": "https://stefanini.gupy.io/jobs/13021860",
      "ciber": true,
+     "publicada": "2026-12-14",
      "empresa": "Stefanini Group",
      "pagina": "https://stefanini.gupy.io/"
     },
@@ -3543,6 +3896,7 @@
      "local": "Resende, Rio de Janeiro, Brasil",
      "url": "https://vwgs-sam.gupy.io/jobs/12938929",
      "ciber": true,
+     "publicada": "2026-11-24",
      "empresa": "Volkswagen Group Services South America",
      "pagina": "https://vwgs-sam.gupy.io/"
     },
@@ -3551,6 +3905,7 @@
      "local": "Sorocaba, São Paulo, Brasil",
      "url": "https://afinz.gupy.io/jobs/12753443",
      "ciber": true,
+     "publicada": "2026-10-23",
      "empresa": "Afinz",
      "pagina": "https://afinz.gupy.io/"
     },
@@ -3559,6 +3914,7 @@
      "local": "São Paulo, São Paulo, Brasil",
      "url": "https://iav.gupy.io/jobs/7100494",
      "ciber": true,
+     "publicada": "2024-04-30",
      "empresa": "IAV",
      "pagina": "https://iav.gupy.io/"
     },
@@ -3567,6 +3923,7 @@
      "local": "São Paulo, São Paulo, Brasil",
      "url": "https://software.gupy.io/jobs/13041637",
      "ciber": true,
+     "publicada": "2026-12-16",
      "empresa": "Software.com.br",
      "pagina": "https://software.gupy.io/"
     },
@@ -3575,6 +3932,7 @@
      "local": "São Paulo, São Paulo, Brasil",
      "url": "https://befly.gupy.io/jobs/12739294",
      "ciber": true,
+     "publicada": "2026-11-09",
      "empresa": "BeFly",
      "pagina": "https://befly.gupy.io/"
     },
@@ -3583,6 +3941,7 @@
      "local": "São Paulo, São Paulo, Brasil",
      "url": "https://vemproitau.gupy.io/jobs/12942879",
      "ciber": true,
+     "publicada": "2026-11-26",
      "empresa": "Itaú Unibanco",
      "pagina": "https://vemproitau.gupy.io/"
     },
@@ -3592,6 +3951,7 @@
      "url": "https://asaas.gupy.io/jobs/12440129",
      "remoto": true,
      "ciber": true,
+     "publicada": "2026-09-22",
      "empresa": "Asaas",
      "pagina": "https://asaas.gupy.io/"
     },
@@ -3600,6 +3960,7 @@
      "local": "São Paulo, São Paulo, Brasil",
      "url": "https://vagaslogicalisbrasil.gupy.io/jobs/12837003",
      "ciber": true,
+     "publicada": "2026-11-10",
      "empresa": "Logicalis",
      "pagina": "https://vagaslogicalisbrasil.gupy.io/"
     },
@@ -3608,6 +3969,7 @@
      "local": "Guariba, São Paulo, Brasil",
      "url": "https://sicoobpro.gupy.io/jobs/13061669",
      "ciber": true,
+     "publicada": "2026-12-21",
      "empresa": "Sicoob PRO",
      "pagina": "https://sicoobpro.gupy.io/"
     },
@@ -3616,6 +3978,7 @@
      "local": "Barueri, São Paulo, Brasil",
      "url": "https://engemonit.gupy.io/jobs/12896871",
      "ciber": true,
+     "publicada": "2026-11-16",
      "empresa": "Engemon IT",
      "pagina": "https://engemonit.gupy.io/"
     },
@@ -3624,6 +3987,7 @@
      "local": "Brasília, Distrito Federal, Brasil",
      "url": "https://ishtecnologia.gupy.io/jobs/13010005",
      "ciber": true,
+     "publicada": "2026-12-18",
      "empresa": "ISH Tecnologia",
      "pagina": "https://ishtecnologia.gupy.io/"
     },
@@ -3632,6 +3996,7 @@
      "local": "Brasília, Distrito Federal, Brasil",
      "url": "https://ishtecnologia.gupy.io/jobs/12941505",
      "ciber": true,
+     "publicada": "2026-12-10",
      "empresa": "ISH Tecnologia",
      "pagina": "https://ishtecnologia.gupy.io/"
     },
@@ -3640,6 +4005,7 @@
      "local": "Uberlândia, Minas Gerais, Brasil",
      "url": "https://socialbank.gupy.io/jobs/4505388",
      "ciber": true,
+     "publicada": "2023-03-24",
      "empresa": "Social Bank",
      "pagina": "https://socialbank.gupy.io/",
      "fechada": true
@@ -3650,6 +4016,7 @@
      "url": "https://getatende.gupy.io/jobs/13064379",
      "ciber": true,
      "entrada": true,
+     "publicada": "2026-12-22",
      "empresa": "Get Atende",
      "pagina": "https://getatende.gupy.io/"
     },
@@ -3658,6 +4025,7 @@
      "local": "São Paulo, São Paulo, Brasil",
      "url": "https://pagaleve.gupy.io/jobs/12883445",
      "ciber": true,
+     "publicada": "2026-11-12",
      "empresa": "Pagaleve",
      "pagina": "https://pagaleve.gupy.io/"
     },
@@ -3666,6 +4034,7 @@
      "local": "Londrina, Paraná, Brasil",
      "url": "https://sisprimedobrasil.gupy.io/jobs/12605817",
      "ciber": true,
+     "publicada": "2026-09-25",
      "empresa": "Sisprime do Brasil",
      "pagina": "https://sisprimedobrasil.gupy.io/"
     },
@@ -3675,6 +4044,7 @@
      "url": "https://mentore.gupy.io/jobs/12836387",
      "ciber": true,
      "entrada": true,
+     "publicada": "2026-12-15",
      "empresa": "Mêntore",
      "pagina": "https://mentore.gupy.io/"
     },
@@ -3683,6 +4053,7 @@
      "local": "São Paulo, São Paulo, Brasil",
      "url": "https://vemproitau.gupy.io/jobs/12748632",
      "ciber": true,
+     "publicada": "2026-10-27",
      "empresa": "Itaú Unibanco",
      "pagina": "https://vemproitau.gupy.io/"
     },
@@ -3691,6 +4062,7 @@
      "local": "Cachoeiro de Itapemirim, Espírito Santo, Brasil",
      "url": "https://unimedsulcapixaba.gupy.io/jobs/13020269",
      "ciber": true,
+     "publicada": "2026-12-11",
      "empresa": "Unimed Sul Capixaba",
      "pagina": "https://unimedsulcapixaba.gupy.io/"
     },
@@ -3699,6 +4071,7 @@
      "local": "São Paulo, São Paulo, Brasil",
      "url": "https://cogna.gupy.io/jobs/12952964",
      "ciber": true,
+     "publicada": "2026-11-30",
      "empresa": "Cogna Educação",
      "pagina": "https://cogna.gupy.io/"
     },
@@ -3707,6 +4080,7 @@
      "local": "Uberlândia, Minas Gerais, Brasil",
      "url": "https://algar.gupy.io/jobs/13073271",
      "ciber": true,
+     "publicada": "2026-12-24",
      "empresa": "Algar",
      "pagina": "https://algar.gupy.io/"
     },
@@ -3715,6 +4089,7 @@
      "local": "Araruama, Rio de Janeiro, Brasil",
      "url": "https://unimed-araruama.gupy.io/jobs/13071765",
      "ciber": true,
+     "publicada": "2026-12-23",
      "empresa": "Unimed Araruama",
      "pagina": "https://unimed-araruama.gupy.io/"
     },
@@ -3723,6 +4098,7 @@
      "local": "São Paulo, São Paulo, Brasil",
      "url": "https://mentore.gupy.io/jobs/12976585",
      "ciber": true,
+     "publicada": "2026-12-02",
      "empresa": "Mêntore",
      "pagina": "https://mentore.gupy.io/"
     },
@@ -3732,6 +4108,7 @@
      "url": "https://pagaleve.gupy.io/jobs/12855363",
      "remoto": true,
      "ciber": true,
+     "publicada": "2026-11-09",
      "empresa": "Pagaleve",
      "pagina": "https://pagaleve.gupy.io/"
     },
@@ -3740,6 +4117,7 @@
      "local": "Vitória, Espírito Santo, Brasil",
      "url": "https://vempralanlink.gupy.io/jobs/13042447",
      "ciber": true,
+     "publicada": "2026-12-17",
      "empresa": "Lanlink Informática",
      "pagina": "https://vempralanlink.gupy.io/"
     },
@@ -3749,6 +4127,7 @@
      "url": "https://unicredbr.gupy.io/jobs/12898843",
      "remoto": true,
      "ciber": true,
+     "publicada": "2026-11-17",
      "empresa": "Unicred",
      "pagina": "https://unicredbr.gupy.io/"
     },
@@ -3757,6 +4136,7 @@
      "local": "Brasília, Distrito Federal, Brasil",
      "url": "https://ishtecnologia.gupy.io/jobs/13054399",
      "ciber": true,
+     "publicada": "2026-12-18",
      "empresa": "ISH Tecnologia",
      "pagina": "https://ishtecnologia.gupy.io/"
     },
@@ -3765,6 +4145,7 @@
      "local": "Barueri, São Paulo, Brasil",
      "url": "https://digio.gupy.io/jobs/12990224",
      "ciber": true,
+     "publicada": "2026-12-15",
      "empresa": "Digio",
      "pagina": "https://digio.gupy.io/"
     },
@@ -3774,6 +4155,7 @@
      "url": "https://vemserunifique.gupy.io/jobs/12857943",
      "remoto": true,
      "ciber": true,
+     "publicada": "2026-11-10",
      "empresa": "Unifique Telecomunicações",
      "pagina": "https://vemserunifique.gupy.io/"
     },
@@ -3782,6 +4164,7 @@
      "local": "Ijuí, Rio Grande do Sul, Brasil",
      "url": "https://3tentos.gupy.io/jobs/12953427",
      "ciber": true,
+     "publicada": "2026-12-07",
      "empresa": "3tentos",
      "pagina": "https://3tentos.gupy.io/"
     },
@@ -3790,6 +4173,7 @@
      "local": "São Bento do Sul, Santa Catarina, Brasil",
      "url": "https://condor.gupy.io/jobs/12842786",
      "ciber": true,
+     "publicada": "2026-11-13",
      "empresa": "Condor",
      "pagina": "https://condor.gupy.io/"
     },
@@ -3798,6 +4182,7 @@
      "local": "Rio de Janeiro, Rio de Janeiro, Brasil",
      "url": "https://levesaude.gupy.io/jobs/12799850",
      "ciber": true,
+     "publicada": "2026-11-04",
      "empresa": "Leve Saúde",
      "pagina": "https://levesaude.gupy.io/"
     },
@@ -3806,6 +4191,7 @@
      "local": "Vitória, Espírito Santo, Brasil",
      "url": "https://medsenior.gupy.io/jobs/13052795",
      "ciber": true,
+     "publicada": "2026-12-18",
      "empresa": "MedSênior",
      "pagina": "https://medsenior.gupy.io/"
     },
@@ -3814,6 +4200,7 @@
      "local": "São Paulo, São Paulo, Brasil",
      "url": "https://netsecurity.gupy.io/jobs/11485616",
      "ciber": true,
+     "publicada": "2026-06-12",
      "empresa": "NetSecurity Brasil",
      "pagina": "https://netsecurity.gupy.io/"
     },
@@ -3822,6 +4209,7 @@
      "local": "Mogi das Cruzes, São Paulo, Brasil",
      "url": "https://movida.gupy.io/jobs/11934973",
      "ciber": true,
+     "publicada": "2026-08-04",
      "empresa": "Movida Aluguel de Carros",
      "pagina": "https://movida.gupy.io/"
     },
@@ -3830,6 +4218,7 @@
      "local": "São Paulo, São Paulo, Brasil",
      "url": "https://vemproitau.gupy.io/jobs/12958828",
      "ciber": true,
+     "publicada": "2026-12-07",
      "empresa": "Itaú Unibanco",
      "pagina": "https://vemproitau.gupy.io/"
     },
@@ -3838,6 +4227,7 @@
      "local": "São Paulo, São Paulo, Brasil",
      "url": "https://vemproitau.gupy.io/jobs/12958831",
      "ciber": true,
+     "publicada": "2026-12-07",
      "empresa": "Itaú Unibanco",
      "pagina": "https://vemproitau.gupy.io/"
     },
@@ -3846,6 +4236,7 @@
      "local": "Recife, Pernambuco, Brasil",
      "url": "https://avantia.gupy.io/jobs/13061870",
      "ciber": true,
+     "publicada": "2026-12-23",
      "empresa": "Avantia",
      "pagina": "https://avantia.gupy.io/"
     },
@@ -3855,6 +4246,7 @@
      "url": "https://centralailos.gupy.io/jobs/12928920",
      "remoto": true,
      "ciber": true,
+     "publicada": "2026-12-02",
      "empresa": "Central Ailos",
      "pagina": "https://centralailos.gupy.io/"
     },
@@ -3864,6 +4256,7 @@
      "url": "https://centralailos.gupy.io/jobs/11545875",
      "remoto": true,
      "ciber": true,
+     "publicada": "2026-06-30",
      "empresa": "Central Ailos",
      "pagina": "https://centralailos.gupy.io/"
     },
@@ -3873,6 +4266,7 @@
      "url": "https://centralailos.gupy.io/jobs/12268488",
      "remoto": true,
      "ciber": true,
+     "publicada": "2026-08-27",
      "empresa": "Central Ailos",
      "pagina": "https://centralailos.gupy.io/"
     },
@@ -3882,6 +4276,7 @@
      "url": "https://centralailos.gupy.io/jobs/11545725",
      "remoto": true,
      "ciber": true,
+     "publicada": "2026-07-07",
      "empresa": "Central Ailos",
      "pagina": "https://centralailos.gupy.io/"
     },
@@ -3890,6 +4285,7 @@
      "local": "São Paulo, São Paulo, Brasil",
      "url": "https://unimed-brasil.gupy.io/jobs/12622299",
      "ciber": true,
+     "publicada": "2026-09-28",
      "empresa": "Unimed do Brasil",
      "pagina": "https://unimed-brasil.gupy.io/"
     },
@@ -3898,6 +4294,7 @@
      "local": "São Paulo, São Paulo, Brasil",
      "url": "https://pagseguro.gupy.io/jobs/13006184",
      "ciber": true,
+     "publicada": "2026-12-10",
      "empresa": "PagBank",
      "pagina": "https://pagseguro.gupy.io/"
     },
@@ -3906,6 +4303,7 @@
      "local": "Sumaré, São Paulo, Brasil",
      "url": "https://qualitydigital.gupy.io/jobs/13071516",
      "ciber": true,
+     "publicada": "2026-12-23",
      "empresa": "Quality Digital",
      "pagina": "https://qualitydigital.gupy.io/"
     },
@@ -3914,6 +4312,7 @@
      "local": "São Paulo, São Paulo, Brasil",
      "url": "https://novaredbrasil.gupy.io/jobs/12881853",
      "ciber": true,
+     "publicada": "2026-11-12",
      "empresa": "Novared Brasil",
      "pagina": "https://novaredbrasil.gupy.io/"
     },
@@ -3922,6 +4321,7 @@
      "local": "São Paulo, São Paulo, Brasil",
      "url": "https://tfcarreira.gupy.io/jobs/12955191",
      "ciber": true,
+     "publicada": "2026-11-27",
      "empresa": "Track&Field",
      "pagina": "https://tfcarreira.gupy.io/"
     },
@@ -3930,6 +4330,7 @@
      "local": "São Paulo, São Paulo, Brasil",
      "url": "https://dasatecnologia.gupy.io/jobs/12668165",
      "ciber": true,
+     "publicada": "2026-11-17",
      "empresa": "Dasa Tecnologia",
      "pagina": "https://dasatecnologia.gupy.io/"
     },
@@ -3938,6 +4339,7 @@
      "local": "Curitiba, Paraná, Brasil",
      "url": "https://juntoseguros.gupy.io/jobs/12821642",
      "ciber": true,
+     "publicada": "2026-11-09",
      "empresa": "Junto Seguros",
      "pagina": "https://juntoseguros.gupy.io/"
     },
@@ -3946,6 +4348,7 @@
      "local": "São Paulo, São Paulo, Brasil",
      "url": "https://vemproitau.gupy.io/jobs/13016461",
      "ciber": true,
+     "publicada": "2026-12-23",
      "empresa": "Itaú Unibanco",
      "pagina": "https://vemproitau.gupy.io/"
     },
@@ -3954,6 +4357,7 @@
      "local": "São Paulo, São Paulo, Brasil",
      "url": "https://vemproitau.gupy.io/jobs/13031353",
      "ciber": true,
+     "publicada": "2026-12-16",
      "empresa": "Itaú Unibanco",
      "pagina": "https://vemproitau.gupy.io/"
     },
@@ -3963,6 +4367,7 @@
      "url": "https://tecnologiagrupocasasbahia.gupy.io/jobs/12833883",
      "remoto": true,
      "ciber": true,
+     "publicada": "2026-11-04",
      "empresa": "Tecnologia Grupo Casas Bahia",
      "pagina": "https://tecnologiagrupocasasbahia.gupy.io/"
     },
@@ -3971,6 +4376,7 @@
      "local": "Rio de Janeiro, Rio de Janeiro, Brasil",
      "url": "https://grupoiter.gupy.io/jobs/13024603",
      "ciber": true,
+     "publicada": "2026-12-11",
      "empresa": "Grupo Iter",
      "pagina": "https://grupoiter.gupy.io/"
     },
@@ -3979,6 +4385,7 @@
      "local": "Flores da Cunha, Rio Grande do Sul, Brasil",
      "url": "https://argenta.gupy.io/jobs/12937412",
      "ciber": true,
+     "publicada": "2026-11-24",
      "empresa": "Ecossistema ARGENTA",
      "pagina": "https://argenta.gupy.io/"
     },
@@ -3988,6 +4395,7 @@
      "url": "https://conexasaude.gupy.io/jobs/12938745",
      "remoto": true,
      "ciber": true,
+     "publicada": "2026-11-27",
      "empresa": "Conexa",
      "pagina": "https://conexasaude.gupy.io/"
     },
@@ -3996,6 +4404,7 @@
      "local": "São Paulo, São Paulo, Brasil",
      "url": "https://abcbrasil.gupy.io/jobs/13026162",
      "ciber": true,
+     "publicada": "2026-12-15",
      "empresa": "ABC Brasil",
      "pagina": "https://abcbrasil.gupy.io/"
     },
@@ -4005,6 +4414,7 @@
      "url": "https://ciee.gupy.io/jobs/12985921",
      "remoto": true,
      "ciber": true,
+     "publicada": "2026-12-16",
      "empresa": "CIEE - Centro de Integração Empresa-Escola",
      "pagina": "https://ciee.gupy.io/"
     },
@@ -4014,6 +4424,7 @@
      "url": "https://ciee.gupy.io/jobs/12985909",
      "remoto": true,
      "ciber": true,
+     "publicada": "2026-12-16",
      "empresa": "CIEE - Centro de Integração Empresa-Escola",
      "pagina": "https://ciee.gupy.io/"
     },
@@ -4022,6 +4433,7 @@
      "local": "Brasil",
      "url": "https://saudeamericascorp.gupy.io/jobs/12835518",
      "ciber": true,
+     "publicada": "2026-11-04",
      "empresa": "Rede Américas Corporativo",
      "pagina": "https://saudeamericascorp.gupy.io/"
     },
@@ -4031,6 +4443,7 @@
      "url": "https://incentivar.gupy.io/jobs/13072987",
      "remoto": true,
      "ciber": true,
+     "publicada": "2026-12-23",
      "empresa": "Incentivar",
      "pagina": "https://incentivar.gupy.io/"
     },
@@ -4039,6 +4452,7 @@
      "local": "São Paulo, São Paulo, Brasil",
      "url": "https://brasilprev.gupy.io/jobs/12953397",
      "ciber": true,
+     "publicada": "2026-11-30",
      "empresa": "Brasilprev",
      "pagina": "https://brasilprev.gupy.io/"
     },
@@ -4047,6 +4461,7 @@
      "local": "São Paulo, São Paulo, Brasil",
      "url": "https://edgeuol.gupy.io/jobs/13015422",
      "ciber": true,
+     "publicada": "2026-12-16",
      "empresa": "Edge.UOL",
      "pagina": "https://edgeuol.gupy.io/"
     },
@@ -4055,6 +4470,7 @@
      "local": "São Paulo, São Paulo, Brasil",
      "url": "https://netsecurity.gupy.io/jobs/12955526",
      "ciber": true,
+     "publicada": "2026-11-27",
      "empresa": "NetSecurity Brasil",
      "pagina": "https://netsecurity.gupy.io/"
     },
@@ -4063,6 +4479,7 @@
      "local": "Florianópolis, Santa Catarina, Brasil",
      "url": "https://teltecsolutions.gupy.io/jobs/13074164",
      "ciber": true,
+     "publicada": "2026-12-23",
      "empresa": "Teltec Solutions",
      "pagina": "https://teltecsolutions.gupy.io/"
     },
@@ -4073,6 +4490,7 @@
      "remoto": true,
      "ciber": true,
      "entrada": true,
+     "publicada": "2026-12-21",
      "empresa": "Stefanini Cyber",
      "pagina": "https://stefaninicyber.gupy.io/"
     },
@@ -4081,6 +4499,7 @@
      "local": "Belo Horizonte, Minas Gerais, Brasil",
      "url": "https://stefanini.gupy.io/jobs/13069686",
      "ciber": true,
+     "publicada": "2026-12-22",
      "empresa": "Stefanini Group",
      "pagina": "https://stefanini.gupy.io/"
     },
@@ -4089,6 +4508,7 @@
      "local": "São Paulo, São Paulo, Brasil",
      "url": "https://redbeltsecurity.gupy.io/jobs/11139208",
      "ciber": true,
+     "publicada": "2026-04-15",
      "empresa": "Redbelt Security",
      "pagina": "https://redbeltsecurity.gupy.io/"
     },
@@ -4097,6 +4517,7 @@
      "local": "Uberlândia, Minas Gerais, Brasil",
      "url": "https://algar.gupy.io/jobs/13075394",
      "ciber": true,
+     "publicada": "2026-12-24",
      "empresa": "Algar",
      "pagina": "https://algar.gupy.io/"
     },
@@ -4106,6 +4527,7 @@
      "url": "https://vagas-youse.gupy.io/jobs/13027605",
      "ciber": true,
      "entrada": true,
+     "publicada": "2026-12-14",
      "empresa": "Youse Seguros",
      "pagina": "https://vagas-youse.gupy.io/"
     },
@@ -4114,6 +4536,7 @@
      "local": "São Paulo, São Paulo, Brasil",
      "url": "https://vagas-youse.gupy.io/jobs/13027721",
      "ciber": true,
+     "publicada": "2026-12-14",
      "empresa": "Youse Seguros",
      "pagina": "https://vagas-youse.gupy.io/"
     },
@@ -4122,6 +4545,7 @@
      "local": "São Paulo, São Paulo, Brasil",
      "url": "https://eletromidia.gupy.io/jobs/12956994",
      "ciber": true,
+     "publicada": "2026-11-27",
      "empresa": "Eletromidia",
      "pagina": "https://eletromidia.gupy.io/"
     },
@@ -4130,6 +4554,7 @@
      "local": "São Bernardo do Campo, São Paulo, Brasil",
      "url": "https://vwgs-sam.gupy.io/jobs/12830450",
      "ciber": true,
+     "publicada": "2026-11-03",
      "empresa": "Volkswagen Group Services South America",
      "pagina": "https://vwgs-sam.gupy.io/"
     },
@@ -4139,6 +4564,7 @@
      "url": "https://atentocorporate.gupy.io/jobs/12954012",
      "ciber": true,
      "entrada": true,
+     "publicada": "2026-11-27",
      "empresa": "Atento Brasil",
      "pagina": "https://atentocorporate.gupy.io/"
     },
@@ -4147,6 +4573,7 @@
      "local": "São Paulo, São Paulo, Brasil",
      "url": "https://jhsf.gupy.io/jobs/12877358",
      "ciber": true,
+     "publicada": "2026-11-11",
      "empresa": "JHSF | Holding",
      "pagina": "https://jhsf.gupy.io/"
     },
@@ -4155,6 +4582,7 @@
      "local": "São Paulo, São Paulo, Brasil",
      "url": "https://stefanini.gupy.io/jobs/13014796",
      "ciber": true,
+     "publicada": "2026-12-10",
      "empresa": "Stefanini Group",
      "pagina": "https://stefanini.gupy.io/"
     },
@@ -4163,6 +4591,7 @@
      "local": "São Paulo, São Paulo, Brasil",
      "url": "https://nuclea.gupy.io/jobs/13060889",
      "ciber": true,
+     "publicada": "2026-12-21",
      "empresa": "Núclea",
      "pagina": "https://nuclea.gupy.io/"
     },
@@ -4172,6 +4601,7 @@
      "url": "https://grupoboticario.gupy.io/jobs/13043624",
      "remoto": true,
      "ciber": true,
+     "publicada": "2026-12-16",
      "empresa": "Grupo Boticário",
      "pagina": "https://grupoboticario.gupy.io/"
     },
@@ -4181,6 +4611,7 @@
      "url": "https://grupoboticario.gupy.io/jobs/13017549",
      "remoto": true,
      "ciber": true,
+     "publicada": "2026-12-15",
      "empresa": "Grupo Boticário",
      "pagina": "https://grupoboticario.gupy.io/"
     },
@@ -4190,6 +4621,7 @@
      "url": "https://vivovita.gupy.io/jobs/13016093",
      "ciber": true,
      "entrada": true,
+     "publicada": "2026-12-10",
      "empresa": "Vivo Vita",
      "pagina": "https://vivovita.gupy.io/"
     },
@@ -4198,6 +4630,7 @@
      "local": "São Paulo, São Paulo, Brasil",
      "url": "https://abcbrasil.gupy.io/jobs/13024508",
      "ciber": true,
+     "publicada": "2026-12-14",
      "empresa": "ABC Brasil",
      "pagina": "https://abcbrasil.gupy.io/"
     },
@@ -4206,6 +4639,7 @@
      "local": "São Paulo, São Paulo, Brasil",
      "url": "https://queroserhnipo.gupy.io/jobs/12915164",
      "ciber": true,
+     "publicada": "2026-11-19",
      "empresa": "Hospital Nipo-Brasileiro",
      "pagina": "https://queroserhnipo.gupy.io/"
     },
@@ -4214,6 +4648,7 @@
      "local": "São Paulo, São Paulo, Brasil",
      "url": "https://stefanini.gupy.io/jobs/13021865",
      "ciber": true,
+     "publicada": "2026-12-22",
      "empresa": "Stefanini Group",
      "pagina": "https://stefanini.gupy.io/"
     },
@@ -4222,6 +4657,7 @@
      "local": "São Paulo, São Paulo, Brasil",
      "url": "https://gruposc.gupy.io/jobs/12849916",
      "ciber": true,
+     "publicada": "2026-11-06",
      "empresa": "GrupoSC Distribuidora de Medicamentos",
      "pagina": "https://gruposc.gupy.io/"
     },
@@ -4230,6 +4666,7 @@
      "local": "São Paulo, São Paulo, Brasil",
      "url": "https://stefanini.gupy.io/jobs/12833848",
      "ciber": true,
+     "publicada": "2026-11-05",
      "empresa": "Stefanini Group",
      "pagina": "https://stefanini.gupy.io/"
     },
@@ -4239,6 +4676,7 @@
      "url": "https://vagasstefanini.gupy.io/jobs/12683024",
      "remoto": true,
      "ciber": true,
+     "publicada": "2026-10-07",
      "empresa": "Stefanini",
      "pagina": "https://vagasstefanini.gupy.io/"
     },
@@ -4248,6 +4686,7 @@
      "url": "https://algar.gupy.io/jobs/13075760",
      "remoto": true,
      "ciber": true,
+     "publicada": "2026-12-24",
      "empresa": "Algar",
      "pagina": "https://algar.gupy.io/"
     },
@@ -4256,6 +4695,7 @@
      "local": "Belo Horizonte, Minas Gerais, Brasil",
      "url": "https://localiza.gupy.io/jobs/12987919",
      "ciber": true,
+     "publicada": "2026-12-14",
      "empresa": "Localiza&Co",
      "pagina": "https://localiza.gupy.io/"
     },
@@ -4265,6 +4705,7 @@
      "url": "https://algar.gupy.io/jobs/13075546",
      "remoto": true,
      "ciber": true,
+     "publicada": "2026-12-24",
      "empresa": "Algar",
      "pagina": "https://algar.gupy.io/"
     },
@@ -4273,6 +4714,7 @@
      "local": "São Paulo, São Paulo, Brasil",
      "url": "https://gifinternational.gupy.io/jobs/12589105",
      "ciber": true,
+     "publicada": "2026-09-24",
      "empresa": "GIF International",
      "pagina": "https://gifinternational.gupy.io/"
     },
@@ -4281,6 +4723,7 @@
      "local": "Uberlândia, Minas Gerais, Brasil",
      "url": "https://algar.gupy.io/jobs/13075489",
      "ciber": true,
+     "publicada": "2026-12-24",
      "empresa": "Algar",
      "pagina": "https://algar.gupy.io/"
     },
@@ -4289,6 +4732,7 @@
      "local": "São Paulo, São Paulo, Brasil",
      "url": "https://grupocomporte.gupy.io/jobs/12905259",
      "ciber": true,
+     "publicada": "2026-11-17",
      "empresa": "Piracicabana",
      "pagina": "https://grupocomporte.gupy.io/"
     },
@@ -4297,6 +4741,7 @@
      "local": "São Paulo, São Paulo, Brasil",
      "url": "https://stefanini.gupy.io/jobs/13021859",
      "ciber": true,
+     "publicada": "2026-12-14",
      "empresa": "Stefanini Group",
      "pagina": "https://stefanini.gupy.io/"
     },
@@ -4306,6 +4751,7 @@
      "url": "https://dexcoaprendiz.gupy.io/jobs/12943519",
      "ciber": true,
      "entrada": true,
+     "publicada": "2026-11-30",
      "empresa": "Dexco",
      "pagina": "https://dexcoaprendiz.gupy.io/"
     },
@@ -4314,6 +4760,7 @@
      "local": "Barueri, São Paulo, Brasil",
      "url": "https://darede.gupy.io/jobs/12889012",
      "ciber": true,
+     "publicada": "2026-11-13",
      "empresa": "Darede",
      "pagina": "https://darede.gupy.io/"
     },
@@ -4322,6 +4769,7 @@
      "local": "Blumenau, Santa Catarina, Brasil",
      "url": "https://centralailos.gupy.io/jobs/11545897",
      "ciber": true,
+     "publicada": "2026-06-30",
      "empresa": "Central Ailos",
      "pagina": "https://centralailos.gupy.io/"
     },
@@ -4330,6 +4778,7 @@
      "local": "Contagem, Minas Gerais, Brasil",
      "url": "https://belgo.gupy.io/jobs/12845054",
      "ciber": true,
+     "publicada": "2026-11-05",
      "empresa": "Belgo Arames",
      "pagina": "https://belgo.gupy.io/"
     },
@@ -4339,6 +4788,7 @@
      "url": "https://fcamara.gupy.io/jobs/13055498",
      "remoto": true,
      "ciber": true,
+     "publicada": "2026-12-21",
      "empresa": "FCamara",
      "pagina": "https://fcamara.gupy.io/"
     },
@@ -4347,6 +4797,7 @@
      "local": "Castro, Paraná, Brasil",
      "url": "https://castrolanda.gupy.io/jobs/13065506",
      "ciber": true,
+     "publicada": "2026-12-22",
      "empresa": "Castrolanda Cooperativa Agroindustrial",
      "pagina": "https://castrolanda.gupy.io/"
     },
@@ -4355,6 +4806,7 @@
      "local": "Embu das Artes, São Paulo, Brasil",
      "url": "https://topico.gupy.io/jobs/13040867",
      "ciber": true,
+     "publicada": "2026-12-17",
      "empresa": "Tópico Galpões",
      "pagina": "https://topico.gupy.io/"
     },
@@ -4363,6 +4815,7 @@
      "local": "Barueri, São Paulo, Brasil",
      "url": "https://credsystem.gupy.io/jobs/12799633",
      "ciber": true,
+     "publicada": "2026-10-28",
      "empresa": "credsystem",
      "pagina": "https://credsystem.gupy.io/"
     },
@@ -4372,6 +4825,7 @@
      "url": "https://ioasys.gupy.io/jobs/12996582",
      "ciber": true,
      "banco": true,
+     "publicada": "2026-12-07",
      "empresa": "ioasys",
      "pagina": "https://ioasys.gupy.io/"
     },
@@ -4381,6 +4835,7 @@
      "url": "https://netconn.gupy.io/jobs/9632383",
      "ciber": true,
      "banco": true,
+     "publicada": "2025-08-05",
      "empresa": "Netconn",
      "pagina": "https://netconn.gupy.io/"
     },
@@ -4390,6 +4845,7 @@
      "url": "https://netconn.gupy.io/jobs/9050705",
      "ciber": true,
      "banco": true,
+     "publicada": "2025-04-29",
      "empresa": "Netconn",
      "pagina": "https://netconn.gupy.io/"
     },
@@ -4399,6 +4855,7 @@
      "url": "https://vemserwinover.gupy.io/jobs/11542978",
      "ciber": true,
      "banco": true,
+     "publicada": "2026-07-27",
      "empresa": "Winover",
      "pagina": "https://vemserwinover.gupy.io/"
     },
@@ -4409,6 +4866,7 @@
      "remoto": true,
      "ciber": true,
      "banco": true,
+     "publicada": "2026-09-29",
      "empresa": "MTP Métodos e Tecnologia – Brasil",
      "pagina": "https://mtpbrasil.gupy.io/"
     },
@@ -4418,6 +4876,7 @@
      "url": "https://sicredi.gupy.io/jobs/12862913",
      "remoto": true,
      "ciber": true,
+     "publicada": "2026-11-26",
      "empresa": "Sicredi",
      "pagina": "https://sicredi.gupy.io/"
     },
@@ -4426,6 +4885,7 @@
      "local": "Porto Alegre, Rio Grande do Sul, Brasil",
      "url": "https://sicredi.gupy.io/jobs/13042957",
      "ciber": true,
+     "publicada": "2026-12-23",
      "empresa": "Sicredi",
      "pagina": "https://sicredi.gupy.io/"
     },
@@ -4434,6 +4894,7 @@
      "local": "Porto Alegre, Rio Grande do Sul, Brasil",
      "url": "https://sicredi.gupy.io/jobs/13042879",
      "ciber": true,
+     "publicada": "2026-12-22",
      "empresa": "Sicredi",
      "pagina": "https://sicredi.gupy.io/"
     },
@@ -4442,6 +4903,7 @@
      "local": "São Paulo, São Paulo, Brasil",
      "url": "https://redbeltsecurity.gupy.io/jobs/13006771",
      "ciber": true,
+     "publicada": "2026-12-16",
      "empresa": "Redbelt Security",
      "pagina": "https://redbeltsecurity.gupy.io/"
     },
@@ -4450,6 +4912,7 @@
      "local": "Brasília, Distrito Federal, Brasil",
      "url": "https://redbeltsecurity.gupy.io/jobs/12824310",
      "ciber": true,
+     "publicada": "2026-11-04",
      "empresa": "Redbelt Security",
      "pagina": "https://redbeltsecurity.gupy.io/"
     },
@@ -4458,6 +4921,7 @@
      "local": "Fortaleza, Ceará, Brasil",
      "url": "https://vemsertruster.gupy.io/jobs/13008465",
      "ciber": true,
+     "publicada": "2026-12-14",
      "empresa": "Trust Control",
      "pagina": "https://vemsertruster.gupy.io/"
     },
@@ -4466,6 +4930,7 @@
      "local": "São Paulo, São Paulo, Brasil",
      "url": "https://redbeltsecurity.gupy.io/jobs/12540947",
      "ciber": true,
+     "publicada": "2026-10-07",
      "empresa": "Redbelt Security",
      "pagina": "https://redbeltsecurity.gupy.io/"
     },
@@ -4474,6 +4939,7 @@
      "local": "São Paulo, São Paulo, Brasil",
      "url": "https://redbeltsecurity.gupy.io/jobs/12601319",
      "ciber": true,
+     "publicada": "2026-10-07",
      "empresa": "Redbelt Security",
      "pagina": "https://redbeltsecurity.gupy.io/"
     },
@@ -4482,6 +4948,7 @@
      "local": "São Paulo, São Paulo, Brasil",
      "url": "https://redbeltsecurity.gupy.io/jobs/12896126",
      "ciber": true,
+     "publicada": "2026-12-11",
      "empresa": "Redbelt Security",
      "pagina": "https://redbeltsecurity.gupy.io/"
     },
@@ -4490,6 +4957,7 @@
      "local": "São Paulo, São Paulo, Brasil",
      "url": "https://vemproitau.gupy.io/jobs/12664091",
      "ciber": true,
+     "publicada": "2026-10-02",
      "empresa": "Itaú Unibanco",
      "pagina": "https://vemproitau.gupy.io/"
     },
@@ -4498,6 +4966,7 @@
      "local": "Blumenau, Santa Catarina, Brasil",
      "url": "https://centralailos.gupy.io/jobs/11545697",
      "ciber": true,
+     "publicada": "2026-07-06",
      "empresa": "Central Ailos",
      "pagina": "https://centralailos.gupy.io/"
     },
@@ -4506,6 +4975,7 @@
      "local": "São Caetano do Sul, São Paulo, Brasil",
      "url": "https://vemprapixeon.gupy.io/jobs/12999924",
      "ciber": true,
+     "publicada": "2026-12-15",
      "empresa": "Pixeon",
      "pagina": "https://vemprapixeon.gupy.io/"
     },
@@ -4514,6 +4984,7 @@
      "local": "Mogi das Cruzes, São Paulo, Brasil",
      "url": "https://movida.gupy.io/jobs/12810183",
      "ciber": true,
+     "publicada": "2026-10-30",
      "empresa": "Movida Aluguel de Carros",
      "pagina": "https://movida.gupy.io/"
     },
@@ -4522,6 +4993,7 @@
      "local": "Rio de Janeiro, Rio de Janeiro, Brasil",
      "url": "https://vivovita.gupy.io/jobs/13060335",
      "ciber": true,
+     "publicada": "2026-12-21",
      "empresa": "Vivo Vita",
      "pagina": "https://vivovita.gupy.io/"
     },
@@ -4530,6 +5002,7 @@
      "local": "Rio de Janeiro, Rio de Janeiro, Brasil",
      "url": "https://vivovita.gupy.io/jobs/12628139",
      "ciber": true,
+     "publicada": "2026-09-29",
      "empresa": "Vivo Vita",
      "pagina": "https://vivovita.gupy.io/"
     },
@@ -4538,6 +5011,7 @@
      "local": "Curitiba, Paraná, Brasil",
      "url": "https://grupomarista.gupy.io/jobs/13028888",
      "ciber": true,
+     "publicada": "2026-12-14",
      "empresa": "Grupo Marista",
      "pagina": "https://grupomarista.gupy.io/"
     },
@@ -4546,6 +5020,7 @@
      "local": "São Paulo, São Paulo, Brasil",
      "url": "https://ipiranga.gupy.io/jobs/12682914",
      "ciber": true,
+     "publicada": "2026-10-06",
      "empresa": "Ipiranga",
      "pagina": "https://ipiranga.gupy.io/"
     },
@@ -4554,6 +5029,7 @@
      "local": "São Paulo, São Paulo, Brasil",
      "url": "https://genial.gupy.io/jobs/13029913",
      "ciber": true,
+     "publicada": "2026-12-14",
      "empresa": "Genial Investimentos",
      "pagina": "https://genial.gupy.io/"
     },
@@ -4562,6 +5038,7 @@
      "local": "Barueri, São Paulo, Brasil",
      "url": "https://vagaslogicalisbrasil.gupy.io/jobs/12453223",
      "ciber": true,
+     "publicada": "2026-09-25",
      "empresa": "Logicalis",
      "pagina": "https://vagaslogicalisbrasil.gupy.io/"
     },
@@ -4571,6 +5048,7 @@
      "url": "https://vemprotime.gupy.io/jobs/13073312",
      "remoto": true,
      "ciber": true,
+     "publicada": "2026-12-23",
      "empresa": "TIM Brasil",
      "pagina": "https://vemprotime.gupy.io/"
     },
@@ -4580,6 +5058,7 @@
      "url": "https://vemprotime.gupy.io/jobs/13073441",
      "remoto": true,
      "ciber": true,
+     "publicada": "2026-12-23",
      "empresa": "TIM Brasil",
      "pagina": "https://vemprotime.gupy.io/"
     },
@@ -4588,6 +5067,7 @@
      "local": "São Paulo, São Paulo, Brasil",
      "url": "https://pagseguro.gupy.io/jobs/12760719",
      "ciber": true,
+     "publicada": "2026-10-23",
      "empresa": "PagBank",
      "pagina": "https://pagseguro.gupy.io/"
     },
@@ -4596,6 +5076,7 @@
      "local": "Sao Paulo, São Paulo, Brasil",
      "url": "https://pagseguro.gupy.io/jobs/13010840",
      "ciber": true,
+     "publicada": "2026-12-15",
      "empresa": "PagBank",
      "pagina": "https://pagseguro.gupy.io/"
     },
@@ -4604,6 +5085,7 @@
      "local": "São Paulo, São Paulo, Brasil",
      "url": "https://vemproitau.gupy.io/jobs/12876411",
      "ciber": true,
+     "publicada": "2026-11-16",
      "empresa": "Itaú Unibanco",
      "pagina": "https://vemproitau.gupy.io/"
     },
@@ -4612,6 +5094,7 @@
      "local": "São Paulo, São Paulo, Brasil",
      "url": "https://moveon.gupy.io/jobs/12966350",
      "ciber": true,
+     "publicada": "2026-12-01",
      "empresa": "Moveon Consulting - Servicos de Consultoria",
      "pagina": "https://moveon.gupy.io/"
     },
@@ -4620,6 +5103,7 @@
      "local": "Rio de Janeiro, Rio de Janeiro, Brasil",
      "url": "https://bemobi.gupy.io/jobs/12720329",
      "ciber": true,
+     "publicada": "2026-10-13",
      "empresa": "Bemobi",
      "pagina": "https://bemobi.gupy.io/"
     },
@@ -4628,6 +5112,7 @@
      "local": "São Paulo, São Paulo, Brasil",
      "url": "https://validcarreiras-comercial.gupy.io/jobs/13011787",
      "ciber": true,
+     "publicada": "2026-12-09",
      "empresa": "Valid",
      "pagina": "https://validcarreiras-comercial.gupy.io/"
     },
@@ -4636,6 +5121,7 @@
      "local": "São Paulo, São Paulo, Brasil",
      "url": "https://confidencial-energia.gupy.io/jobs/13000054",
      "ciber": true,
+     "publicada": "2026-12-08",
      "empresa": "Confidencial Energia",
      "pagina": "https://confidencial-energia.gupy.io/"
     },
@@ -4644,6 +5130,7 @@
      "local": "Curitiba, Paraná, Brasil",
      "url": "https://juntoseguros.gupy.io/jobs/13013274",
      "ciber": true,
+     "publicada": "2026-12-10",
      "empresa": "Junto Seguros",
      "pagina": "https://juntoseguros.gupy.io/"
     },
@@ -4652,6 +5139,7 @@
      "local": "São Paulo, São Paulo, Brasil",
      "url": "https://befly.gupy.io/jobs/12848564",
      "ciber": true,
+     "publicada": "2026-12-01",
      "empresa": "BeFly",
      "pagina": "https://befly.gupy.io/"
     },
@@ -4660,6 +5148,7 @@
      "local": "São Paulo, São Paulo, Brasil",
      "url": "https://grupojbs.gupy.io/jobs/12939125",
      "ciber": true,
+     "publicada": "2026-12-02",
      "empresa": "JBS",
      "pagina": "https://grupojbs.gupy.io/"
     },
@@ -4668,6 +5157,7 @@
      "local": "Fortaleza, Ceará, Brasil",
      "url": "https://pmenoslab.gupy.io/jobs/13023804",
      "ciber": true,
+     "publicada": "2026-12-11",
      "empresa": "Pague Menos",
      "pagina": "https://pmenoslab.gupy.io/"
     },
@@ -4676,6 +5166,7 @@
      "local": "São Paulo, São Paulo, Brasil",
      "url": "https://gruposysmap.gupy.io/jobs/12908094",
      "ciber": true,
+     "publicada": "2026-11-18",
      "empresa": "Grupo SysMap",
      "pagina": "https://gruposysmap.gupy.io/"
     },
@@ -4685,6 +5176,7 @@
      "url": "https://intelipost.gupy.io/jobs/12787012",
      "remoto": true,
      "ciber": true,
+     "publicada": "2026-10-26",
      "empresa": "Intelipost",
      "pagina": "https://intelipost.gupy.io/"
     },
@@ -4693,6 +5185,7 @@
      "local": "São Paulo, São Paulo, Brasil",
      "url": "https://edgeuol.gupy.io/jobs/13015425",
      "ciber": true,
+     "publicada": "2026-12-16",
      "empresa": "Edge.UOL",
      "pagina": "https://edgeuol.gupy.io/"
     },
@@ -4701,6 +5194,7 @@
      "local": "São Paulo, São Paulo, Brasil",
      "url": "https://lmvagas.gupy.io/jobs/12722578",
      "ciber": true,
+     "publicada": "2026-10-29",
      "empresa": "LM Mobilidade",
      "pagina": "https://lmvagas.gupy.io/"
     },
@@ -4709,6 +5203,7 @@
      "local": "São Paulo, São Paulo, Brasil",
      "url": "https://confidencialv.gupy.io/jobs/12896332",
      "ciber": true,
+     "publicada": "2026-11-16",
      "empresa": "Empresa confidencial",
      "pagina": "https://confidencialv.gupy.io/"
     },
@@ -4717,6 +5212,7 @@
      "local": "São Paulo, São Paulo, Brasil",
      "url": "https://tfcarreira.gupy.io/jobs/12976877",
      "ciber": true,
+     "publicada": "2026-12-02",
      "empresa": "Track&Field",
      "pagina": "https://tfcarreira.gupy.io/"
     },
@@ -4725,6 +5221,7 @@
      "local": "Porto Alegre, Rio Grande do Sul, Brasil",
      "url": "https://realize.gupy.io/jobs/12882380",
      "ciber": true,
+     "publicada": "2026-11-12",
      "empresa": "Lojas Renner",
      "pagina": "https://realize.gupy.io/"
     },
@@ -4734,6 +5231,7 @@
      "url": "https://centralailos.gupy.io/jobs/12947920",
      "remoto": true,
      "ciber": true,
+     "publicada": "2026-11-30",
      "empresa": "Central Ailos",
      "pagina": "https://centralailos.gupy.io/"
     },
@@ -4743,6 +5241,7 @@
      "url": "https://ipiranga.gupy.io/jobs/12676967",
      "remoto": true,
      "ciber": true,
+     "publicada": "2026-10-05",
      "empresa": "Ipiranga",
      "pagina": "https://ipiranga.gupy.io/"
     },
@@ -4752,6 +5251,7 @@
      "url": "https://henryschein.gupy.io/jobs/12953355",
      "ciber": true,
      "entrada": true,
+     "publicada": "2026-11-27",
      "empresa": "Grupo Henry Schein Brasil",
      "pagina": "https://henryschein.gupy.io/"
     },
@@ -4761,6 +5261,7 @@
      "url": "https://uoledtech.gupy.io/jobs/12869802",
      "ciber": true,
      "entrada": true,
+     "publicada": "2026-11-16",
      "empresa": "UOL EdTech",
      "pagina": "https://uoledtech.gupy.io/"
     },
@@ -4770,6 +5271,7 @@
      "url": "https://sabiumcarreiras.gupy.io/jobs/13073766",
      "ciber": true,
      "entrada": true,
+     "publicada": "2026-12-23",
      "empresa": "Sabium Sistemas",
      "pagina": "https://sabiumcarreiras.gupy.io/"
     },
@@ -4779,6 +5281,7 @@
      "url": "https://bellinatiperez.gupy.io/jobs/12787718",
      "ciber": true,
      "entrada": true,
+     "publicada": "2026-10-27",
      "empresa": "Bellinati Perez",
      "pagina": "https://bellinatiperez.gupy.io/",
      "fechada": true
@@ -4789,6 +5292,7 @@
      "url": "https://materdei.gupy.io/jobs/12944394",
      "ciber": true,
      "entrada": true,
+     "publicada": "2026-11-25",
      "empresa": "Hospital Mater Dei S/a",
      "pagina": "https://materdei.gupy.io/"
     },
@@ -4798,6 +5302,7 @@
      "url": "https://slcagricola.gupy.io/jobs/12732155",
      "ciber": true,
      "entrada": true,
+     "publicada": "2026-11-10",
      "empresa": "SLC Agrícola",
      "pagina": "https://slcagricola.gupy.io/"
     },
@@ -4807,6 +5312,7 @@
      "url": "https://hospitalcare.gupy.io/jobs/13021413",
      "ciber": true,
      "entrada": true,
+     "publicada": "2026-12-15",
      "empresa": "Hospital Care",
      "pagina": "https://hospitalcare.gupy.io/"
     },
@@ -4815,6 +5321,7 @@
      "local": "São Paulo, São Paulo, Brasil",
      "url": "https://telium.gupy.io/jobs/12433638",
      "ciber": true,
+     "publicada": "2026-10-01",
      "empresa": "Telium Networks",
      "pagina": "https://telium.gupy.io/"
     },
@@ -4823,6 +5330,7 @@
      "local": "São Paulo, São Paulo, Brasil",
      "url": "https://novaredbrasil.gupy.io/jobs/12982954",
      "ciber": true,
+     "publicada": "2026-12-03",
      "empresa": "Novared Brasil",
      "pagina": "https://novaredbrasil.gupy.io/"
     },
@@ -4831,6 +5339,7 @@
      "local": "São Paulo, São Paulo, Brasil",
      "url": "https://vivovita.gupy.io/jobs/13027637",
      "ciber": true,
+     "publicada": "2026-12-14",
      "empresa": "Vivo Vita",
      "pagina": "https://vivovita.gupy.io/"
     },
@@ -4840,6 +5349,7 @@
      "url": "https://fcamara.gupy.io/jobs/13018167",
      "remoto": true,
      "ciber": true,
+     "publicada": "2026-12-10",
      "empresa": "FCamara",
      "pagina": "https://fcamara.gupy.io/"
     },
@@ -4849,6 +5359,7 @@
      "url": "https://clicksign.gupy.io/jobs/12999842",
      "remoto": true,
      "ciber": true,
+     "publicada": "2026-12-07",
      "empresa": "Clicksign",
      "pagina": "https://clicksign.gupy.io/"
     },
@@ -4857,6 +5368,7 @@
      "local": "São Paulo, São Paulo, Brasil",
      "url": "https://lionx.gupy.io/jobs/13056516",
      "ciber": true,
+     "publicada": "2026-12-22",
      "empresa": "LionX",
      "pagina": "https://lionx.gupy.io/"
     },
@@ -4866,6 +5378,7 @@
      "url": "https://ictssecurity.gupy.io/jobs/4936945",
      "ciber": true,
      "banco": true,
+     "publicada": "2023-06-07",
      "empresa": "ICTS Security",
      "pagina": "https://ictssecurity.gupy.io/"
     },
@@ -4875,6 +5388,7 @@
      "url": "https://maismobi.gupy.io/jobs/12814370",
      "ciber": true,
      "entrada": true,
+     "publicada": "2026-12-03",
      "empresa": "Maismobi",
      "pagina": "https://maismobi.gupy.io/"
     },
@@ -4885,6 +5399,7 @@
      "remoto": true,
      "ciber": true,
      "entrada": true,
+     "publicada": "2026-11-13",
      "empresa": "Conviso Application Security",
      "pagina": "https://convisoappsec.gupy.io/"
     },
@@ -4893,6 +5408,7 @@
      "local": "São Paulo, São Paulo, Brasil",
      "url": "https://protiviti.gupy.io/jobs/12682483",
      "ciber": true,
+     "publicada": "2026-10-16",
      "empresa": "Protiviti",
      "pagina": "https://protiviti.gupy.io/",
      "fechada": true
@@ -4902,6 +5418,7 @@
      "local": "São Paulo, São Paulo, Brasil",
      "url": "https://loboderizzo.gupy.io/jobs/12465478",
      "ciber": true,
+     "publicada": "2026-09-15",
      "empresa": "Lobo de Rizzo",
      "pagina": "https://loboderizzo.gupy.io/"
     },
@@ -4910,6 +5427,7 @@
      "local": "Barueri, São Paulo, Brasil",
      "url": "https://credsystem.gupy.io/jobs/12923009",
      "ciber": true,
+     "publicada": "2026-11-19",
      "empresa": "credsystem",
      "pagina": "https://credsystem.gupy.io/"
     },
@@ -4918,6 +5436,7 @@
      "local": "São Paulo, São Paulo, Brasil",
      "url": "https://vemsercomgas.gupy.io/jobs/12930372",
      "ciber": true,
+     "publicada": "2026-12-02",
      "empresa": "Comgás",
      "pagina": "https://vemsercomgas.gupy.io/"
     },
@@ -4928,6 +5447,7 @@
      "remoto": true,
      "ciber": true,
      "entrada": true,
+     "publicada": "2026-12-23",
      "empresa": "Efí",
      "pagina": "https://sejaefi.gupy.io/"
     },
@@ -4937,6 +5457,7 @@
      "url": "https://sejaefi.gupy.io/jobs/11330655",
      "remoto": true,
      "ciber": true,
+     "publicada": "2026-12-23",
      "empresa": "Efí",
      "pagina": "https://sejaefi.gupy.io/"
     },
@@ -4945,6 +5466,7 @@
      "local": "Vitória, Espírito Santo, Brasil",
      "url": "https://vempraestacio.gupy.io/jobs/12993383",
      "ciber": true,
+     "publicada": "2026-12-08",
      "empresa": "Estácio",
      "pagina": "https://vempraestacio.gupy.io/"
     },
@@ -4954,6 +5476,7 @@
      "url": "https://vempraestacio.gupy.io/jobs/12975971",
      "remoto": true,
      "ciber": true,
+     "publicada": "2026-12-03",
      "empresa": "Estácio",
      "pagina": "https://vempraestacio.gupy.io/"
     },
@@ -4962,6 +5485,7 @@
      "local": "Rio de Janeiro, Rio de Janeiro, Brasil",
      "url": "https://professor-infnet.gupy.io/jobs/12825659",
      "ciber": true,
+     "publicada": "2026-11-03",
      "empresa": "Faculdade Infnet",
      "pagina": "https://professor-infnet.gupy.io/"
     },
@@ -4970,6 +5494,7 @@
      "local": "Indaiatuba, São Paulo, Brasil",
      "url": "https://topazbrasil.gupy.io/jobs/12279249",
      "ciber": true,
+     "publicada": "2026-09-25",
      "empresa": "Topaz Brasil",
      "pagina": "https://topazbrasil.gupy.io/"
     },
@@ -4979,6 +5504,7 @@
      "url": "https://viacerta.gupy.io/jobs/12953031",
      "remoto": true,
      "ciber": true,
+     "publicada": "2026-11-27",
      "empresa": "Viacerta Financeira",
      "pagina": "https://viacerta.gupy.io/"
     },
@@ -4987,6 +5513,7 @@
      "local": "São Paulo, São Paulo, Brasil",
      "url": "https://valid.gupy.io/jobs/12898913",
      "ciber": true,
+     "publicada": "2026-11-16",
      "empresa": "Valid",
      "pagina": "https://valid.gupy.io/"
     },
@@ -4995,6 +5522,7 @@
      "local": "São Paulo, São Paulo, Brasil",
      "url": "https://vagaslogicalisbrasil.gupy.io/jobs/13038261",
      "ciber": true,
+     "publicada": "2026-12-21",
      "empresa": "Logicalis",
      "pagina": "https://vagaslogicalisbrasil.gupy.io/"
     },
@@ -5004,6 +5532,7 @@
      "url": "https://keepsimple.gupy.io/jobs/12880248",
      "remoto": true,
      "ciber": true,
+     "publicada": "2026-11-12",
      "empresa": "Keep Simple",
      "pagina": "https://keepsimple.gupy.io/"
     },
@@ -5013,6 +5542,7 @@
      "url": "https://stefanini.gupy.io/jobs/12825161",
      "remoto": true,
      "ciber": true,
+     "publicada": "2026-11-03",
      "empresa": "Stefanini Group",
      "pagina": "https://stefanini.gupy.io/"
     },
@@ -5021,6 +5551,7 @@
      "local": "Indaiatuba, São Paulo, Brasil",
      "url": "https://topazbrasil.gupy.io/jobs/12813946",
      "ciber": true,
+     "publicada": "2026-12-21",
      "empresa": "Topaz Brasil",
      "pagina": "https://topazbrasil.gupy.io/"
     },
@@ -5029,6 +5560,7 @@
      "local": "São Paulo, São Paulo, Brasil",
      "url": "https://porto.gupy.io/jobs/13008780",
      "ciber": true,
+     "publicada": "2026-12-17",
      "empresa": "Porto",
      "pagina": "https://porto.gupy.io/"
     },
@@ -5037,6 +5569,7 @@
      "local": "Barueri, São Paulo, Brasil",
      "url": "https://tempo.gupy.io/jobs/12980411",
      "ciber": true,
+     "publicada": "2026-12-03",
      "empresa": "Tempo",
      "pagina": "https://tempo.gupy.io/"
     },
@@ -5045,6 +5578,7 @@
      "local": "São Paulo, São Paulo, Brasil",
      "url": "https://vemproitau.gupy.io/jobs/13024370",
      "ciber": true,
+     "publicada": "2026-12-15",
      "empresa": "Itaú Unibanco",
      "pagina": "https://vemproitau.gupy.io/"
     }
@@ -5059,6 +5593,7 @@
      "url": "https://itone.vagas.solides.com.br/vaga/951245",
      "ciber": true,
      "banco": true,
+     "publicada": "2026-11-09",
      "empresa": "It-One Tecnologia Da Informacao",
      "pagina": "https://itone.vagas.solides.com.br/"
     },
@@ -5067,6 +5602,7 @@
      "local": "Caxias do Sul, RS",
      "url": "https://develcode.vagas.solides.com.br/vaga/960995",
      "ciber": true,
+     "publicada": "2026-11-30",
      "empresa": "Develcode Informatica",
      "pagina": "https://develcode.vagas.solides.com.br/"
     },
@@ -5075,6 +5611,7 @@
      "local": "São Paulo, SP",
      "url": "https://makeone.vagas.solides.com.br/vaga/955377",
      "ciber": true,
+     "publicada": "2026-11-17",
      "empresa": "MakeOne Tecnologia Digital",
      "pagina": "https://makeone.vagas.solides.com.br/"
     },
@@ -5083,6 +5620,7 @@
      "local": "Brasília, DF",
      "url": "https://placeti.vagas.solides.com.br/vaga/900929",
      "ciber": true,
+     "publicada": "2026-08-10",
      "empresa": "Place Tecnologia e Inovacao",
      "pagina": "https://placeti.vagas.solides.com.br/"
     },
@@ -5091,6 +5629,7 @@
      "local": "Osasco, SP",
      "url": "https://madmbrasil.vagas.solides.com.br/vaga/951060",
      "ciber": true,
+     "publicada": "2026-11-09",
      "empresa": "Madm Solucoes Tecnologicas & Documentos",
      "pagina": "https://madmbrasil.vagas.solides.com.br/"
     },
@@ -5100,6 +5639,7 @@
      "url": "https://vultuscyber.vagas.solides.com.br/vaga/961346",
      "remoto": true,
      "ciber": true,
+     "publicada": "2026-12-02",
      "empresa": "Vultus Cybersecurity Ecosystem",
      "pagina": "https://vultuscyber.vagas.solides.com.br/"
     },
@@ -5109,6 +5649,7 @@
      "url": "https://sga.vagas.solides.com.br/vaga/967678",
      "remoto": true,
      "ciber": true,
+     "publicada": "2026-12-16",
      "empresa": "SGA Tecnologia Inteligente",
      "pagina": "https://sga.vagas.solides.com.br/"
     },
@@ -5117,6 +5658,7 @@
      "local": "São Paulo, SP",
      "url": "https://hitcommunications.vagas.solides.com.br/vaga/949808",
      "ciber": true,
+     "publicada": "2026-11-07",
      "empresa": "Access TI Locacao de Equipamentos de Telecomunicacoes",
      "pagina": "https://hitcommunications.vagas.solides.com.br/"
     },
@@ -5125,6 +5667,7 @@
      "local": "Campinas, SP",
      "url": "https://bragait.vagas.solides.com.br/vaga/964645",
      "ciber": true,
+     "publicada": "2026-12-09",
      "empresa": "Braga Sistemas em Tecnologia da Informacao",
      "pagina": "https://bragait.vagas.solides.com.br/"
     },
@@ -5133,6 +5676,7 @@
      "local": "Brasília, DF",
      "url": "https://petacorp.vagas.solides.com.br/vaga/951320",
      "ciber": true,
+     "publicada": "2026-11-10",
      "empresa": "Jamc Consultoria e Representacao de Software",
      "pagina": "https://petacorp.vagas.solides.com.br/"
     },
@@ -5142,6 +5686,7 @@
      "url": "https://sga.vagas.solides.com.br/vaga/956869",
      "remoto": true,
      "ciber": true,
+     "publicada": "2026-11-23",
      "empresa": "SGA Tecnologia Inteligente",
      "pagina": "https://sga.vagas.solides.com.br/"
     },
@@ -5150,6 +5695,7 @@
      "local": "São Paulo, SP",
      "url": "https://bancopaulista.vagas.solides.com.br/vaga/963361",
      "ciber": true,
+     "publicada": "2026-12-07",
      "empresa": "Banco Paulista",
      "pagina": "https://bancopaulista.vagas.solides.com.br/"
     },
@@ -5158,6 +5704,7 @@
      "local": "São Paulo, SP",
      "url": "https://solonetwork.vagas.solides.com.br/vaga/943046",
      "ciber": true,
+     "publicada": "2026-10-23",
      "empresa": "Solo Network Brasil",
      "pagina": "https://solonetwork.vagas.solides.com.br/"
     },
@@ -5166,6 +5713,7 @@
      "local": "São José, SC",
      "url": "https://higex.vagas.solides.com.br/vaga/966402",
      "ciber": true,
+     "publicada": "2026-12-14",
      "empresa": "Higex - Industria e Comercio de Produtos Saneantes",
      "pagina": "https://higex.vagas.solides.com.br/"
     },
@@ -5174,6 +5722,7 @@
      "local": "Belo Horizonte, MG",
      "url": "https://futurevagas.vagas.solides.com.br/vaga/970613",
      "ciber": true,
+     "publicada": "2026-12-22",
      "empresa": "Future Technologies Informatica",
      "pagina": "https://futurevagas.vagas.solides.com.br/"
     },
@@ -5183,6 +5732,7 @@
      "url": "https://grupoadrianocobuccio.vagas.solides.com.br/vaga/961281",
      "remoto": true,
      "ciber": true,
+     "publicada": "2026-12-01",
      "empresa": "Brasil Card Instituicao de Pagamentos",
      "pagina": "https://grupoadrianocobuccio.vagas.solides.com.br/"
     },
@@ -5191,6 +5741,7 @@
      "local": "Rio de Janeiro, RJ",
      "url": "https://reservesystems.vagas.solides.com.br/vaga/954982",
      "ciber": true,
+     "publicada": "2026-11-18",
      "empresa": "Reserve",
      "pagina": "https://reservesystems.vagas.solides.com.br/"
     },
@@ -5199,6 +5750,7 @@
      "local": "Brasília, DF",
      "url": "https://verytecnologia.vagas.solides.com.br/vaga/932960",
      "ciber": true,
+     "publicada": "2026-10-05",
      "empresa": "Very Tecnologia",
      "pagina": "https://verytecnologia.vagas.solides.com.br/"
     },
@@ -5207,6 +5759,7 @@
      "local": "",
      "url": "https://empregatu.vagas.solides.com.br/vaga/9095",
      "ciber": true,
+     "publicada": "2019-05-29",
      "empresa": "Emprega TU",
      "pagina": "https://empregatu.vagas.solides.com.br/"
     },
@@ -5215,6 +5768,7 @@
      "local": "Rio de Janeiro, RJ",
      "url": "https://oportunidades-everycybersecurity.vagas.solides.com.br/vaga/961877",
      "ciber": true,
+     "publicada": "2026-12-01",
      "empresa": "Every Cybersecurity, GRC and Privacy Solutions",
      "pagina": "https://oportunidades-everycybersecurity.vagas.solides.com.br/"
     },
@@ -5223,6 +5777,7 @@
      "local": "Rio de Janeiro, RJ",
      "url": "https://oportunidades-everycybersecurity.vagas.solides.com.br/vaga/962405",
      "ciber": true,
+     "publicada": "2026-12-03",
      "empresa": "Every Cybersecurity, GRC and Privacy Solutions",
      "pagina": "https://oportunidades-everycybersecurity.vagas.solides.com.br/"
     },
@@ -5231,6 +5786,7 @@
      "local": "São Paulo, SP",
      "url": "https://paketa.vagas.solides.com.br/vaga/966115",
      "ciber": true,
+     "publicada": "2026-12-10",
      "empresa": "Paketa Servicos Financeiros",
      "pagina": "https://paketa.vagas.solides.com.br/"
     },
@@ -5239,6 +5795,7 @@
      "local": "São Paulo, SP",
      "url": "https://paketa.vagas.solides.com.br/vaga/966141",
      "ciber": true,
+     "publicada": "2026-12-10",
      "empresa": "Paketa Servicos Financeiros",
      "pagina": "https://paketa.vagas.solides.com.br/"
     },
@@ -5248,6 +5805,7 @@
      "url": "https://servix.vagas.solides.com.br/vaga/964500",
      "ciber": true,
      "entrada": true,
+     "publicada": "2026-12-08",
      "empresa": "Servix Informatica",
      "pagina": "https://servix.vagas.solides.com.br/"
     },
@@ -5256,6 +5814,7 @@
      "local": "Belém, PA",
      "url": "https://qostecnologia.vagas.solides.com.br/vaga/963832",
      "ciber": true,
+     "publicada": "2026-12-07",
      "empresa": "Qos Tecnologia e Servicos",
      "pagina": "https://qostecnologia.vagas.solides.com.br/"
     },
@@ -5265,6 +5824,7 @@
      "url": "https://sga.vagas.solides.com.br/vaga/913336",
      "remoto": true,
      "ciber": true,
+     "publicada": "2026-08-30",
      "empresa": "SGA Tecnologia Inteligente",
      "pagina": "https://sga.vagas.solides.com.br/"
     },
@@ -5273,6 +5833,7 @@
      "local": "Brasília, DF",
      "url": "https://verytecnologia.vagas.solides.com.br/vaga/937042",
      "ciber": true,
+     "publicada": "2026-10-12",
      "empresa": "Very Tecnologia",
      "pagina": "https://verytecnologia.vagas.solides.com.br/"
     },
@@ -5281,6 +5842,7 @@
      "local": "Joinville, SC",
      "url": "https://nexushunt.vagas.solides.com.br/vaga/962543",
      "ciber": true,
+     "publicada": "2026-12-02",
      "empresa": "Nexus Hunt",
      "pagina": "https://nexushunt.vagas.solides.com.br/"
     },
@@ -5289,6 +5851,7 @@
      "local": "Brasília, DF",
      "url": "https://libertyti.vagas.solides.com.br/vaga/954054",
      "ciber": true,
+     "publicada": "2026-11-15",
      "empresa": "Liberty Comercio e Servicos",
      "pagina": "https://libertyti.vagas.solides.com.br/"
     },
@@ -5297,6 +5860,7 @@
      "local": "Rio de Janeiro, RJ",
      "url": "https://securityfirst.vagas.solides.com.br/vaga/886265",
      "ciber": true,
+     "publicada": "2026-07-15",
      "empresa": "Security First",
      "pagina": "https://securityfirst.vagas.solides.com.br/"
     },
@@ -5305,6 +5869,7 @@
      "local": "Duque de Caxias, RJ",
      "url": "https://silimed.vagas.solides.com.br/vaga/940254",
      "ciber": true,
+     "publicada": "2026-10-18",
      "empresa": "Silimed - Industria de Implantes",
      "pagina": "https://silimed.vagas.solides.com.br/"
     },
@@ -5313,6 +5878,7 @@
      "local": "Belo Horizonte, MG",
      "url": "https://itone.vagas.solides.com.br/vaga/960616",
      "ciber": true,
+     "publicada": "2026-12-01",
      "empresa": "It-One Tecnologia Da Informacao",
      "pagina": "https://itone.vagas.solides.com.br/"
     },
@@ -5323,6 +5889,7 @@
      "remoto": true,
      "ciber": true,
      "banco": true,
+     "publicada": "2026-12-15",
      "empresa": "Vultus Cybersecurity Ecosystem",
      "pagina": "https://vultuscyber.vagas.solides.com.br/"
     },
@@ -5331,6 +5898,7 @@
      "local": "Belo Horizonte, MG",
      "url": "https://altasnet.vagas.solides.com.br/vaga/951651",
      "ciber": true,
+     "publicada": "2026-11-11",
      "empresa": "Altas Networks & Telecom",
      "pagina": "https://altasnet.vagas.solides.com.br/"
     },
@@ -5339,6 +5907,7 @@
      "local": "Ji-Paraná, RO",
      "url": "https://nbs.vagas.solides.com.br/vaga/969888",
      "ciber": true,
+     "publicada": "2026-12-22",
      "empresa": "Nbs Serviços de Comunicações",
      "pagina": "https://nbs.vagas.solides.com.br/"
     },
@@ -5347,6 +5916,7 @@
      "local": "Brasília, DF",
      "url": "https://petacorp.vagas.solides.com.br/vaga/915806",
      "ciber": true,
+     "publicada": "2026-09-03",
      "empresa": "Jamc Consultoria e Representacao de Software",
      "pagina": "https://petacorp.vagas.solides.com.br/"
     },
@@ -5356,6 +5926,7 @@
      "url": "https://securityfirst.vagas.solides.com.br/vaga/923370",
      "ciber": true,
      "entrada": true,
+     "publicada": "2026-09-16",
      "empresa": "Security First",
      "pagina": "https://securityfirst.vagas.solides.com.br/"
     },
@@ -5364,6 +5935,7 @@
      "local": "São Paulo, SP",
      "url": "https://securityfirst.vagas.solides.com.br/vaga/923473",
      "ciber": true,
+     "publicada": "2026-09-16",
      "empresa": "Security First",
      "pagina": "https://securityfirst.vagas.solides.com.br/"
     },
@@ -5372,6 +5944,7 @@
      "local": "Osasco, SP",
      "url": "https://amicom.vagas.solides.com.br/vaga/952662",
      "ciber": true,
+     "publicada": "2026-11-11",
      "empresa": "Amicom Technology",
      "pagina": "https://amicom.vagas.solides.com.br/"
     },
@@ -5380,6 +5953,7 @@
      "local": "Belo Horizonte, MG",
      "url": "https://futurevagas.vagas.solides.com.br/vaga/947049",
      "ciber": true,
+     "publicada": "2026-11-02",
      "empresa": "Future Technologies Informatica",
      "pagina": "https://futurevagas.vagas.solides.com.br/"
     },
@@ -5389,6 +5963,7 @@
      "url": "https://credicitrus.vagas.solides.com.br/vaga/923642",
      "ciber": true,
      "entrada": true,
+     "publicada": "2026-09-17",
      "empresa": "Cooperativa de Credito Credicitrus",
      "pagina": "https://credicitrus.vagas.solides.com.br/"
     },
@@ -5398,6 +5973,7 @@
      "url": "https://oraex.vagas.solides.com.br/vaga/902552",
      "remoto": true,
      "ciber": true,
+     "publicada": "2026-08-13",
      "empresa": "Oraex Consultoria em Informatica",
      "pagina": "https://oraex.vagas.solides.com.br/"
     },
@@ -5406,6 +5982,7 @@
      "local": "São Paulo, SP",
      "url": "https://securityfirst.vagas.solides.com.br/vaga/952133",
      "ciber": true,
+     "publicada": "2026-11-11",
      "empresa": "Security First",
      "pagina": "https://securityfirst.vagas.solides.com.br/"
     },
@@ -5414,6 +5991,7 @@
      "local": "Rio de Janeiro, RJ",
      "url": "https://futurevagas.vagas.solides.com.br/vaga/854900",
      "ciber": true,
+     "publicada": "2026-05-25",
      "empresa": "Future Technologies Informatica",
      "pagina": "https://futurevagas.vagas.solides.com.br/"
     },
@@ -5423,6 +6001,7 @@
      "url": "https://securityfirst.vagas.solides.com.br/vaga/919861",
      "ciber": true,
      "entrada": true,
+     "publicada": "2026-09-10",
      "empresa": "Security First",
      "pagina": "https://securityfirst.vagas.solides.com.br/"
     },
@@ -5432,6 +6011,7 @@
      "url": "https://sga.vagas.solides.com.br/vaga/955413",
      "remoto": true,
      "ciber": true,
+     "publicada": "2026-11-17",
      "empresa": "SGA Tecnologia Inteligente",
      "pagina": "https://sga.vagas.solides.com.br/"
     },
@@ -5440,6 +6020,7 @@
      "local": "São Paulo, SP",
      "url": "https://ibliss.vagas.solides.com.br/vaga/927082",
      "ciber": true,
+     "publicada": "2026-09-23",
      "empresa": "Ibliss Seguranca Digital",
      "pagina": "https://ibliss.vagas.solides.com.br/"
     },
@@ -5448,6 +6029,7 @@
      "local": "Belo Horizonte, MG",
      "url": "https://amopromo.vagas.solides.com.br/vaga/970146",
      "ciber": true,
+     "publicada": "2026-12-21",
      "empresa": "Amo Promo",
      "pagina": "https://amopromo.vagas.solides.com.br/"
     },
@@ -5456,6 +6038,7 @@
      "local": "Belo Horizonte, MG",
      "url": "https://vgx.vagas.solides.com.br/vaga/938102",
      "ciber": true,
+     "publicada": "2026-10-15",
      "empresa": "Quality Coach Qualidade e Gestao",
      "pagina": "https://vgx.vagas.solides.com.br/"
     },
@@ -5465,6 +6048,7 @@
      "url": "https://solonetwork.vagas.solides.com.br/vaga/962863",
      "ciber": true,
      "banco": true,
+     "publicada": "2026-12-04",
      "empresa": "Solo Network Brasil",
      "pagina": "https://solonetwork.vagas.solides.com.br/"
     },
@@ -5473,6 +6057,7 @@
      "local": "Brasília, DF",
      "url": "https://placeti.vagas.solides.com.br/vaga/867761",
      "ciber": true,
+     "publicada": "2026-06-15",
      "empresa": "Place Tecnologia e Inovacao",
      "pagina": "https://placeti.vagas.solides.com.br/"
     },
@@ -5481,6 +6066,7 @@
      "local": "São Paulo, SP",
      "url": "https://ibliss.vagas.solides.com.br/vaga/963598",
      "ciber": true,
+     "publicada": "2026-12-06",
      "empresa": "Ibliss Seguranca Digital",
      "pagina": "https://ibliss.vagas.solides.com.br/"
     },
@@ -5489,6 +6075,7 @@
      "local": "São Paulo, SP",
      "url": "https://makeone.vagas.solides.com.br/vaga/955886",
      "ciber": true,
+     "publicada": "2026-11-18",
      "empresa": "MakeOne Tecnologia Digital",
      "pagina": "https://makeone.vagas.solides.com.br/"
     },
@@ -5498,6 +6085,7 @@
      "url": "https://4matt.vagas.solides.com.br/vaga/942868",
      "remoto": true,
      "ciber": true,
+     "publicada": "2026-10-22",
      "empresa": "4MATT",
      "pagina": "https://4matt.vagas.solides.com.br/"
     },
@@ -5507,6 +6095,7 @@
      "url": "https://hwpublishing.vagas.solides.com.br/vaga/969609",
      "remoto": true,
      "ciber": true,
+     "publicada": "2026-12-21",
      "empresa": "Grupo H&w Publishing",
      "pagina": "https://hwpublishing.vagas.solides.com.br/"
     },
@@ -5516,6 +6105,7 @@
      "url": "https://cybersolutions.vagas.solides.com.br/vaga/943028",
      "remoto": true,
      "ciber": true,
+     "publicada": "2026-10-22",
      "empresa": "Cyber Tools And Solutions",
      "pagina": "https://cybersolutions.vagas.solides.com.br/"
     },
@@ -5525,6 +6115,7 @@
      "url": "https://anjodorh.vagas.solides.com.br/vaga/887667",
      "remoto": true,
      "ciber": true,
+     "publicada": "2026-07-20",
      "empresa": "Anjo do RH",
      "pagina": "https://anjodorh.vagas.solides.com.br/"
     },
@@ -5533,6 +6124,7 @@
      "local": "Petrópolis, RJ",
      "url": "https://futurevagas.vagas.solides.com.br/vaga/821086",
      "ciber": true,
+     "publicada": "2026-03-30",
      "empresa": "Future Technologies Informatica",
      "pagina": "https://futurevagas.vagas.solides.com.br/"
     },
@@ -5541,6 +6133,7 @@
      "local": "Vitória, ES",
      "url": "https://sicoobes.vagas.solides.com.br/vaga/969193",
      "ciber": true,
+     "publicada": "2026-12-21",
      "empresa": "Cooperativa Central de Credito do Espirito Santo",
      "pagina": "https://sicoobes.vagas.solides.com.br/"
     },
@@ -5549,6 +6142,7 @@
      "local": "Curitiba, PR",
      "url": "https://troxdobrasil.vagas.solides.com.br/vaga/961814",
      "ciber": true,
+     "publicada": "2026-12-02",
      "empresa": "Trox do Brasil Difusao de Ar Acust Filtragem Vent",
      "pagina": "https://troxdobrasil.vagas.solides.com.br/"
     },
@@ -5557,6 +6151,7 @@
      "local": "Bebedouro, SP",
      "url": "https://credicitrus.vagas.solides.com.br/vaga/954828",
      "ciber": true,
+     "publicada": "2026-11-16",
      "empresa": "Cooperativa de Credito Credicitrus",
      "pagina": "https://credicitrus.vagas.solides.com.br/"
     },
@@ -5566,6 +6161,7 @@
      "url": "https://dropreal.vagas.solides.com.br/vaga/969386",
      "ciber": true,
      "entrada": true,
+     "publicada": "2026-12-20",
      "empresa": "Dropreal Brasil",
      "pagina": "https://dropreal.vagas.solides.com.br/"
     },
@@ -5575,6 +6171,7 @@
      "url": "https://makeone.vagas.solides.com.br/vaga/955923",
      "ciber": true,
      "entrada": true,
+     "publicada": "2026-11-18",
      "empresa": "MakeOne Tecnologia Digital",
      "pagina": "https://makeone.vagas.solides.com.br/"
     },
@@ -5584,6 +6181,7 @@
      "url": "https://vxlp.vagas.solides.com.br/vaga/963034",
      "ciber": true,
      "entrada": true,
+     "publicada": "2026-12-04",
      "empresa": "Vx Labor & Payroll Servicos Profissionais",
      "pagina": "https://vxlp.vagas.solides.com.br/"
     },
@@ -5593,6 +6191,7 @@
      "url": "https://pmra.vagas.solides.com.br/vaga/915740",
      "ciber": true,
      "entrada": true,
+     "publicada": "2026-09-03",
      "empresa": "Pmra Porto Miranda Rocha Advogados",
      "pagina": "https://pmra.vagas.solides.com.br/"
     },
@@ -5602,6 +6201,7 @@
      "url": "https://chezziadvogados.vagas.solides.com.br/vaga/961384",
      "ciber": true,
      "entrada": true,
+     "publicada": "2026-12-01",
      "empresa": "Chezzi Advogados",
      "pagina": "https://chezziadvogados.vagas.solides.com.br/"
     },
@@ -5610,6 +6210,7 @@
      "local": "Belo Horizonte, MG",
      "url": "https://altasnet.vagas.solides.com.br/vaga/948493",
      "ciber": true,
+     "publicada": "2026-11-05",
      "empresa": "Altas Networks & Telecom",
      "pagina": "https://altasnet.vagas.solides.com.br/"
     },
@@ -5618,6 +6219,7 @@
      "local": "São Paulo, SP",
      "url": "https://vultuscyber.vagas.solides.com.br/vaga/965451",
      "ciber": true,
+     "publicada": "2026-12-09",
      "empresa": "Vultus Cybersecurity Ecosystem",
      "pagina": "https://vultuscyber.vagas.solides.com.br/"
     },
@@ -5626,6 +6228,7 @@
      "local": "Monte Belo, MG",
      "url": "https://grupoadrianocobuccio.vagas.solides.com.br/vaga/964917",
      "ciber": true,
+     "publicada": "2026-12-09",
      "empresa": "Brasil Card Instituicao de Pagamentos",
      "pagina": "https://grupoadrianocobuccio.vagas.solides.com.br/"
     },
@@ -5634,6 +6237,7 @@
      "local": "São Paulo, SP",
      "url": "https://sealsistemas.vagas.solides.com.br/vaga/920091",
      "ciber": true,
+     "publicada": "2026-09-10",
      "empresa": "Seal Sistemas e Tecnologia de Informacao",
      "pagina": "https://sealsistemas.vagas.solides.com.br/"
     },
@@ -5642,6 +6246,7 @@
      "local": "Monte Belo, MG",
      "url": "https://grupoadrianocobuccio.vagas.solides.com.br/vaga/966323",
      "ciber": true,
+     "publicada": "2026-12-14",
      "empresa": "Brasil Card Instituicao de Pagamentos",
      "pagina": "https://grupoadrianocobuccio.vagas.solides.com.br/"
     },
@@ -5651,6 +6256,7 @@
      "url": "https://rarolabs.vagas.solides.com.br/vaga/958579",
      "remoto": true,
      "ciber": true,
+     "publicada": "2026-11-26",
      "empresa": "Raro Recrutamento em TI",
      "pagina": "https://rarolabs.vagas.solides.com.br/"
     },
@@ -5660,6 +6266,7 @@
      "url": "https://rarolabs.vagas.solides.com.br/vaga/959847",
      "remoto": true,
      "ciber": true,
+     "publicada": "2026-11-29",
      "empresa": "Raro Recrutamento em TI",
      "pagina": "https://rarolabs.vagas.solides.com.br/"
     },
@@ -5668,6 +6275,7 @@
      "local": "Porto Alegre, RS",
      "url": "https://rcxgrupo.vagas.solides.com.br/vaga/945568",
      "ciber": true,
+     "publicada": "2026-10-28",
      "empresa": "Rcx Network - Servicos de Informatica",
      "pagina": "https://rcxgrupo.vagas.solides.com.br/"
     },
@@ -5676,6 +6284,7 @@
      "local": "São Paulo, SP",
      "url": "https://fecap.vagas.solides.com.br/vaga/949396",
      "ciber": true,
+     "publicada": "2026-11-05",
      "empresa": "Fundacao Escola de Comercio Alvares Penteado - Fecap",
      "pagina": "https://fecap.vagas.solides.com.br/"
     },
@@ -5684,6 +6293,7 @@
      "local": "Canoas, RS",
      "url": "https://dropreal.vagas.solides.com.br/vaga/818516",
      "ciber": true,
+     "publicada": "2026-03-25",
      "empresa": "Dropreal Brasil",
      "pagina": "https://dropreal.vagas.solides.com.br/"
     },
@@ -5692,6 +6302,7 @@
      "local": "Campinas, SP",
      "url": "https://deroyque.vagas.solides.com.br/vaga/954537",
      "ciber": true,
+     "publicada": "2026-11-16",
      "empresa": "Deroyque IT e Consultoria Empresarial",
      "pagina": "https://deroyque.vagas.solides.com.br/"
     }
@@ -5706,7 +6317,9 @@
      "url": "https://contabilizei.inhire.app/vagas/cf72ac56-b9b8-47f8-91e6-ee67b2400121/tecnologia-gerente-de-seguranca-da-informacao-grc-e-iam",
      "ciber": true,
      "empresa": "Contabilizei",
-     "pagina": "https://contabilizei.inhire.app/vagas"
+     "pagina": "https://contabilizei.inhire.app/vagas",
+     "publicada": "2026-08-04",
+     "atualizada": "2026-12-22"
     },
     {
      "titulo": "309893 - Analista de Cibersegurança Sênior",
@@ -5714,7 +6327,8 @@
      "url": "https://nava.inhire.app/vagas/67489cdf-3df7-4a51-af8c-4937d7264d90/309893-analista-de-ciberseguranca-senior",
      "ciber": true,
      "empresa": "NAVA",
-     "pagina": "https://nava.inhire.app/vagas"
+     "pagina": "https://nava.inhire.app/vagas",
+     "publicada": "2026-12-22"
     },
     {
      "titulo": "309894 - Analista de Cibersegurança Pleno",
@@ -5722,7 +6336,8 @@
      "url": "https://nava.inhire.app/vagas/6f95c548-7cfe-4efe-9dcc-41263b882475/309894-analista-de-ciberseguranca-pleno",
      "ciber": true,
      "empresa": "NAVA",
-     "pagina": "https://nava.inhire.app/vagas"
+     "pagina": "https://nava.inhire.app/vagas",
+     "publicada": "2026-12-22"
     },
     {
      "titulo": "Administrador de Segurança da Informação I",
@@ -5730,7 +6345,9 @@
      "url": "https://nava.inhire.app/vagas/ee0bbad7-b549-4abd-b9f6-0e3c97d347d9/administrador-de-seguranca-da-informacao-i",
      "ciber": true,
      "empresa": "NAVA",
-     "pagina": "https://nava.inhire.app/vagas"
+     "pagina": "https://nava.inhire.app/vagas",
+     "publicada": "2026-08-05",
+     "atualizada": "2026-08-11"
     },
     {
      "titulo": "Administrador de Segurança da Informação III",
@@ -5738,7 +6355,9 @@
      "url": "https://nava.inhire.app/vagas/5e60119f-5677-46a6-9146-552a24f96824/administrador-de-seguranca-da-informacao-iii",
      "ciber": true,
      "empresa": "NAVA",
-     "pagina": "https://nava.inhire.app/vagas"
+     "pagina": "https://nava.inhire.app/vagas",
+     "publicada": "2026-08-04",
+     "atualizada": "2026-08-11"
     },
     {
      "titulo": "Advogado Pleno | LGPD #c5fd9f",
@@ -5746,7 +6365,9 @@
      "url": "https://viseu.inhire.app/vagas/c5fd9fd2-5458-405a-85c5-fa279fb8b92e/advogado-pleno-lgpd-c5fd9f",
      "ciber": true,
      "empresa": "Viseu Secondment",
-     "pagina": "https://viseu.inhire.app/vagas"
+     "pagina": "https://viseu.inhire.app/vagas",
+     "publicada": "2026-10-27",
+     "atualizada": "2026-12-17"
     },
     {
      "titulo": "Advogado Sênior| Privacidade e Proteção de Dados #b55bf7",
@@ -5754,7 +6375,9 @@
      "url": "https://viseu.inhire.app/vagas/b55bf74d-e52c-4fb9-b12b-8be7368c504c/advogado-senior-privacidade-e-protecao-de-dados-b55bf7",
      "ciber": true,
      "empresa": "Viseu Secondment",
-     "pagina": "https://viseu.inhire.app/vagas"
+     "pagina": "https://viseu.inhire.app/vagas",
+     "publicada": "2026-11-05",
+     "atualizada": "2026-12-18"
     },
     {
      "titulo": "Analista de Cibersegurança Jr | Blue Team — EDR, MDR & SIEM",
@@ -5763,7 +6386,9 @@
      "ciber": true,
      "entrada": true,
      "empresa": "Estapar",
-     "pagina": "https://estapar.inhire.app/vagas"
+     "pagina": "https://estapar.inhire.app/vagas",
+     "publicada": "2026-12-03",
+     "atualizada": "2026-12-25"
     },
     {
      "titulo": "Analista de Cibersegurança Pl",
@@ -5771,7 +6396,9 @@
      "url": "https://estapar.inhire.app/vagas/d2d4d0fe-1cc5-4596-b4ce-3624171e0dc6/analista-de-ciberseguranca-pl",
      "ciber": true,
      "empresa": "Estapar",
-     "pagina": "https://estapar.inhire.app/vagas"
+     "pagina": "https://estapar.inhire.app/vagas",
+     "publicada": "2026-12-03",
+     "atualizada": "2026-12-20"
     },
     {
      "titulo": "Analista de Cibersegurança Pleno",
@@ -5779,7 +6406,9 @@
      "url": "https://nava.inhire.app/vagas/a223e66c-73bb-4315-92e2-25a93bcea133/analista-de-ciberseguranca-pleno",
      "ciber": true,
      "empresa": "NAVA",
-     "pagina": "https://nava.inhire.app/vagas"
+     "pagina": "https://nava.inhire.app/vagas",
+     "publicada": "2026-09-23",
+     "atualizada": "2026-11-26"
     },
     {
      "titulo": "Analista de Cybersecurity | ZTNA| Híbrido",
@@ -5787,7 +6416,9 @@
      "url": "https://vonbz.inhire.app/vagas/3b99dfe7-4450-46ac-bde7-459559dd00b4/analista-de-cybersecurity-ztna-hibrido",
      "ciber": true,
      "empresa": "Vonbz",
-     "pagina": "https://vonbz.inhire.app/vagas"
+     "pagina": "https://vonbz.inhire.app/vagas",
+     "publicada": "2026-09-30",
+     "atualizada": "2026-12-02"
     },
     {
      "titulo": "Analista de Cybersecurity Sênior | Remoto",
@@ -5796,7 +6427,9 @@
      "remoto": true,
      "ciber": true,
      "empresa": "Sympla",
-     "pagina": "https://sympla.inhire.app/vagas"
+     "pagina": "https://sympla.inhire.app/vagas",
+     "publicada": "2026-12-10",
+     "atualizada": "2026-12-22"
     },
     {
      "titulo": "Analista de Infraestrutura - Serviço de Tratamento de Incidentes de Segurança da Informação (24x) - Rio de Janeiro",
@@ -5804,7 +6437,9 @@
      "url": "https://deloitte.inhire.app/vagas/a9879688-1cd1-487d-951b-a2be04206e6e/analista-de-infraestrutura-servico-de-tratamento-de-incidentes-de-seguranca-da-informacao-24x-rio-de-janeiro",
      "ciber": true,
      "empresa": "Deloitte",
-     "pagina": "https://deloitte.inhire.app/vagas"
+     "pagina": "https://deloitte.inhire.app/vagas",
+     "publicada": "2026-10-02",
+     "atualizada": "2026-12-22"
     },
     {
      "titulo": "Analista de Infraestrutura de TI SR - Foco em Cloud Security",
@@ -5813,7 +6448,9 @@
      "remoto": true,
      "ciber": true,
      "empresa": "Feel Tech RH",
-     "pagina": "https://feelrh.inhire.app/vagas"
+     "pagina": "https://feelrh.inhire.app/vagas",
+     "publicada": "2026-09-15",
+     "atualizada": "2026-09-17"
     },
     {
      "titulo": "Analista de Investigação e Fraude Sr. - Foco em Dados I São Paulo",
@@ -5821,7 +6458,9 @@
      "url": "https://shopee.inhire.app/vagas/955f95f8-c584-46bd-a986-9edca8cf5463/analista-de-investigacao-e-fraude-sr-foco-em-dados-i-sao-paulo",
      "ciber": true,
      "empresa": "Shopee",
-     "pagina": "https://shopee.inhire.app/vagas"
+     "pagina": "https://shopee.inhire.app/vagas",
+     "publicada": "2026-12-11",
+     "atualizada": "2026-12-22"
     },
     {
      "titulo": "Analista de Operações de Segurança - Defesa/MSS",
@@ -5830,7 +6469,9 @@
      "remoto": true,
      "ciber": true,
      "empresa": "Clavis",
-     "pagina": "https://clavis.inhire.app/vagas"
+     "pagina": "https://clavis.inhire.app/vagas",
+     "publicada": "2026-11-11",
+     "atualizada": "2026-12-04"
     },
     {
      "titulo": "ANALISTA DE PREVENÇÃO A FRAUDES SÊNIOR",
@@ -5838,7 +6479,9 @@
      "url": "https://autopass.inhire.app/vagas/63ea42c5-38e1-431e-847b-872c017ecc74/analista-de-prevencao-a-fraudes-senior",
      "ciber": true,
      "empresa": "Autopass",
-     "pagina": "https://autopass.inhire.app/vagas"
+     "pagina": "https://autopass.inhire.app/vagas",
+     "publicada": "2026-12-14",
+     "atualizada": "2026-12-23"
     },
     {
      "titulo": "Analista de Red Team",
@@ -5846,7 +6489,9 @@
      "url": "https://ctctech.inhire.app/vagas/459a5ea0-eabf-4f01-827e-f89576254e5e/analista-de-red-team",
      "ciber": true,
      "empresa": "CTC",
-     "pagina": "https://ctctech.inhire.app/vagas"
+     "pagina": "https://ctctech.inhire.app/vagas",
+     "publicada": "2026-10-08",
+     "atualizada": "2026-12-22"
     },
     {
      "titulo": "Analista de Redes e Firewall Senior (Terceiro)",
@@ -5854,7 +6499,9 @@
      "url": "https://samsung.inhire.app/vagas/aabd543f-1205-4aae-aa04-2530d4c57d17/analista-de-redes-e-firewall-senior-terceiro",
      "ciber": true,
      "empresa": "Samsung",
-     "pagina": "https://samsung.inhire.app/vagas"
+     "pagina": "https://samsung.inhire.app/vagas",
+     "publicada": "2026-11-05",
+     "atualizada": "2026-12-21"
     },
     {
      "titulo": "Analista de Redes Sr | Network & Security",
@@ -5862,7 +6509,9 @@
      "url": "https://estapar.inhire.app/vagas/edd5f3eb-a4fa-4fa7-9bf5-63546f0eb7c3/analista-de-redes-sr-network-security",
      "ciber": true,
      "empresa": "Estapar",
-     "pagina": "https://estapar.inhire.app/vagas"
+     "pagina": "https://estapar.inhire.app/vagas",
+     "publicada": "2026-12-03",
+     "atualizada": "2026-12-17"
     },
     {
      "titulo": "Analista de Segurança - Especialidades (Gestão de Vulnerabilidades, Cyber Threat Intelligence, PAM, Data Security) – ESPECIALISTA",
@@ -5871,7 +6520,9 @@
      "remoto": true,
      "ciber": true,
      "empresa": "Grupo Mooven Fornax",
-     "pagina": "https://grupomoovenfornax.inhire.app/vagas"
+     "pagina": "https://grupomoovenfornax.inhire.app/vagas",
+     "publicada": "2026-12-17",
+     "atualizada": "2026-12-25"
     },
     {
      "titulo": "Analista de Segurança da Informação",
@@ -5879,7 +6530,9 @@
      "url": "https://feelrh.inhire.app/vagas/1c09bc70-ea5c-44f4-8cb7-5c2e570fd532/analista-de-seguranca-da-informacao",
      "ciber": true,
      "empresa": "Feel Tech RH",
-     "pagina": "https://feelrh.inhire.app/vagas"
+     "pagina": "https://feelrh.inhire.app/vagas",
+     "publicada": "2026-12-09",
+     "atualizada": "2026-12-17"
     },
     {
      "titulo": "Analista de Segurança da Informação - Processos e Governança de SI | Brasil",
@@ -5887,7 +6540,9 @@
      "url": "https://deloitte.inhire.app/vagas/c0aeb9d8-b1b3-4f08-aa07-8ee803346f1a/analista-de-seguranca-da-informacao-processos-e-governanca-de-si-brasil",
      "ciber": true,
      "empresa": "Deloitte",
-     "pagina": "https://deloitte.inhire.app/vagas"
+     "pagina": "https://deloitte.inhire.app/vagas",
+     "publicada": "2026-12-18",
+     "atualizada": "2026-12-22"
     },
     {
      "titulo": "Analista de Segurança da Informação (Desenvolvimento de Aplicações) Pleno - Rio de Janeiro",
@@ -5895,7 +6550,9 @@
      "url": "https://deloitte.inhire.app/vagas/953def9b-64f6-47aa-8d5a-410f0490f5e2/analista-de-seguranca-da-informacao-desenvolvimento-de-aplicacoes-pleno-rio-de-janeiro",
      "ciber": true,
      "empresa": "Deloitte",
-     "pagina": "https://deloitte.inhire.app/vagas"
+     "pagina": "https://deloitte.inhire.app/vagas",
+     "publicada": "2026-12-10",
+     "atualizada": "2026-12-17"
     },
     {
      "titulo": "Analista de Segurança da Informação (Especialista em Incidentes) Sênior - Brasil",
@@ -5903,7 +6560,9 @@
      "url": "https://deloitte.inhire.app/vagas/0be3a6e6-9bbf-4bfc-a3d6-0b8760ec1d85/analista-de-seguranca-da-informacao-especialista-em-incidentes-senior-brasil",
      "ciber": true,
      "empresa": "Deloitte",
-     "pagina": "https://deloitte.inhire.app/vagas"
+     "pagina": "https://deloitte.inhire.app/vagas",
+     "publicada": "2026-12-18",
+     "atualizada": "2026-12-23"
     },
     {
      "titulo": "Analista de Segurança da Informação (SOC N1)",
@@ -5912,7 +6571,8 @@
      "ciber": true,
      "entrada": true,
      "empresa": "SEK",
-     "pagina": "https://sek.inhire.app/vagas"
+     "pagina": "https://sek.inhire.app/vagas",
+     "publicada": "2026-12-18"
     },
     {
      "titulo": "Analista de Segurança da Informação 2 - Gestão de Identidades e Acessos (IAM/PAM)",
@@ -5920,7 +6580,9 @@
      "url": "https://tempest.inhire.app/vagas/5bd1a253-89ec-4ceb-8d8f-fe992c75d706/analista-de-seguranca-da-informacao-2-gestao-de-identidades-e-acessos-iam-pam",
      "ciber": true,
      "empresa": "Tempest",
-     "pagina": "https://tempest.inhire.app/vagas"
+     "pagina": "https://tempest.inhire.app/vagas",
+     "publicada": "2026-09-01",
+     "atualizada": "2026-12-24"
     },
     {
      "titulo": "Analista de Segurança da Informação 2 - ZTNA",
@@ -5928,7 +6590,9 @@
      "url": "https://tempest.inhire.app/vagas/51cb04d2-2944-43c9-ba91-58b1940057e5/analista-de-seguranca-da-informacao-2-ztna",
      "ciber": true,
      "empresa": "Tempest",
-     "pagina": "https://tempest.inhire.app/vagas"
+     "pagina": "https://tempest.inhire.app/vagas",
+     "publicada": "2026-08-21",
+     "atualizada": "2026-12-19"
     },
     {
      "titulo": "Analista de Segurança da Informação Especializado em Análise de Segurança da Informação Sênior - Brasil",
@@ -5936,7 +6600,8 @@
      "url": "https://deloitte.inhire.app/vagas/b830434c-aa5b-4521-af67-ae2b28fab91e/analista-de-seguranca-da-informacao-especializado-em-analise-de-seguranca-da-informacao-senior-brasil",
      "ciber": true,
      "empresa": "Deloitte",
-     "pagina": "https://deloitte.inhire.app/vagas"
+     "pagina": "https://deloitte.inhire.app/vagas",
+     "publicada": "2026-12-18"
     },
     {
      "titulo": "Analista de Segurança da Informação II (Cyber Security)",
@@ -5945,7 +6610,9 @@
      "remoto": true,
      "ciber": true,
      "empresa": "Orizon",
-     "pagina": "https://orizon.inhire.app/vagas"
+     "pagina": "https://orizon.inhire.app/vagas",
+     "publicada": "2026-10-02",
+     "atualizada": "2026-12-26"
     },
     {
      "titulo": "Analista de Segurança da Informação Júnior | São Paulo",
@@ -5954,7 +6621,9 @@
      "ciber": true,
      "entrada": true,
      "empresa": "Deloitte",
-     "pagina": "https://deloitte.inhire.app/vagas"
+     "pagina": "https://deloitte.inhire.app/vagas",
+     "publicada": "2026-12-18",
+     "atualizada": "2026-12-24"
     },
     {
      "titulo": "Analista de Segurança da Informação PL",
@@ -5962,7 +6631,9 @@
      "url": "https://feelrh.inhire.app/vagas/dc7da474-b068-47fe-b26f-d105a0f19e5a/analista-de-seguranca-da-informacao-pl",
      "ciber": true,
      "empresa": "Feel Tech RH",
-     "pagina": "https://feelrh.inhire.app/vagas"
+     "pagina": "https://feelrh.inhire.app/vagas",
+     "publicada": "2026-12-18",
+     "atualizada": "2026-12-21"
     },
     {
      "titulo": "ANALISTA DE SEGURANÇA DA INFORMAÇÃO PLENO",
@@ -5970,7 +6641,9 @@
      "url": "https://autopass.inhire.app/vagas/57430427-460b-4b53-a877-a6365198a248/analista-de-seguranca-da-informacao-pleno",
      "ciber": true,
      "empresa": "Autopass",
-     "pagina": "https://autopass.inhire.app/vagas"
+     "pagina": "https://autopass.inhire.app/vagas",
+     "publicada": "2026-04-01",
+     "atualizada": "2026-12-14"
     },
     {
      "titulo": "ANALISTA DE SEGURANÇA DA INFORMAÇÃO SENIOR",
@@ -5978,7 +6651,9 @@
      "url": "https://autopass.inhire.app/vagas/b606a039-97c8-488f-8773-33c9c3a01377/analista-de-seguranca-da-informacao-senior",
      "ciber": true,
      "empresa": "Autopass",
-     "pagina": "https://autopass.inhire.app/vagas"
+     "pagina": "https://autopass.inhire.app/vagas",
+     "publicada": "2026-04-01",
+     "atualizada": "2026-11-25"
     },
     {
      "titulo": "Analista de Segurança da Informação Sênior",
@@ -5986,7 +6661,9 @@
      "url": "https://safeweb.inhire.app/vagas/2c6d578e-47df-4a13-b6c5-a432a1c3b0b2/analista-de-seguranca-da-informacao-senior",
      "ciber": true,
      "empresa": "Safeweb",
-     "pagina": "https://safeweb.inhire.app/vagas"
+     "pagina": "https://safeweb.inhire.app/vagas",
+     "publicada": "2026-12-04",
+     "atualizada": "2026-12-17"
     },
     {
      "titulo": "Analista de Segurança da Informação Sênior",
@@ -5994,7 +6671,9 @@
      "url": "https://unitech.inhire.app/vagas/1a35f608-2dbb-4156-a91a-5b60240da609/analista-de-seguranca-da-informacao-senior",
      "ciber": true,
      "empresa": "Unitech",
-     "pagina": "https://unitech.inhire.app/vagas"
+     "pagina": "https://unitech.inhire.app/vagas",
+     "publicada": "2026-12-03",
+     "atualizada": "2026-12-14"
     },
     {
      "titulo": "Analista de Segurança da Informação Sênior – SOC | CSIRT",
@@ -6003,7 +6682,9 @@
      "remoto": true,
      "ciber": true,
      "empresa": "Paytrack",
-     "pagina": "https://paytrack.inhire.app/vagas"
+     "pagina": "https://paytrack.inhire.app/vagas",
+     "publicada": "2026-12-01",
+     "atualizada": "2026-12-24"
     },
     {
      "titulo": "Analista de Segurança da Informação Sênior | Incident Response (CSIR)",
@@ -6011,7 +6692,9 @@
      "url": "https://csptech.inhire.app/vagas/67405f3d-b90b-4bc2-b44c-9128813dfcbe/analista-de-seguranca-da-informacao-senior-incident-response-csir",
      "ciber": true,
      "empresa": "CSP Tech",
-     "pagina": "https://csptech.inhire.app/vagas"
+     "pagina": "https://csptech.inhire.app/vagas",
+     "publicada": "2026-11-17",
+     "atualizada": "2026-11-25"
     },
     {
      "titulo": "ANALISTA DE SEGURANÇA DA INFORMAÇÃO SR",
@@ -6019,7 +6702,9 @@
      "url": "https://direcionalengenharia.inhire.app/vagas/2e971b4a-a9c6-4d68-b538-52581bc8e270/analista-de-seguranca-da-informacao-sr",
      "ciber": true,
      "empresa": "Direcional Engenharia",
-     "pagina": "https://direcionalengenharia.inhire.app/vagas"
+     "pagina": "https://direcionalengenharia.inhire.app/vagas",
+     "publicada": "2026-10-15",
+     "atualizada": "2026-11-25"
     },
     {
      "titulo": "Analista de Segurança de Aplicações (AppSec)",
@@ -6027,7 +6712,8 @@
      "url": "https://jump.inhire.app/vagas/faa3e473-0ab1-47c1-9f85-661fb07bcfe7/analista-de-seguranca-de-aplicacoes-appsec",
      "ciber": true,
      "empresa": "Jump",
-     "pagina": "https://jump.inhire.app/vagas"
+     "pagina": "https://jump.inhire.app/vagas",
+     "publicada": "2026-12-14"
     },
     {
      "titulo": "Analista de Serviços SR (Security)",
@@ -6035,7 +6721,9 @@
      "url": "https://brasoftware.inhire.app/vagas/3cbce922-4bc7-43af-b3de-811fda3cc232/analista-de-servicos-sr-security",
      "ciber": true,
      "empresa": "Brasoftware",
-     "pagina": "https://brasoftware.inhire.app/vagas"
+     "pagina": "https://brasoftware.inhire.app/vagas",
+     "publicada": "2026-05-12",
+     "atualizada": "2026-11-13"
     },
     {
      "titulo": "Analista de SOC Sênior",
@@ -6044,7 +6732,9 @@
      "remoto": true,
      "ciber": true,
      "empresa": "CCM Tecnologia",
-     "pagina": "https://ccmtecnologia.inhire.app/vagas"
+     "pagina": "https://ccmtecnologia.inhire.app/vagas",
+     "publicada": "2026-11-24",
+     "atualizada": "2026-12-26"
     },
     {
      "titulo": "Analista em Segurança da Informação - Serviço Especializado de Gestão de Continuidade de Negócios Sênior | Brasil",
@@ -6052,7 +6742,8 @@
      "url": "https://deloitte.inhire.app/vagas/35e25c40-1b3b-479b-87f4-f3b6cca5f7c2/analista-em-seguranca-da-informacao-servico-especializado-de-gestao-de-continuidade-de-negocios-senior-brasil",
      "ciber": true,
      "empresa": "Deloitte",
-     "pagina": "https://deloitte.inhire.app/vagas"
+     "pagina": "https://deloitte.inhire.app/vagas",
+     "publicada": "2026-12-18"
     },
     {
      "titulo": "Analista Pleno De Governança E Compliance Regulatório (Foco em LGPD)",
@@ -6060,7 +6751,9 @@
      "url": "https://grupodaycoval.inhire.app/vagas/58a12f8a-262c-45d5-b1ae-d9a22ac4a910/analista-pleno-de-governanca-e-compliance-regulatorio-foco-em-lgpd",
      "ciber": true,
      "empresa": "Grupo Daycoval",
-     "pagina": "https://grupodaycoval.inhire.app/vagas"
+     "pagina": "https://grupodaycoval.inhire.app/vagas",
+     "publicada": "2026-11-04",
+     "atualizada": "2026-12-21"
     },
     {
      "titulo": "Analista SecOps & FinOps Pleno (Azure)",
@@ -6068,7 +6761,9 @@
      "url": "https://kpmg.inhire.app/vagas/b388ccd9-3763-41d7-9929-c6d6f33ecdab/analista-secops-finops-pleno-azure",
      "ciber": true,
      "empresa": "KPMG",
-     "pagina": "https://kpmg.inhire.app/vagas"
+     "pagina": "https://kpmg.inhire.app/vagas",
+     "publicada": "2026-10-15",
+     "atualizada": "2026-12-02"
     },
     {
      "titulo": "Analista Sênior de CSIRT e Cloud Security",
@@ -6076,7 +6771,9 @@
      "url": "https://nava.inhire.app/vagas/b456cead-cd01-4a84-9815-477c444b3b14/analista-senior-de-csirt-e-cloud-security",
      "ciber": true,
      "empresa": "NAVA",
-     "pagina": "https://nava.inhire.app/vagas"
+     "pagina": "https://nava.inhire.app/vagas",
+     "publicada": "2026-10-06",
+     "atualizada": "2026-10-23"
     },
     {
      "titulo": "Analista/Técnico de Operações de Segurança - InfraSec/MSS - Presencial RJ",
@@ -6084,7 +6781,9 @@
      "url": "https://clavis.inhire.app/vagas/b052856b-536c-457a-88b7-31918ec7a354/analista-tecnico-de-operacoes-de-seguranca-infrasec-mss-presencial-rj",
      "ciber": true,
      "empresa": "Clavis",
-     "pagina": "https://clavis.inhire.app/vagas"
+     "pagina": "https://clavis.inhire.app/vagas",
+     "publicada": "2026-10-21",
+     "atualizada": "2026-12-07"
     },
     {
      "titulo": "Arquiteto de Segurança da Informação",
@@ -6092,7 +6791,9 @@
      "url": "https://bancopine.inhire.app/vagas/184b64e8-c1d8-4231-a71b-5c962d5eda25/arquiteto-de-seguranca-da-informacao",
      "ciber": true,
      "empresa": "Banco Pine",
-     "pagina": "https://bancopine.inhire.app/vagas"
+     "pagina": "https://bancopine.inhire.app/vagas",
+     "publicada": "2026-11-30",
+     "atualizada": "2026-12-18"
     },
     {
      "titulo": "Arquiteto(a) CSIRT - Serviço Especializado para Automação Industrial e Predial - Brasil",
@@ -6100,7 +6801,9 @@
      "url": "https://deloitte.inhire.app/vagas/41625ad9-a410-4431-b188-7e277c017a6b/arquiteto-a-csirt-servico-especializado-para-automacao-industrial-e-predial-brasil",
      "ciber": true,
      "empresa": "Deloitte",
-     "pagina": "https://deloitte.inhire.app/vagas"
+     "pagina": "https://deloitte.inhire.app/vagas",
+     "publicada": "2026-11-10",
+     "atualizada": "2026-12-15"
     },
     {
      "titulo": "Arquiteto(a) de Segurança – CyberArk Secrets",
@@ -6109,7 +6812,9 @@
      "remoto": true,
      "ciber": true,
      "empresa": "Pantheon",
-     "pagina": "https://pantheon.inhire.app/vagas"
+     "pagina": "https://pantheon.inhire.app/vagas",
+     "publicada": "2026-03-31",
+     "atualizada": "2026-11-27"
     },
     {
      "titulo": "Banco de Talent | Analista de Segurança da Informação Sênior | Afirmativa para Pessoas com Deficiência - Brasil",
@@ -6118,7 +6823,9 @@
      "remoto": true,
      "ciber": true,
      "empresa": "Deloitte",
-     "pagina": "https://deloitte.inhire.app/vagas"
+     "pagina": "https://deloitte.inhire.app/vagas",
+     "publicada": "2026-08-14",
+     "atualizada": "2026-12-15"
     },
     {
      "titulo": "Blue Team Specialist",
@@ -6127,7 +6834,9 @@
      "remoto": true,
      "ciber": true,
      "empresa": "frete.com",
-     "pagina": "https://frete.inhire.app/vagas"
+     "pagina": "https://frete.inhire.app/vagas",
+     "publicada": "2026-12-11",
+     "atualizada": "2026-12-25"
     },
     {
      "titulo": "Consultor de Gestão de Vulnerabilidades Sênior - Rio de Janeiro",
@@ -6135,7 +6844,9 @@
      "url": "https://deloitte.inhire.app/vagas/4dfdda92-0fbf-46c3-85eb-d155bdf36304/consultor-de-gestao-de-vulnerabilidades-senior-rio-de-janeiro",
      "ciber": true,
      "empresa": "Deloitte",
-     "pagina": "https://deloitte.inhire.app/vagas"
+     "pagina": "https://deloitte.inhire.app/vagas",
+     "publicada": "2026-12-10",
+     "atualizada": "2026-12-21"
     },
     {
      "titulo": "Consultor de segurança da informação Júnior",
@@ -6145,7 +6856,9 @@
      "ciber": true,
      "entrada": true,
      "empresa": "Tripla",
-     "pagina": "https://tripla.inhire.app/vagas"
+     "pagina": "https://tripla.inhire.app/vagas",
+     "publicada": "2026-10-20",
+     "atualizada": "2026-12-26"
     },
     {
      "titulo": "Consultor em Gestão de Acessos (IAM)",
@@ -6153,7 +6866,9 @@
      "url": "https://tripla.inhire.app/vagas/696460bf-2ad0-4002-98d2-fa8f2258c3dc/consultor-em-gestao-de-acessos-iam",
      "ciber": true,
      "empresa": "Tripla",
-     "pagina": "https://tripla.inhire.app/vagas"
+     "pagina": "https://tripla.inhire.app/vagas",
+     "publicada": "2026-09-25",
+     "atualizada": "2026-12-25"
     },
     {
      "titulo": "Consultor Pleno - Financial Risk Management (FRM) | Regulatório, GRC e Controles",
@@ -6161,7 +6876,9 @@
      "url": "https://kpmg.inhire.app/vagas/5b0e10d4-3dba-49d2-8efd-6453e06cd12c/consultor-pleno-financial-risk-management-frm-regulatorio-grc-e-controles",
      "ciber": true,
      "empresa": "KPMG",
-     "pagina": "https://kpmg.inhire.app/vagas"
+     "pagina": "https://kpmg.inhire.app/vagas",
+     "publicada": "2026-10-09",
+     "atualizada": "2026-11-23"
     },
     {
      "titulo": "Consultor Sênior - Financial Risk Management (FRM) | Regulatório, GRC e Controles",
@@ -6169,7 +6886,9 @@
      "url": "https://kpmg.inhire.app/vagas/8072a12e-beed-40ef-901a-d59a2a170663/consultor-senior-financial-risk-management-frm-regulatorio-grc-e-controles",
      "ciber": true,
      "empresa": "KPMG",
-     "pagina": "https://kpmg.inhire.app/vagas"
+     "pagina": "https://kpmg.inhire.app/vagas",
+     "publicada": "2026-11-23",
+     "atualizada": "2026-12-11"
     },
     {
      "titulo": "Consultor sênior em Pentest e Segurança Ofensiva",
@@ -6177,7 +6896,9 @@
      "url": "https://kpmg.inhire.app/vagas/43fad2af-ec3e-49cd-ab77-4c9582039767/consultor-senior-em-pentest-e-seguranca-ofensiva",
      "ciber": true,
      "empresa": "KPMG",
-     "pagina": "https://kpmg.inhire.app/vagas"
+     "pagina": "https://kpmg.inhire.app/vagas",
+     "publicada": "2026-10-23",
+     "atualizada": "2026-12-15"
     },
     {
      "titulo": "Consultor(a) CSIRT - Serviço de Tratamento de Incidentes de Segurança da Informação - Rio de Janeiro",
@@ -6185,7 +6906,9 @@
      "url": "https://deloitte.inhire.app/vagas/67bb4215-0aeb-4bf9-b242-192be0eb60ad/consultor-a-csirt-servico-de-tratamento-de-incidentes-de-seguranca-da-informacao-rio-de-janeiro",
      "ciber": true,
      "empresa": "Deloitte",
-     "pagina": "https://deloitte.inhire.app/vagas"
+     "pagina": "https://deloitte.inhire.app/vagas",
+     "publicada": "2026-12-10",
+     "atualizada": "2026-12-16"
     },
     {
      "titulo": "Consultor(a) CyberArk PAM Sênior - Brasil",
@@ -6193,7 +6916,9 @@
      "url": "https://deloitte.inhire.app/vagas/291ac36b-e88d-464f-9ec9-fdfb714fe49c/consultor-a-cyberark-pam-senior-brasil",
      "ciber": true,
      "empresa": "Deloitte",
-     "pagina": "https://deloitte.inhire.app/vagas"
+     "pagina": "https://deloitte.inhire.app/vagas",
+     "publicada": "2026-12-07",
+     "atualizada": "2026-12-10"
     },
     {
      "titulo": "Consultor(a) de Segurança da Informação - Serviço Especializado para Nuvem - Brasil",
@@ -6201,7 +6926,9 @@
      "url": "https://deloitte.inhire.app/vagas/56a03293-3354-4f6e-afd8-2be5a763012f/consultor-a-de-seguranca-da-informacao-servico-especializado-para-nuvem-brasil",
      "ciber": true,
      "empresa": "Deloitte",
-     "pagina": "https://deloitte.inhire.app/vagas"
+     "pagina": "https://deloitte.inhire.app/vagas",
+     "publicada": "2026-12-10",
+     "atualizada": "2026-12-14"
     },
     {
      "titulo": "Cybersecurity Specialist",
@@ -6210,7 +6937,9 @@
      "remoto": true,
      "ciber": true,
      "empresa": "Kanastra",
-     "pagina": "https://kanastra.inhire.app/vagas"
+     "pagina": "https://kanastra.inhire.app/vagas",
+     "publicada": "2026-09-01",
+     "atualizada": "2026-12-23"
     },
     {
      "titulo": "Engenheiro SailPoint",
@@ -6218,7 +6947,9 @@
      "url": "https://pantheon.inhire.app/vagas/18e5a289-4e3e-4fb7-ad79-4f613e35d8a3/engenheiro-sailpoint",
      "ciber": true,
      "empresa": "Pantheon",
-     "pagina": "https://pantheon.inhire.app/vagas"
+     "pagina": "https://pantheon.inhire.app/vagas",
+     "publicada": "2026-07-17",
+     "atualizada": "2026-10-03"
     },
     {
      "titulo": "Engenheiro(a) de Segurança da Informação",
@@ -6227,7 +6958,9 @@
      "remoto": true,
      "ciber": true,
      "empresa": "Akad Seguros",
-     "pagina": "https://akadseguros.inhire.app/vagas"
+     "pagina": "https://akadseguros.inhire.app/vagas",
+     "publicada": "2026-09-18",
+     "atualizada": "2026-12-24"
     },
     {
      "titulo": "Especialista CyberSegurança",
@@ -6235,7 +6968,9 @@
      "url": "https://serena.inhire.app/vagas/220147eb-2a05-4367-b679-8065b856ede6/especialista-cyberseguranca",
      "ciber": true,
      "empresa": "Serena Energia",
-     "pagina": "https://serena.inhire.app/vagas"
+     "pagina": "https://serena.inhire.app/vagas",
+     "publicada": "2026-12-03",
+     "atualizada": "2026-12-09"
     },
     {
      "titulo": "Especialista de Blue Team",
@@ -6243,7 +6978,8 @@
      "url": "https://bancopine.inhire.app/vagas/696eb4c7-a69d-48bc-a59f-ded54ced3cda/especialista-de-blue-team",
      "ciber": true,
      "empresa": "Banco Pine",
-     "pagina": "https://bancopine.inhire.app/vagas"
+     "pagina": "https://bancopine.inhire.app/vagas",
+     "publicada": "2026-11-26"
     },
     {
      "titulo": "Especialista de Negócios - Cibersegurança | Remoto",
@@ -6252,7 +6988,8 @@
      "remoto": true,
      "ciber": true,
      "empresa": "InterOp",
-     "pagina": "https://interop.inhire.app/vagas"
+     "pagina": "https://interop.inhire.app/vagas",
+     "publicada": "2026-12-02"
     },
     {
      "titulo": "Especialista de Prevenção a Fraudes",
@@ -6260,7 +6997,9 @@
      "url": "https://byx.inhire.app/vagas/bf0e078f-e9a4-462d-a031-d5e945b40416/especialista-de-prevencao-a-fraudes",
      "ciber": true,
      "empresa": "byx",
-     "pagina": "https://byx.inhire.app/vagas"
+     "pagina": "https://byx.inhire.app/vagas",
+     "publicada": "2026-10-29",
+     "atualizada": "2026-11-17"
     },
     {
      "titulo": "Especialista de Proteção de Dados | Cyber",
@@ -6268,7 +7007,9 @@
      "url": "https://bancopine.inhire.app/vagas/6ba8b981-35ae-464f-b203-9d982dae2540/especialista-de-protecao-de-dados-cyber",
      "ciber": true,
      "empresa": "Banco Pine",
-     "pagina": "https://bancopine.inhire.app/vagas"
+     "pagina": "https://bancopine.inhire.app/vagas",
+     "publicada": "2026-11-26",
+     "atualizada": "2026-12-14"
     },
     {
      "titulo": "Especialista de SI - Sailpoint I Híbrido RJ",
@@ -6276,7 +7017,9 @@
      "url": "https://csptech.inhire.app/vagas/f7633689-2d2a-4b1d-b11f-06e42ee1f467/especialista-de-si-sailpoint-i-hibrido-rj",
      "ciber": true,
      "empresa": "CSP Tech",
-     "pagina": "https://csptech.inhire.app/vagas"
+     "pagina": "https://csptech.inhire.app/vagas",
+     "publicada": "2026-11-19",
+     "atualizada": "2026-11-26"
     },
     {
      "titulo": "Especialista em Brand Safety e Segurança Digital",
@@ -6285,7 +7028,9 @@
      "remoto": true,
      "ciber": true,
      "empresa": "Auren Growth",
-     "pagina": "https://aurengrowth.inhire.app/vagas"
+     "pagina": "https://aurengrowth.inhire.app/vagas",
+     "publicada": "2026-12-04",
+     "atualizada": "2026-12-16"
     },
     {
      "titulo": "Especialista em Data Privacy e Regulatory Compliance",
@@ -6294,7 +7039,8 @@
      "remoto": true,
      "ciber": true,
      "empresa": "Auren Growth",
-     "pagina": "https://aurengrowth.inhire.app/vagas"
+     "pagina": "https://aurengrowth.inhire.app/vagas",
+     "publicada": "2026-12-04"
     },
     {
      "titulo": "Especialista em Proteção de Dados e Criptografia (KMS) | Híbrido | PJ | Cybersecurity",
@@ -6302,7 +7048,8 @@
      "url": "https://vonbz.inhire.app/vagas/1c098df0-44c2-4b6b-93cb-ce3599b91c2f/especialista-em-protecao-de-dados-e-criptografia-kms-hibrido-pj-cybersecurity",
      "ciber": true,
      "empresa": "Vonbz",
-     "pagina": "https://vonbz.inhire.app/vagas"
+     "pagina": "https://vonbz.inhire.app/vagas",
+     "publicada": "2026-12-24"
     },
     {
      "titulo": "Especialista em SailPoint | Híbrido | PJ | Cybersecurity",
@@ -6310,7 +7057,9 @@
      "url": "https://vonbz.inhire.app/vagas/f829cabf-0792-4d78-ad55-55fe914af89c/especialista-em-sailpoint-hibrido-pj-cybersecurity",
      "ciber": true,
      "empresa": "Vonbz",
-     "pagina": "https://vonbz.inhire.app/vagas"
+     "pagina": "https://vonbz.inhire.app/vagas",
+     "publicada": "2026-08-06",
+     "atualizada": "2026-12-07"
     },
     {
      "titulo": "Especialista Segurança da Informação",
@@ -6318,7 +7067,9 @@
      "url": "https://myralis.inhire.app/vagas/78619578-3ce1-4798-a629-ece64dc43d1e/especialista-seguranca-da-informacao",
      "ciber": true,
      "empresa": "Myralis",
-     "pagina": "https://myralis.inhire.app/vagas"
+     "pagina": "https://myralis.inhire.app/vagas",
+     "publicada": "2026-09-30",
+     "atualizada": "2026-11-19"
     },
     {
      "titulo": "Gerente - Cyber Security Microsoft",
@@ -6326,7 +7077,9 @@
      "url": "https://kpmg.inhire.app/vagas/b019b8dc-49b5-4f8f-a7d9-74f596162e39/gerente-cyber-security-microsoft",
      "ciber": true,
      "empresa": "KPMG",
-     "pagina": "https://kpmg.inhire.app/vagas"
+     "pagina": "https://kpmg.inhire.app/vagas",
+     "publicada": "2026-10-26",
+     "atualizada": "2026-12-01"
     },
     {
      "titulo": "Gerente de Prevenção a Fraudes",
@@ -6334,7 +7087,9 @@
      "url": "https://bancopine.inhire.app/vagas/1e5c0a03-0a9a-4845-a12f-357acb28fe0e/gerente-de-prevencao-a-fraudes",
      "ciber": true,
      "empresa": "Banco Pine",
-     "pagina": "https://bancopine.inhire.app/vagas"
+     "pagina": "https://bancopine.inhire.app/vagas",
+     "publicada": "2026-09-21",
+     "atualizada": "2026-12-23"
     },
     {
      "titulo": "Gerente de Produtos / Cibersegurança",
@@ -6342,7 +7097,8 @@
      "url": "https://wdcnetworks.inhire.app/vagas/c6a33fe2-3fc8-4c03-9e1a-e2d4ad32b553/gerente-de-produtos-ciberseguranca",
      "ciber": true,
      "empresa": "WDC Networks",
-     "pagina": "https://wdcnetworks.inhire.app/vagas"
+     "pagina": "https://wdcnetworks.inhire.app/vagas",
+     "publicada": "2026-11-24"
     },
     {
      "titulo": "Head of Cybersecurity",
@@ -6350,7 +7106,8 @@
      "url": "https://crown.inhire.app/vagas/87bc2b02-4b6a-48c2-b676-6ce3df5b5e96/head-of-cybersecurity",
      "ciber": true,
      "empresa": "Crown",
-     "pagina": "https://crown.inhire.app/vagas"
+     "pagina": "https://crown.inhire.app/vagas",
+     "publicada": "2026-11-27"
     },
     {
      "titulo": "Head of Information Security & Cloud",
@@ -6358,7 +7115,9 @@
      "url": "https://integritygroup.inhire.app/vagas/aff2bcc8-d313-4df2-8c9a-fc21c0aadd2f/head-of-information-security-cloud",
      "ciber": true,
      "empresa": "Integrity Group",
-     "pagina": "https://integritygroup.inhire.app/vagas"
+     "pagina": "https://integritygroup.inhire.app/vagas",
+     "publicada": "2026-12-02",
+     "atualizada": "2026-12-24"
     },
     {
      "titulo": "Head of Security Engineering",
@@ -6367,7 +7126,9 @@
      "remoto": true,
      "ciber": true,
      "empresa": "Caveo",
-     "pagina": "https://caveo.inhire.app/vagas"
+     "pagina": "https://caveo.inhire.app/vagas",
+     "publicada": "2026-10-23",
+     "atualizada": "2026-12-02"
     },
     {
      "titulo": "Red Team Specialist",
@@ -6376,7 +7137,9 @@
      "remoto": true,
      "ciber": true,
      "empresa": "frete.com",
-     "pagina": "https://frete.inhire.app/vagas"
+     "pagina": "https://frete.inhire.app/vagas",
+     "publicada": "2026-12-11",
+     "atualizada": "2026-12-21"
     },
     {
      "titulo": "Security Operations Jr - DevSecOps",
@@ -6386,7 +7149,9 @@
      "ciber": true,
      "entrada": true,
      "empresa": "frete.com",
-     "pagina": "https://frete.inhire.app/vagas"
+     "pagina": "https://frete.inhire.app/vagas",
+     "publicada": "2026-11-30",
+     "atualizada": "2026-12-26"
     },
     {
      "titulo": "Senior Application Security",
@@ -6395,7 +7160,9 @@
      "remoto": true,
      "ciber": true,
      "empresa": "frete.com",
-     "pagina": "https://frete.inhire.app/vagas"
+     "pagina": "https://frete.inhire.app/vagas",
+     "publicada": "2026-12-09",
+     "atualizada": "2026-12-21"
     },
     {
      "titulo": "Senior Platform & Security Engineer",
@@ -6404,7 +7171,9 @@
      "remoto": true,
      "ciber": true,
      "empresa": "Galaxies",
-     "pagina": "https://galaxies.inhire.app/vagas"
+     "pagina": "https://galaxies.inhire.app/vagas",
+     "publicada": "2026-12-15",
+     "atualizada": "2026-12-25"
     },
     {
      "titulo": "Senior Staff Security Engineer",
@@ -6413,7 +7182,9 @@
      "remoto": true,
      "ciber": true,
      "empresa": "Caveo",
-     "pagina": "https://caveo.inhire.app/vagas"
+     "pagina": "https://caveo.inhire.app/vagas",
+     "publicada": "2026-08-13",
+     "atualizada": "2026-12-04"
     },
     {
      "titulo": "Tech Lead Cyber Security",
@@ -6421,7 +7192,9 @@
      "url": "https://crmbonus.inhire.app/vagas/e352ec42-d71a-4d45-ae06-18ac0ef210a0/tech-lead-cyber-security",
      "ciber": true,
      "empresa": "CRMBonus",
-     "pagina": "https://crmbonus.inhire.app/vagas"
+     "pagina": "https://crmbonus.inhire.app/vagas",
+     "publicada": "2026-10-13",
+     "atualizada": "2026-11-16"
     }
    ]
   }

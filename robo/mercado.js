@@ -1,6 +1,6 @@
 'use strict';
 /* Procura vaga de ciber em qualquer empresa, nas buscas públicas da Gupy, do Sólides e do InHire.
-   Cada fonte devolve [{ titulo, local, url, remoto, empresa, pagina }]. */
+   Cada fonte devolve [{ titulo, local, url, remoto, publicada, empresa, pagina }]. */
 const fs = require('node:fs'), path = require('node:path');
 const { buscar, emFila } = require('./rede');
 const { leitores } = require('./plataformas');
@@ -35,7 +35,7 @@ async function gupy() {
         const conta = (String(v.jobUrl).match(/^https:\/\/([a-z0-9-]+)\.gupy\.io\//) || [])[1];
         /* A Gupy não diz o país. Cidade sem estado é vaga de fora. */
         const deFora = v.city && !v.state;
-        if (conta && !deFora && !INTERNAS.has(conta)) vagas.set(v.id, { titulo: v.name, local: junta(v.city, v.state, 'Brasil'), url: `https://${conta}.gupy.io/jobs/${v.id}`, remoto: v.workplaceType === 'remote', empresa: nomeLimpo(v.careerPageName, conta), pagina: `https://${conta}.gupy.io/` });
+        if (conta && !deFora && !INTERNAS.has(conta)) vagas.set(v.id, { titulo: v.name, local: junta(v.city, v.state, 'Brasil'), url: `https://${conta}.gupy.io/jobs/${v.id}`, remoto: v.workplaceType === 'remote', publicada: v.publishedDate, empresa: nomeLimpo(v.careerPageName, conta), pagina: `https://${conta}.gupy.io/` });
       }
     }
   });
@@ -69,7 +69,7 @@ async function solides() {
       paginas = d.totalPages || 1;
       for (const v of d.data || []) {
         const conta = (String(v.redirectLink).match(/^https:\/\/([a-z0-9-]+)\.vagas\.solides\.com\.br\/vaga\/\d+$/) || [])[1];
-        if (conta && !v.isHiddenJob) vagas.set(v.id, { titulo: v.title, local: junta(v.city?.name, v.state?.code), url: v.redirectLink, remoto: v.homeOffice === true || v.jobType === 'remoto', empresa: nomeLimpo(v.companyName, conta), pagina: `https://${conta}.vagas.solides.com.br/` });
+        if (conta && !v.isHiddenJob) vagas.set(v.id, { titulo: v.title, local: junta(v.city?.name, v.state?.code), url: v.redirectLink, remoto: v.homeOffice === true || v.jobType === 'remoto', publicada: v.createdAt, empresa: nomeLimpo(v.companyName, conta), pagina: `https://${conta}.vagas.solides.com.br/` });
       }
     }
   });
