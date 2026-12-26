@@ -1,12 +1,16 @@
 'use strict';
 const teste = require('node:test'), certo = require('node:assert/strict');
-const { ehEntrada, noBrasil, naAmericaLatina, ehCiber, ehBanco, paginaInexistente } = require('../robo/filtros');
+const { ehEntrada, noBrasil, naAmericaLatina, ehCiber, ehBanco, ehTeste, paginaInexistente } = require('../robo/filtros');
 const { situacao, escolher, paginaInicial } = require('../robo/atualizar');
 
 teste('reconhece vaga no Brasil pelo lugar', () => {
   for (const local of ['São Paulo, SP, BR', 'Sao Paulo, Brazil', 'Brazil - Remote', 'Brasil']) certo.ok(noBrasil({ local }), local);
   certo.ok(noBrasil({ local: '2 Locations', pista: '/job/Sao-Paulo/Engineer_1' }));
   certo.ok(noBrasil({ titulo: 'Account Executive - Brazil', local: 'Hybrid' }));
+});
+teste('tira vaga de teste sem tirar quem trabalha com testes', () => {
+  for (const t of ['Vaga de teste', 'Vaga - Teste', 'vaga TESTX', 'test', 'dasdsad']) certo.ok(ehTeste(t), t);
+  for (const t of ['Analista de Testes', 'Tester', 'Teste de Intrusão', 'Pentester']) certo.ok(!ehTeste(t), t);
 });
 teste('não confunde idioma ou time com lugar', () => {
   certo.ok(!noBrasil({ titulo: 'Customer Success (Brazilian Portuguese)', local: 'County Cork, Ireland' }));

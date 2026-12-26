@@ -15,6 +15,9 @@ const CIBER = new RegExp([
 const NAO_CIBER = /seguran[çc]a (do trabalho|patrimonial|alimentar|viária)|security (guard|officer - physical)|vigilante|bombeiro|driller|sondador/i;
 const BANCO = /banco de (talento|curr[ií]culo|candidat)|talent (pool|community|network)|cadastro (de )?reserva/i;
 
+/* Vaga que a empresa criou só para experimentar a plataforma e esqueceu no ar. */
+const TESTE = /^(vaga[\s-]*(de )?)?test(e|x)?$|^(dasdsad|divulgacaotest|oi|vaga completa)$/i;
+
 const ENTRADA = /est[áa]gi|\bintern(ship)?\b|trainee|aprendiz|apprentice|j[úu]nior|\bjr\b|\bN1\b|n[íi]vel 1/i;
 
 /* O título só decide quando o anúncio não diz o lugar: "Brazil (US based)" não é vaga no Brasil. */
@@ -26,8 +29,9 @@ const naAmericaLatina = ({ titulo = '', local = '' }) => AMERICA_LATINA.test(loc
 const ehEntrada = (t) => ENTRADA.test(t);
 const ehCiber = (t) => CIBER.test(t) && !NAO_CIBER.test(t);
 const ehBanco = (t) => BANCO.test(t);
+const ehTeste = (t) => TESTE.test(t.trim());
 
 /* Título de página que responde 200, mas é um aviso de página inexistente. */
 const paginaInexistente = (t) => /\b404\b|n[ãa]o encontrad|not found|domain is for sale|parked domain/i.test(t);
 
-module.exports = { ehEntrada, noBrasil, naAmericaLatina, ehCiber, ehBanco, paginaInexistente };
+module.exports = { ehEntrada, noBrasil, naAmericaLatina, ehCiber, ehBanco, ehTeste, paginaInexistente };

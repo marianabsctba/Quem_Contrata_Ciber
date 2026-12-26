@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-26T17:42:02.591Z",
+ "atualizado": "2026-12-26T18:08:48.464Z",
  "empresas": {
   "ogasec": {
    "link": "ok",
@@ -2082,68 +2082,7 @@
   "guardsi": {
    "link": "ok",
    "conferido": "2026-12-26",
-   "vagas": [
-    {
-     "titulo": "dasdsad",
-     "local": "",
-     "url": "https://guardsi.inhire.app/vagas/27e7771f-513c-4655-99af-7ca23ad5278d/dasdsad",
-     "remoto": true,
-     "publicada": "2023-12-01"
-    },
-    {
-     "titulo": "divulgacaotest",
-     "local": "Acrelândia, AC, BR",
-     "url": "https://guardsi.inhire.app/vagas/a9d1c2db-94e2-451b-a91f-e2ccfd3881cd/divulgacaotest",
-     "publicada": "2025-02-26"
-    },
-    {
-     "titulo": "oi",
-     "local": "AD",
-     "url": "https://guardsi.inhire.app/vagas/d6c8efa6-0432-40ab-9c86-ef739da8e123/oi",
-     "remoto": true,
-     "publicada": "2025-10-06"
-    },
-    {
-     "titulo": "test",
-     "local": "Assis Brasil, AC, BR",
-     "url": "https://guardsi.inhire.app/vagas/6e7dea34-2c58-497d-b826-10af8d8aea6b/test",
-     "publicada": "2025-09-24",
-     "atualizada": "2025-09-29"
-    },
-    {
-     "titulo": "Vaga - Teste",
-     "local": "BR",
-     "url": "https://guardsi.inhire.app/vagas/7368a39c-d8ea-43ab-ac18-2bb02870c0fd/vaga-teste",
-     "remoto": true,
-     "publicada": "2025-02-26"
-    },
-    {
-     "titulo": "Vaga completa",
-     "local": "Assis Brasil, AC, BR",
-     "url": "https://guardsi.inhire.app/vagas/0f1867fa-2f17-45ce-9c80-45e2dbf36a72/vaga-completa",
-     "publicada": "2025-09-29"
-    },
-    {
-     "titulo": "Vaga de teste",
-     "local": "Acrelândia, AC, BR",
-     "url": "https://guardsi.inhire.app/vagas/a331cd1a-2edf-4f65-81d9-33f1d8881630/vaga-de-teste",
-     "publicada": "2026-03-04"
-    },
-    {
-     "titulo": "vaga teste",
-     "local": "BR",
-     "url": "https://guardsi.inhire.app/vagas/f2818d19-c6a7-4483-aaca-5d49b0c93a87/vaga-teste",
-     "remoto": true,
-     "publicada": "2024-08-12"
-    },
-    {
-     "titulo": "vaga TESTX",
-     "local": "Água Branca, AL, BR",
-     "url": "https://guardsi.inhire.app/vagas/3a532bbf-0738-4a83-993d-1a50a3c2b995/vaga-testx",
-     "publicada": "2025-02-24",
-     "atualizada": "2025-09-26"
-    }
-   ],
+   "vagas": [],
    "lido": "2026-12-26"
   },
   "infosec-security": {
@@ -6836,7 +6775,7 @@
      "empresa": "frete.com",
      "pagina": "https://frete.inhire.app/vagas",
      "publicada": "2026-12-11",
-     "atualizada": "2026-12-25"
+     "atualizada": "2026-12-26"
     },
     {
      "titulo": "Consultor de Gestão de Vulnerabilidades Sênior - Rio de Janeiro",

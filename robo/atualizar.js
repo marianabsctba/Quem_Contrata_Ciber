@@ -5,7 +5,7 @@ const { esperar, buscar, emFila } = require('./rede');
 const { leitores } = require('./plataformas');
 const { fontes } = require('./mercado');
 const { dia, datasDe, completarDatas } = require('./datas');
-const { ehEntrada, noBrasil, naAmericaLatina, ehCiber, ehBanco, paginaInexistente } = require('./filtros');
+const { ehEntrada, noBrasil, naAmericaLatina, ehCiber, ehBanco, ehTeste, paginaInexistente } = require('./filtros');
 
 const PASTA = path.join(__dirname, '..', 'dados'), SAIDA = path.join(PASTA, 'vagas.json');
 /* Plataformas em que a falta de país no anúncio quer dizer Brasil. */
@@ -25,7 +25,7 @@ function escolher(vagas, empresa) {
   const vistas = new Set(), saida = [];
   for (const v of vagas) {
     const titulo = String(v.titulo || '').replace(/\s+/g, ' ').trim(), local = String(v.local || '').trim();
-    if (!titulo || !/^https:\/\//.test(v.url || '') || vistas.has(v.url)) continue;
+    if (!titulo || ehTeste(titulo) || !/^https:\/\//.test(v.url || '') || vistas.has(v.url)) continue;
     const igual = `${titulo}|${local}`.toLowerCase();
     if (vistas.has(igual)) continue;
     const brasil = noBrasil({ titulo, local, pista: v.pista }) || (NACIONAIS.has(empresa.plataforma.nome) && !/argentina|col[oô]mbia|chile|m[eé]xico|peru|portugal|espanha|spain/i.test(local));
