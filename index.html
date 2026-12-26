@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quem Contrata Ciber</title>
+<meta name="description" content="Empresas de cibersegurança e fabricantes que contratam no Brasil, com o link oficial de vagas de cada uma e as vagas abertas.">
+<meta property="og:title" content="Quem Contrata Ciber">
+<meta property="og:description" content="Empresas de cibersegurança e fabricantes, com o link oficial de vagas de cada uma e as vagas abertas no Brasil.">
+<meta property="og:type" content="website">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#070506">
+<link rel="icon" href="img/icone.png">
+<link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+<header class="topo"><img src="img/pantera.webp" alt="" width="44" height="42"><span>Quem Contrata Ciber</span></header>
+
+<main>
+  <section class="inicio">
+    <div>
+      <h1>Quem contrata em cibersegurança no Brasil</h1>
+      <p class="fraco abertura" id="resumo">Empresas, fabricantes e as vagas abertas, sempre com o link oficial.</p>
+    </div>
+    <figure class="mapa" id="mapa" hidden>
+      <svg id="desenho" role="group" aria-label="Vagas por região. Escolha uma região para filtrar."></svg>
+      <figcaption><button type="button" class="quantas" id="sem-regiao" aria-pressed="false"></button></figcaption>
+    </figure>
+  </section>
+
+  <div class="abas" role="tablist" aria-label="O que ver">
+    <button role="tab" id="aba-vagas" aria-controls="lista" aria-selected="true">Vagas abertas</button>
+    <button role="tab" id="aba-empresas" aria-controls="lista" aria-selected="false" tabindex="-1">Empresas</button>
+  </div>
+
+  <div class="busca"><input type="search" id="busca" autocomplete="off" aria-label="Buscar"></div>
+
+  <div class="filtros" id="filtros-vagas">
+    <button class="chip" data-filtro="ciber" aria-pressed="true">Só ciber</button>
+    <button class="chip" data-filtro="entrada" aria-pressed="false">Estágio e júnior</button>
+    <button class="chip" data-filtro="remoto" aria-pressed="false">Remoto</button>
+    <label><span>Estado</span><select id="estado"><option value="">Todos</option></select></label>
+  </div>
+  <div class="filtros" id="filtros-empresas" hidden>
+    <button class="chip" data-filtro="abertas" aria-pressed="false">Com vaga aberta</button>
+    <button class="chip" data-filtro="brasileira" aria-pressed="false">Brasileiras</button>
+    <label><span>Tipo</span><select id="tipo"><option value="">Todos</option></select></label>
+  </div>
+
+  <p class="contagem" id="contagem" role="status" aria-live="polite"></p>
+  <button type="button" class="quantas" id="limpar" hidden></button>
+  <ul class="lista" id="lista" role="tabpanel" aria-labelledby="aba-vagas"></ul>
+  <noscript><p>Esta página precisa de JavaScript para mostrar a lista.</p></noscript>
+</main>
+
+<footer>
+  <details>
+    <summary>De onde vêm as vagas</summary>
+    <p>Um robô confere os links todo dia. Quando a empresa usa uma plataforma com lista pública, ele também lê as vagas abertas. Nas outras, o botão leva à página oficial.</p>
+    <p>A marca de ciber, estágio e júnior é tirada do título da vaga e pode errar. O mapa conta as vagas que informam cidade ou estado, conforme os filtros ligados. A vaga pode fechar entre uma leitura e outra. Estar na lista não é recomendação da empresa.</p>
+  </details>
+  <details>
+    <summary>Antes de se candidatar</summary>
+    <p>Confira o endereço do site. Desconfie de quem cobra taxa ou curso para participar, ou pede documento e dado bancário antes da proposta.</p>
+  </details>
+  <p><a href="https://github.com/marianabsctba/Quem_Contrata_Ciber/issues/new/choose" target="_blank" rel="noopener noreferrer">Falta uma empresa ou achou um erro?</a></p>
+  <p class="fraco">Contorno do mapa: malha dos estados do IBGE.</p>
+  <p class="fraco">Be Safe Academy | Powered by Mariana BS</p>
+</footer>
+<script src="js/app.js"></script>
+</body>
+</html>

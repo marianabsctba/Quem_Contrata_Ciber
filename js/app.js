@@ -1,0 +1,184 @@
+'use strict';
+(() => {
+  const TIPOS = {
+    fabricante: 'Fabricante', produto: 'Produto nacional', identidade: 'Identidade e antifraude', mssp: 'SOC e serviços gerenciados',
+    integrador: 'Integrador e telecom', consultoria: 'Consultoria e pentest', distribuidor: 'Distribuidor', pesquisa: 'Pesquisa e inovação',
+  };
+  const ESTADOS = 'AC AL AP AM BA CE DF ES GO MA MT MS MG PA PB PR PE PI RJ RN RS RO RR SC SP SE TO'.split(' ');
+  const REGIAO = {};
+  for (const [r, s] of [['Norte', 'AC AM AP PA RO RR TO'], ['Nordeste', 'AL BA CE MA PB PE PI RN SE'], ['Centro-Oeste', 'DF GO MS MT'], ['Sudeste', 'ES MG RJ SP'], ['Sul', 'PR RS SC']]) for (const uf of s.split(' ')) REGIAO[uf] = r;
+  const SEM = 'sem cidade';
+  const CIDADES = [[/s[aã]o[ -]paulo|barueri|campinas/, 'SP'], [/rio de janeiro/, 'RJ'], [/bras[ií]lia/, 'DF'], [/belo horizonte|santa rita do sapuca[ií]/, 'MG'], [/curitiba/, 'PR'], [/porto alegre/, 'RS'], [/recife/, 'PE'], [/florian[oó]polis/, 'SC']];
+  const el = (id) => document.getElementById(id);
+  const limpo = (t) => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+  const data = (iso) => iso.slice(0, 10).split('-').reverse().join('/');
+  const plural = (n, um, varios) => `${n} ${n === 1 ? um : varios}`;
+
+  let empresas = [], vagas = [], aba = 'vagas', leitura = '', regiao = '';
+  const filtros = { ciber: true, entrada: false, remoto: false, abertas: false, brasileira: false };
+
+  function criar(tag, classe, texto) {
+    const n = document.createElement(tag);
+    if (classe) n.className = classe;
+    if (texto !== undefined) n.textContent = texto;
+    return n;
+  }
+  function link(url, texto, nome, calmo) {
+    const a = criar('a', calmo ? 'abrir calmo' : 'abrir', texto);
+    if (/^https?:\/\//.test(url)) a.href = url;
+    a.target = '_blank'; a.rel = 'noopener noreferrer';
+    a.setAttribute('aria-label', `${texto}: ${nome} (abre em outra aba)`);
+    return a;
+  }
+  function estadoDe(local) {
+    const sigla = local.split(/[,\s/()-]+/).find((p) => ESTADOS.includes(p));
+    return sigla || (CIDADES.find(([r]) => r.test(local.toLowerCase())) || [])[1] || '';
+  }
+  function lugar(v) {
+    const l = v.local.replace(/,?\s*\b(BR|Brasil|Brazil)\b/g, '').replace(/^[\s,–-]+|[\s,–-]+$/g, '').trim();
+    if (v.latam) return 'América Latina, confira se aceita Brasil';
+    const partes = [/^(remote|hybrid|distributed|home office.*)?$/i.test(l) ? '' : l, v.remoto ? 'Remoto' : ''].filter(Boolean);
+    return partes.join(' · ') || 'Brasil';
+  }
+
+  function itemVaga(v) {
+    const li = criar('li'), texto = criar('div');
+    texto.append(criar('strong', '', v.titulo));
+    const linha = criar('span', 'linha');
+    linha.append(criar('span', 'quem', v.empresa.nome), ` · ${lugar(v)}`);
+    if (v.banco) linha.append(' · Banco de talentos');
+    texto.append(linha);
+    li.append(texto, link(v.url, 'Ver vaga', v.titulo));
+    return li;
+  }
+
+  function itemEmpresa(e) {
+    const li = criar('li'), texto = criar('div'), quebrada = e.link === 'quebrado' || e.link === 'sem-resposta';
+    texto.append(criar('strong', '', e.nome), criar('span', 'linha', e.resumo), criar('br'));
+    if (e.abertas.length) {
+      const b = criar('button', 'quantas', plural(e.abertas.length, 'vaga aberta', 'vagas abertas'));
+      b.type = 'button';
+      b.addEventListener('click', () => { filtros.ciber = filtros.entrada = filtros.remoto = false; el('estado').value = regiao = ''; el('busca').value = e.nome; trocar('vagas'); el('aba-vagas').focus(); });
+      texto.append(b);
+    } else {
+      let nota = TIPOS[e.tipo];
+      if (e.lido) nota += e.foco === 'geral' ? ' · nenhuma vaga de ciber na última leitura' : ' · nenhuma vaga no Brasil na última leitura';
+      texto.append(criar('span', 'linha', nota));
+    }
+    if (!e.vagas) texto.append(criar('br'), criar('span', 'nota', 'Não encontrei página de vagas. Vale escrever pelo site.'));
+    else if (quebrada) texto.append(criar('br'), criar('span', 'nota', 'A página de vagas não abriu na última conferência.'));
+    else if (e.link === 'bloqueia-robo') texto.append(criar('br'), criar('span', 'linha', 'O site não deixa o robô conferir o link.'));
+    li.append(texto, e.vagas ? link(e.vagas, 'Página de vagas', e.nome) : link(e.site, 'Abrir o site', e.nome, true));
+    return li;
+  }
+
+  function combina(texto) {
+    const termos = limpo(el('busca').value).split(/\s+/).filter(Boolean);
+    return termos.every((t) => texto.includes(t));
+  }
+
+  /* As regiões contam o que os outros filtros deixam passar, para o número bater com a lista ao clicar. */
+  function pintarMapa(base) {
+    const contas = {};
+    for (const v of base) contas[v.regiao] = (contas[v.regiao] || 0) + 1;
+    const maior = Math.max(1, ...Object.entries(contas).filter(([r]) => r !== SEM).map(([, n]) => n));
+    document.querySelectorAll('.regiao').forEach((g) => {
+      const nome = g.dataset.regiao, n = contas[nome] || 0;
+      g.dataset.tom = n ? Math.max(1, Math.ceil(4 * Math.sqrt(n / maior))) : 0;
+      g.querySelector('.numero').textContent = n;
+      g.setAttribute('aria-label', `${nome}: ${plural(n, 'vaga', 'vagas')}`);
+      g.setAttribute('aria-pressed', regiao === nome);
+    });
+    el('mapa').classList.toggle('escolhida', !!regiao && regiao !== SEM);
+    el('sem-regiao').textContent = `${plural(contas[SEM] || 0, 'vaga', 'vagas')} sem cidade informada`;
+    el('sem-regiao').setAttribute('aria-pressed', regiao === SEM);
+  }
+  function escolherRegiao(nome) {
+    regiao = regiao === nome ? '' : nome;
+    el('estado').value = '';
+    if (aba !== 'vagas') { el('busca').value = ''; trocar('vagas'); } else desenhar();
+    if (regiao) el('contagem').scrollIntoView({ block: 'nearest', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+  }
+  function montarMapa({ quadro, regioes }) {
+    const svg = (tag, atributos) => { const n = document.createElementNS('http://www.w3.org/2000/svg', tag); for (const [k, v] of Object.entries(atributos)) n.setAttribute(k, v); return n; };
+    el('desenho').setAttribute('viewBox', `-2 -2 ${quadro[0] + 4} ${quadro[1] + 4}`);
+    for (const r of regioes) {
+      const g = svg('g', { class: 'regiao', role: 'button', tabindex: 0, 'data-regiao': r.nome });
+      for (const d of Object.values(r.estados)) g.append(svg('path', { d }));
+      const numero = svg('text', { class: 'numero', x: r.centro[0], y: r.centro[1] }), nome = svg('text', { class: 'nome', x: r.centro[0], y: r.centro[1] + 20 });
+      nome.textContent = r.nome;
+      g.append(numero, nome);
+      g.addEventListener('click', () => escolherRegiao(r.nome));
+      g.addEventListener('keydown', (ev) => { if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); escolherRegiao(r.nome); } });
+      el('desenho').append(g);
+    }
+    el('sem-regiao').addEventListener('click', () => escolherRegiao(SEM));
+    el('limpar').addEventListener('click', () => escolherRegiao(regiao));
+    el('mapa').hidden = false;
+  }
+
+  function desenhar() {
+    const lista = el('lista');
+    let itens;
+    const buscaVagas = aba === 'vagas' ? combina : () => true;
+    const base = vagas.filter((v) => (!filtros.ciber || v.ciber) && (!filtros.entrada || v.entrada) && (!filtros.remoto || v.remoto) && buscaVagas(v.texto));
+    pintarMapa(base);
+    if (aba === 'vagas') {
+      const uf = el('estado').value;
+      itens = base.filter((v) => (!uf || v.uf === uf) && (!regiao || v.regiao === regiao));
+      el('contagem').textContent = `${plural(itens.length, 'vaga', 'vagas')}${regiao ? (regiao === SEM ? ' sem cidade informada' : ` · ${regiao}`) : ''} · atualizado em ${leitura}`;
+    } else {
+      const tipo = el('tipo').value;
+      itens = empresas.filter((e) => (!filtros.abertas || e.abertas.length) && (!filtros.brasileira || e.origem === 'brasileira') && (!tipo || e.tipo === tipo) && combina(e.texto));
+      el('contagem').textContent = `${plural(itens.length, 'empresa', 'empresas')} · atualizado em ${leitura}`;
+    }
+    el('limpar').hidden = aba !== 'vagas' || !regiao;
+    el('limpar').textContent = 'Ver todas as regiões';
+    lista.replaceChildren(...itens.map(aba === 'vagas' ? itemVaga : itemEmpresa));
+    if (!itens.length) lista.append(criar('li', 'fraco', aba === 'vagas' ? 'Nada com esses filtros. Tire um deles ou veja a aba Empresas.' : 'Nada com esses filtros.'));
+    document.querySelectorAll('[data-filtro]').forEach((b) => b.setAttribute('aria-pressed', filtros[b.dataset.filtro]));
+  }
+
+  function trocar(nova) {
+    aba = nova;
+    for (const n of ['vagas', 'empresas']) {
+      el(`aba-${n}`).setAttribute('aria-selected', n === aba);
+      el(`aba-${n}`).tabIndex = n === aba ? 0 : -1;
+      el(`filtros-${n}`).hidden = n !== aba;
+    }
+    el('lista').setAttribute('aria-labelledby', `aba-${aba}`);
+    el('busca').placeholder = aba === 'vagas' ? 'Cargo, empresa ou cidade' : 'Nome ou área, como firewall';
+    history.replaceState(null, '', aba === 'vagas' ? location.pathname : '#empresas');
+    desenhar();
+  }
+
+  function ligar() {
+    for (const n of ['vagas', 'empresas']) {
+      el(`aba-${n}`).addEventListener('click', () => { if (aba !== n) { el('busca').value = ''; trocar(n); } });
+      el(`aba-${n}`).addEventListener('keydown', (ev) => { if (ev.key === 'ArrowLeft' || ev.key === 'ArrowRight') { const outra = n === 'vagas' ? 'empresas' : 'vagas'; el(`aba-${outra}`).click(); el(`aba-${outra}`).focus(); } });
+    }
+    document.querySelectorAll('[data-filtro]').forEach((b) => b.addEventListener('click', () => { filtros[b.dataset.filtro] = !filtros[b.dataset.filtro]; desenhar(); }));
+    el('busca').addEventListener('input', desenhar);
+    el('estado').addEventListener('change', () => { regiao = ''; desenhar(); });
+    el('tipo').addEventListener('change', desenhar);
+  }
+
+  async function iniciar() {
+    const [base, estado, mapa] = await Promise.all(['dados/empresas.json', 'dados/vagas.json', 'dados/mapa.json'].map((u) => fetch(u, { cache: 'no-cache' }).then((r) => { if (!r.ok) throw new Error(u); return r.json(); })));
+    leitura = data(estado.atualizado);
+    empresas = base.map((e) => {
+      const s = estado.empresas[e.id] || {};
+      return { ...e, link: s.link, lido: s.lido, abertas: s.vagas || [], texto: limpo(`${e.nome} ${e.resumo} ${TIPOS[e.tipo]}`) };
+    }).sort((a, b) => a.nome.localeCompare(b.nome, 'pt-BR'));
+    vagas = empresas.flatMap((e) => e.abertas.map((v) => { const uf = estadoDe(v.local); return { ...v, empresa: e, uf, regiao: REGIAO[uf] || SEM, texto: limpo(`${v.titulo} ${e.nome} ${v.local}`) }; }))
+      .sort((a, b) => !!a.banco - !!b.banco || a.titulo.localeCompare(b.titulo, 'pt-BR'));
+    for (const uf of [...new Set(vagas.map((v) => v.uf).filter(Boolean))].sort()) el('estado').append(new Option(uf, uf));
+    for (const [id, nome] of Object.entries(TIPOS)) el('tipo').append(new Option(nome, id));
+    el('resumo').textContent = `${empresas.length} empresas e fabricantes, com ${vagas.length} vagas abertas lidas direto da fonte. Todo link leva à página oficial.`;
+    montarMapa(mapa);
+    ligar();
+    trocar(location.hash === '#empresas' ? 'empresas' : 'vagas');
+  }
+
+  iniciar().catch(() => { el('contagem').textContent = 'Não consegui carregar a lista. Recarregue a página.'; });
+})();
