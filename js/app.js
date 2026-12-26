@@ -4,11 +4,15 @@
     fabricante: 'Fabricante', produto: 'Produto nacional', identidade: 'Identidade e antifraude', mssp: 'SOC e serviços gerenciados',
     integrador: 'Integrador e telecom', consultoria: 'Consultoria e pentest', distribuidor: 'Distribuidor', pesquisa: 'Pesquisa e inovação', outras: 'Outra empresa com vaga de ciber',
   };
-  const ESTADOS = 'AC AL AP AM BA CE DF ES GO MA MT MS MG PA PB PR PE PI RJ RN RS RO RR SC SP SE TO'.split(' ');
+  const NOMES = {
+    AC: 'no Acre', AL: 'em Alagoas', AP: 'no Amapá', AM: 'no Amazonas', BA: 'na Bahia', CE: 'no Ceará', DF: 'no Distrito Federal', ES: 'no Espírito Santo', GO: 'em Goiás', MA: 'no Maranhão', MT: 'em Mato Grosso', MS: 'em Mato Grosso do Sul', MG: 'em Minas Gerais', PA: 'no Pará',
+    PB: 'na Paraíba', PR: 'no Paraná', PE: 'em Pernambuco', PI: 'no Piauí', RJ: 'no Rio de Janeiro', RN: 'no Rio Grande do Norte', RS: 'no Rio Grande do Sul', RO: 'em Rondônia', RR: 'em Roraima', SC: 'em Santa Catarina', SP: 'em São Paulo', SE: 'em Sergipe', TO: 'no Tocantins',
+  };
+  const ESTADOS = Object.keys(NOMES);
   const REGIAO = {};
   for (const [r, s] of [['Norte', 'AC AM AP PA RO RR TO'], ['Nordeste', 'AL BA CE MA PB PE PI RN SE'], ['Centro-Oeste', 'DF GO MS MT'], ['Sudeste', 'ES MG RJ SP'], ['Sul', 'PR RS SC']]) for (const uf of s.split(' ')) REGIAO[uf] = r;
   const SEM = 'sem cidade';
-  const CIDADES = [[/s[aã]o[ -]paulo|barueri|campinas/, 'SP'], [/rio de janeiro/, 'RJ'], [/bras[ií]lia/, 'DF'], [/belo horizonte|santa rita do sapuca[ií]/, 'MG'], [/curitiba/, 'PR'], [/porto alegre/, 'RS'], [/recife/, 'PE'], [/florian[oó]polis/, 'SC']];
+  const CIDADES = [[/rio branco/, 'AC'], [/s[aã]o[ -]paulo|barueri|campinas/, 'SP'], [/rio de janeiro/, 'RJ'], [/bras[ií]lia/, 'DF'], [/belo horizonte|santa rita do sapuca[ií]/, 'MG'], [/curitiba/, 'PR'], [/porto alegre/, 'RS'], [/recife/, 'PE'], [/florian[oó]polis/, 'SC']];
   const el = (id) => document.getElementById(id);
   const limpo = (t) => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
   /* Só letras e números, com um espaço antes de cada palavra: "e-Safer" vira " e safer". */
@@ -48,6 +52,8 @@
     if (v.publicada) return `Publicada em ${data(v.publicada)}${v.atualizada ? ` · atualizada em ${data(v.atualizada)}` : ''}`;
     return v.antes ? `Publicada antes de ${data(v.antes)}` : 'Data não informada';
   }
+
+  const recente = (v) => v.atualizada || v.publicada || v.antes || '';
 
   function itemVaga(v) {
     const li = criar('li'), texto = criar('div');
@@ -133,16 +139,22 @@
     el('mapa').hidden = false;
   }
 
+  /* Quem digita o nome de um estado sem vaga cai nesse estado, e não em uma lista vazia. */
+  const estadoDigitado = (busca) => ESTADOS.find((uf) => limpo(NOMES[uf]).replace(/^\S+ /, '') === busca) || (busca === 'rio branco' ? 'AC' : '');
+
   function desenhar() {
     const lista = el('lista');
-    let itens, achadas = [];
+    let itens, achadas = [], remotas = [], onde = '';
     const busca = termosDa();
-    const buscaVagas = aba === 'vagas' ? combina : () => true;
+    const digitado = aba === 'vagas' && !vagas.some(combina) ? estadoDigitado(busca) : '';
+    const buscaVagas = aba === 'vagas' && !digitado ? combina : () => true;
     const base = vagas.filter((v) => (!filtros.ciber || v.ciber) && (!filtros.entrada || v.entrada) && (!filtros.remoto || v.remoto) && buscaVagas(v));
     pintarMapa(base);
     if (aba === 'vagas') {
-      const uf = el('estado').value;
+      const uf = el('estado').value || digitado;
       itens = base.filter((v) => (!uf || v.uf === uf) && (!regiao || v.regiao === regiao));
+      onde = uf ? NOMES[uf] : regiao && regiao !== SEM ? `no ${regiao}` : '';
+      if (onde) remotas = base.filter((v) => v.remoto && !itens.includes(v));
       achadas = empresas.filter((e) => porNome(e, busca));
       el('contagem').textContent = `${plural(itens.length, 'vaga', 'vagas')}${regiao ? (regiao === SEM ? ' sem cidade informada' : ` · ${regiao}`) : ''} · atualizado em ${leitura}`;
     } else {
@@ -159,7 +171,12 @@
     el('mais-achadas').hidden = achadas.length <= 4;
     el('mais-achadas').textContent = `Ver as ${achadas.length} empresas com esse nome`;
     lista.replaceChildren(...itens.map(aba === 'vagas' ? itemVaga : itemEmpresa));
-    if (!itens.length) lista.append(criar('li', 'fraco', aba === 'vagas' ? (achadas.length ? 'Nenhuma vaga dessa busca com os filtros ligados.' : 'Nada com esses filtros. Tire um deles ou veja a aba Empresas.') : 'Nada com esses filtros.'));
+    if (!itens.length) lista.append(criar('li', 'fraco', aba === 'vagas' ? (remotas.length ? `Nenhuma vaga com endereço ${onde} agora, com os filtros ligados. Veja as remotas.` : achadas.length ? 'Nenhuma vaga dessa busca com os filtros ligados.' : 'Nada com esses filtros. Tire um deles ou veja a aba Empresas.') : 'Nada com esses filtros.'));
+    if (remotas.length) {
+      const titulo = criar('li', 'divisa');
+      titulo.append(criar('h2', '', plural(remotas.length, 'vaga remota', 'vagas remotas')), criar('span', 'linha', `Confira no anúncio se aceitam quem mora ${onde}.`));
+      lista.append(titulo, ...remotas.map(itemVaga));
+    }
     document.querySelectorAll('[data-filtro]').forEach((b) => b.setAttribute('aria-pressed', filtros[b.dataset.filtro]));
   }
 
@@ -219,8 +236,8 @@
       return { ...e, link: s.link, lido: s.lido, abertas: [...(s.vagas || [])] };
     }), estado.mercado).map((e) => Object.assign(e, { apelido: palavras(e.nome), texto: palavras(`${e.nome} ${e.resumo} ${TIPOS[e.tipo]}`) })).sort((a, b) => a.nome.localeCompare(b.nome, 'pt-BR'));
     vagas = empresas.flatMap((e) => e.abertas.map((v) => { const uf = estadoDe(v.local); return { ...v, empresa: e, uf, regiao: REGIAO[uf] || SEM, apelido: e.apelido, texto: palavras(`${v.titulo} ${e.nome} ${v.local}`) }; }))
-      .sort((a, b) => !!a.banco - !!b.banco || a.titulo.localeCompare(b.titulo, 'pt-BR'));
-    for (const uf of [...new Set(vagas.map((v) => v.uf).filter(Boolean))].sort()) el('estado').append(new Option(uf, uf));
+      .sort((a, b) => !!a.banco - !!b.banco || recente(b).localeCompare(recente(a)) || a.titulo.localeCompare(b.titulo, 'pt-BR'));
+    for (const uf of [...ESTADOS].sort()) el('estado').append(new Option(uf, uf));
     for (const [id, nome] of Object.entries(TIPOS)) el('tipo').append(new Option(nome, id));
     el('resumo').textContent = `${empresas.length} empresas e ${vagas.length} vagas abertas, ${vagas.filter((v) => v.ciber).length} delas de ciber, lidas direto da fonte.`;
     montarMapa(mapa);

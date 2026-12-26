@@ -80,3 +80,5 @@ summary { cursor: pointer; font-weight: 600; }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
 .lista .data { display: block; margin-top: 2px; }
+.lista .divisa { display: block; padding-top: 40px; }
+.lista .divisa h2 { margin: 0 0 4px; font-size: 22px; }
