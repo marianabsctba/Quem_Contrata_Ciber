@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-26T14:59:52.769Z",
+ "atualizado": "2026-12-26T15:01:15.963Z",
  "empresas": {
   "ogasec": {
    "link": "ok",
@@ -13,7 +13,7 @@
    "conferido": "2026-12-26"
   },
   "hackone": {
-   "link": "ok",
+   "link": "bloqueia-robo",
    "conferido": "2026-12-26"
   },
   "solyd": {
@@ -21,7 +21,7 @@
    "conferido": "2026-12-26"
   },
   "segura-ex-senhasegura": {
-   "link": "ok",
+   "link": "bloqueia-robo",
    "conferido": "2026-12-26",
    "vagas": [
     {
@@ -696,7 +696,7 @@
    "lido": "2026-12-26"
   },
   "infomach": {
-   "link": "ok",
+   "link": "bloqueia-robo",
    "conferido": "2026-12-26"
   },
   "fasthelp": {
@@ -1361,11 +1361,11 @@
    "conferido": "2026-12-26"
   },
   "solor": {
-   "link": "ok",
+   "link": "bloqueia-robo",
    "conferido": "2026-12-26"
   },
   "shield-security": {
-   "link": "ok",
+   "link": "bloqueia-robo",
    "conferido": "2026-12-26"
   },
   "vigilant": {
@@ -1389,7 +1389,7 @@
    "conferido": "2026-12-26"
   },
   "ol-tecnologia": {
-   "link": "ok",
+   "link": "bloqueia-robo",
    "conferido": "2026-12-26"
   },
   "aser-security": {
@@ -1631,7 +1631,7 @@
    "lido": "2026-12-26"
   },
   "algar": {
-   "link": "ok",
+   "link": "bloqueia-robo",
    "conferido": "2026-12-26",
    "vagas": [
     {
@@ -1860,7 +1860,7 @@
    "conferido": "2026-12-26"
   },
   "resh": {
-   "link": "sem-resposta",
+   "link": "ok",
    "conferido": "2026-12-26"
   },
   "guardsi": {
@@ -2130,7 +2130,7 @@
    "lido": "2026-12-26"
   },
   "zup": {
-   "link": "ok",
+   "link": "bloqueia-robo",
    "conferido": "2026-12-26",
    "vagas": [],
    "lido": "2026-12-26"
@@ -2193,7 +2193,7 @@
    "conferido": "2026-12-26"
   },
   "aiqon": {
-   "link": "ok",
+   "link": "bloqueia-robo",
    "conferido": "2026-12-26"
   },
   "esy": {
@@ -2220,7 +2220,7 @@
    "conferido": "2026-12-26"
   },
   "td-synnex": {
-   "link": "bloqueia-robo",
+   "link": "ok",
    "conferido": "2026-12-26",
    "vagas": [],
    "lido": "2026-12-26",
@@ -2644,7 +2644,7 @@
    "falha": "429 em crowdstrike.wd5.myworkdayjobs.com"
   },
   "check-point": {
-   "link": "ok",
+   "link": "bloqueia-robo",
    "conferido": "2026-12-26",
    "vagas": [
     {
@@ -2816,7 +2816,7 @@
    "conferido": "2026-12-26"
   },
   "radware": {
-   "link": "bloqueia-robo",
+   "link": "ok",
    "conferido": "2026-12-26"
   },
   "a10-networks": {
@@ -2880,9 +2880,10 @@
    "lido": "2026-12-26"
   },
   "beyondtrust": {
-   "link": "bloqueia-robo",
+   "link": "ok",
    "vagas": [],
-   "lido": "2026-12-26"
+   "lido": "2026-12-26",
+   "conferido": "2026-12-26"
   },
   "delinea": {
    "link": "ok",
@@ -3188,7 +3189,7 @@
    "lido": "2026-12-26"
   },
   "lumu": {
-   "link": "ok",
+   "link": "bloqueia-robo",
    "conferido": "2026-12-26"
   },
   "darktrace": {
