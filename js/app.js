@@ -20,7 +20,10 @@
   const data = (iso) => iso.slice(0, 10).split('-').reverse().join('/');
   const plural = (n, um, varios) => `${n} ${n === 1 ? um : varios}`;
 
-  let empresas = [], vagas = [], aba = 'vagas', leitura = '', regiao = '';
+  const ABAS = ['vagas', 'empresas', 'concursos'];
+  const DICAS = { vagas: 'Cargo, empresa ou cidade', empresas: 'Nome ou área, como firewall', concursos: 'Órgão, cargo ou estado' };
+
+  let empresas = [], vagas = [], concursos = [], conferidos = '', aba = 'vagas', leitura = '', regiao = '';
   const filtros = { ciber: true, entrada: false, remoto: false, abertas: false, brasileira: false };
 
   function criar(tag, classe, texto) {
@@ -86,6 +89,31 @@
     else if (e.link === 'bloqueia-robo') texto.append(criar('br'), criar('span', 'linha', 'O site não deixa o robô conferir o link.'));
     li.append(texto, e.vagas ? link(e.vagas, 'Página de vagas', e.nome) : e.linkedin ? link(e.linkedin, 'Ver no LinkedIn', e.nome, true) : link(e.site, 'Abrir o site', e.nome, true));
     return li;
+  }
+
+  /* A situação sai das datas do edital e do dia de hoje em Brasília. */
+  const SITUACOES = { abertas: 'Inscrições abertas', breve: 'Abrem em breve', previsto: 'Previstos, sem edital', encerradas: 'Inscrições encerradas' };
+  const hoje = () => new Date().toLocaleDateString('sv-SE', { timeZone: 'America/Sao_Paulo' });
+  const situacao = (c, dia) => (!c.inicio ? 'previsto' : dia < c.inicio ? 'breve' : dia <= c.fim ? 'abertas' : 'encerradas');
+  function itemConcurso(c) {
+    const li = criar('li'), texto = criar('div'), linha = criar('span', 'linha');
+    linha.append(criar('span', 'quem', c.orgao), ` · ${c.uf}${c.banca ? ` · ${c.banca}` : ''}`);
+    texto.append(criar('strong', '', c.cargo), linha);
+    if (c.vagas) texto.append(criar('span', 'linha data', `${c.vagas} · ${c.salario}`));
+    if (c.inicio) texto.append(criar('span', 'linha data', `Inscrições de ${data(c.inicio)} a ${data(c.fim)}${c.hora ? `, até ${c.hora}` : ''} · prova prevista para ${data(c.prova)}`));
+    if (c.nota) texto.append(criar('span', 'linha data', c.nota));
+    li.append(texto, link(c.link, 'Página oficial', `${c.orgao}, ${c.cargo}`));
+    return li;
+  }
+  function grupos(itens) {
+    const dia = hoje();
+    return Object.entries(SITUACOES).flatMap(([s, nome]) => {
+      const deste = itens.filter((c) => situacao(c, dia) === s).sort((a, b) => (s === 'breve' ? a.inicio.localeCompare(b.inicio) : (a.fim || '').localeCompare(b.fim || '')));
+      if (!deste.length) return [];
+      const titulo = criar('li', 'divisa');
+      titulo.append(criar('h2', '', nome));
+      return [titulo, ...deste.map(itemConcurso)];
+    });
   }
 
   /* Termo curto só vale no começo da palavra: "ish" acha ISH, e não phishing.
@@ -157,6 +185,9 @@
       if (onde) remotas = base.filter((v) => v.remoto && !itens.includes(v));
       achadas = empresas.filter((e) => porNome(e, busca));
       el('contagem').textContent = `${plural(itens.length, 'vaga', 'vagas')}${regiao ? (regiao === SEM ? ' sem cidade informada' : ` · ${regiao}`) : ''} · atualizado em ${leitura}`;
+    } else if (aba === 'concursos') {
+      itens = concursos.filter(combina);
+      el('contagem').textContent = `${plural(itens.length, 'concurso', 'concursos')} · conferidos em ${data(conferidos)}`;
     } else {
       const tipo = el('tipo').value;
       itens = empresas.filter((e) => (!filtros.abertas || e.abertas.length) && (!filtros.brasileira || e.origem === 'brasileira') && (!tipo || e.tipo === tipo) && combina(e));
@@ -170,8 +201,8 @@
     el('achadas').hidden = !achadas.length;
     el('mais-achadas').hidden = achadas.length <= 4;
     el('mais-achadas').textContent = `Ver as ${achadas.length} empresas com esse nome`;
-    lista.replaceChildren(...itens.map(aba === 'vagas' ? itemVaga : itemEmpresa));
-    if (!itens.length) lista.append(criar('li', 'fraco', aba === 'vagas' ? (remotas.length ? `Nenhuma vaga com endereço ${onde} agora, com os filtros ligados. Veja as remotas.` : achadas.length ? 'Nenhuma vaga dessa busca com os filtros ligados.' : 'Nada com esses filtros. Tire um deles ou veja a aba Empresas.') : 'Nada com esses filtros.'));
+    lista.replaceChildren(...(aba === 'concursos' ? grupos(itens) : itens.map(aba === 'vagas' ? itemVaga : itemEmpresa)));
+    if (!itens.length) lista.append(criar('li', 'fraco', aba === 'vagas' ? (remotas.length ? `Nenhuma vaga com endereço ${onde} agora, com os filtros ligados. Veja as remotas.` : achadas.length ? 'Nenhuma vaga dessa busca com os filtros ligados.' : 'Nada com esses filtros. Tire um deles ou veja a aba Empresas.') : aba === 'concursos' ? 'Nenhum concurso com essa busca.' : 'Nada com esses filtros.'));
     if (remotas.length) {
       const titulo = criar('li', 'divisa');
       titulo.append(criar('h2', '', plural(remotas.length, 'vaga remota', 'vagas remotas')), criar('span', 'linha', `Confira no anúncio se aceitam quem mora ${onde}.`));
@@ -182,21 +213,22 @@
 
   function trocar(nova) {
     aba = nova;
-    for (const n of ['vagas', 'empresas']) {
+    for (const n of ABAS) {
       el(`aba-${n}`).setAttribute('aria-selected', n === aba);
       el(`aba-${n}`).tabIndex = n === aba ? 0 : -1;
-      el(`filtros-${n}`).hidden = n !== aba;
+      const f = el(`filtros-${n}`);
+      if (f) f.hidden = n !== aba;
     }
     el('lista').setAttribute('aria-labelledby', `aba-${aba}`);
-    el('busca').placeholder = aba === 'vagas' ? 'Cargo, empresa ou cidade' : 'Nome ou área, como firewall';
-    history.replaceState(null, '', aba === 'vagas' ? location.pathname : '#empresas');
+    el('busca').placeholder = DICAS[aba];
+    history.replaceState(null, '', aba === 'vagas' ? location.pathname : `#${aba}`);
     desenhar();
   }
 
   function ligar() {
-    for (const n of ['vagas', 'empresas']) {
+    for (const n of ABAS) {
       el(`aba-${n}`).addEventListener('click', () => { if (aba !== n) trocar(n); });
-      el(`aba-${n}`).addEventListener('keydown', (ev) => { if (ev.key === 'ArrowLeft' || ev.key === 'ArrowRight') { const outra = n === 'vagas' ? 'empresas' : 'vagas'; el(`aba-${outra}`).click(); el(`aba-${outra}`).focus(); } });
+      el(`aba-${n}`).addEventListener('keydown', (ev) => { if (ev.key === 'ArrowLeft' || ev.key === 'ArrowRight') { const outra = ABAS[(ABAS.indexOf(n) + (ev.key === 'ArrowRight' ? 1 : ABAS.length - 1)) % ABAS.length]; el(`aba-${outra}`).click(); el(`aba-${outra}`).focus(); } });
     }
     document.querySelectorAll('[data-filtro]').forEach((b) => b.addEventListener('click', () => { filtros[b.dataset.filtro] = !filtros[b.dataset.filtro]; desenhar(); }));
     el('busca').addEventListener('input', desenhar);
@@ -229,7 +261,7 @@
   }
 
   async function iniciar() {
-    const [base, estado, mapa] = await Promise.all(['dados/empresas.json', 'dados/vagas.json', 'dados/mapa.json'].map((u) => fetch(u, { cache: 'no-cache' }).then((r) => { if (!r.ok) throw new Error(u); return r.json(); })));
+    const [base, estado, mapa, publicos] = await Promise.all(['dados/empresas.json', 'dados/vagas.json', 'dados/mapa.json', 'dados/concursos.json'].map((u) => fetch(u, { cache: 'no-cache' }).then((r) => { if (!r.ok) throw new Error(u); return r.json(); })));
     leitura = data(estado.atualizado);
     empresas = juntarMercado(base.map((e) => {
       const s = estado.empresas[e.id] || {};
@@ -240,9 +272,11 @@
     for (const uf of [...ESTADOS].sort()) el('estado').append(new Option(uf, uf));
     for (const [id, nome] of Object.entries(TIPOS)) el('tipo').append(new Option(nome, id));
     el('resumo').textContent = `${empresas.length} empresas e ${vagas.length} vagas abertas, ${vagas.filter((v) => v.ciber).length} delas de ciber, lidas direto da fonte.`;
+    conferidos = publicos.conferido;
+    concursos = publicos.concursos.map((c) => ({ ...c, apelido: palavras(c.orgao), texto: palavras(`${c.orgao} ${c.cargo} ${c.banca || ''} ${c.uf} ${NOMES[c.uf]} concurso ${/perito/i.test(c.cargo) ? 'perícia polícia forense' : ''}`) }));
     montarMapa(mapa);
     ligar();
-    trocar(location.hash === '#empresas' ? 'empresas' : 'vagas');
+    trocar(ABAS.includes(location.hash.slice(1)) ? location.hash.slice(1) : 'vagas');
   }
 
   iniciar().catch(() => { el('contagem').textContent = 'Não consegui carregar a lista. Recarregue a página.'; });

@@ -73,7 +73,8 @@ summary { cursor: pointer; font-weight: 600; }
 @media (max-width: 640px) {
   .topo, main, footer { padding-inline: 18px; }
   h1 { margin-top: 12px; }
-  .abas { margin-top: 32px; gap: 24px; }
+  .abas { margin-top: 32px; gap: 20px; }
+  .abas button { font-size: 17px; }
   .filtros label { margin-left: 0; }
   .lista li { grid-template-columns: 1fr; gap: 12px; }
   .abrir { justify-self: start; }

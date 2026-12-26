@@ -49,3 +49,15 @@ teste('o nome da empresa não é lema nem razão social em caixa alta', () => {
   certo.equal(nomeLimpo('SECURITY FIRST LTDA', 'securityfirst'), 'Security First');
   certo.equal(nomeLimpo('Itaú Unibanco', 'vemproitau'), 'Itaú Unibanco');
 });
+teste('todo concurso tem página oficial e datas em ordem', () => {
+  const { conferido, concursos } = ler('concursos.json'), dia = /^20\d\d-\d\d-\d\d$/;
+  certo.match(conferido, dia);
+  certo.equal(new Set(concursos.map((c) => c.id)).size, concursos.length);
+  for (const c of concursos) {
+    certo.ok(c.orgao && c.cargo && /^[A-Z]{2}$/.test(c.uf), c.id);
+    certo.match(c.link, /^https:\/\/[a-z0-9.-]+\.(gov|jus|def|org|com)\.br\//, c.id);
+    if (!c.inicio) continue;
+    for (const k of ['inicio', 'fim', 'prova']) certo.match(c[k], dia, c.id);
+    certo.ok(c.inicio <= c.fim && c.fim < c.prova && c.vagas && c.salario && c.banca, c.id);
+  }
+});
