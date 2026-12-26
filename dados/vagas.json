@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-26T17:40:09.309Z",
+ "atualizado": "2026-12-26T17:42:02.591Z",
  "empresas": {
   "ogasec": {
    "link": "ok",
@@ -13,7 +13,7 @@
    "conferido": "2026-12-26"
   },
   "hackone": {
-   "link": "ok",
+   "link": "bloqueia-robo",
    "conferido": "2026-12-26"
   },
   "solyd": {
@@ -21,7 +21,7 @@
    "conferido": "2026-12-26"
   },
   "segura-ex-senhasegura": {
-   "link": "ok",
+   "link": "bloqueia-robo",
    "conferido": "2026-12-26",
    "vagas": [
     {
@@ -769,7 +769,7 @@
    "lido": "2026-12-26"
   },
   "infomach": {
-   "link": "ok",
+   "link": "bloqueia-robo",
    "conferido": "2026-12-26"
   },
   "fasthelp": {
@@ -1542,11 +1542,11 @@
    "conferido": "2026-12-26"
   },
   "solor": {
-   "link": "ok",
+   "link": "bloqueia-robo",
    "conferido": "2026-12-26"
   },
   "shield-security": {
-   "link": "ok",
+   "link": "bloqueia-robo",
    "conferido": "2026-12-26"
   },
   "vigilant": {
@@ -1570,7 +1570,7 @@
    "conferido": "2026-12-26"
   },
   "ol-tecnologia": {
-   "link": "ok",
+   "link": "bloqueia-robo",
    "conferido": "2026-12-26"
   },
   "aser-security": {
@@ -1828,7 +1828,7 @@
    "lido": "2026-12-26"
   },
   "algar": {
-   "link": "ok",
+   "link": "bloqueia-robo",
    "conferido": "2026-12-26",
    "vagas": [
     {
@@ -2076,7 +2076,7 @@
    "conferido": "2026-12-26"
   },
   "resh": {
-   "link": "sem-resposta",
+   "link": "ok",
    "conferido": "2026-12-26"
   },
   "guardsi": {
@@ -2392,7 +2392,7 @@
    "lido": "2026-12-26"
   },
   "zup": {
-   "link": "ok",
+   "link": "bloqueia-robo",
    "conferido": "2026-12-26",
    "vagas": [],
    "lido": "2026-12-26"
@@ -2455,7 +2455,7 @@
    "conferido": "2026-12-26"
   },
   "aiqon": {
-   "link": "ok",
+   "link": "bloqueia-robo",
    "conferido": "2026-12-26"
   },
   "esy": {
@@ -2917,7 +2917,7 @@
    "falha": "429 em crowdstrike.wd5.myworkdayjobs.com"
   },
   "check-point": {
-   "link": "sem-resposta",
+   "link": "bloqueia-robo",
    "conferido": "2026-12-26",
    "vagas": [
     {
@@ -3178,7 +3178,7 @@
    "lido": "2026-12-26"
   },
   "beyondtrust": {
-   "link": "bloqueia-robo",
+   "link": "ok",
    "vagas": [],
    "lido": "2026-12-26",
    "conferido": "2026-12-26"
@@ -3520,7 +3520,7 @@
    "lido": "2026-12-26"
   },
   "lumu": {
-   "link": "ok",
+   "link": "bloqueia-robo",
    "conferido": "2026-12-26"
   },
   "darktrace": {
