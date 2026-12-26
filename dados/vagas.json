@@ -1,8 +1,8 @@
 {
- "atualizado": "2026-12-26T14:36:02.829Z",
+ "atualizado": "2026-12-26T14:39:32.396Z",
  "empresas": {
   "segura-ex-senhasegura": {
-   "link": "ok",
+   "link": "bloqueia-robo",
    "conferido": "2026-12-26",
    "vagas": [
     {
@@ -831,7 +831,7 @@
    "conferido": "2026-12-26"
   },
   "future": {
-   "link": "ok",
+   "link": "bloqueia-robo",
    "conferido": "2026-12-26"
   },
   "cg-one-ex-compugraf": {
@@ -1043,11 +1043,11 @@
    "conferido": "2026-12-26"
   },
   "solor": {
-   "link": "ok",
+   "link": "bloqueia-robo",
    "conferido": "2026-12-26"
   },
   "shield-security": {
-   "link": "ok",
+   "link": "bloqueia-robo",
    "conferido": "2026-12-26"
   },
   "vigilant": {
@@ -1071,7 +1071,7 @@
    "conferido": "2026-12-26"
   },
   "ol-tecnologia": {
-   "link": "ok",
+   "link": "bloqueia-robo",
    "conferido": "2026-12-26"
   },
   "aser-security": {
@@ -1259,7 +1259,7 @@
    "conferido": "2026-12-26"
   },
   "algar": {
-   "link": "ok",
+   "link": "bloqueia-robo",
    "conferido": "2026-12-26",
    "vagas": [
     {
@@ -1672,7 +1672,7 @@
    "lido": "2026-12-26"
   },
   "zup": {
-   "link": "ok",
+   "link": "bloqueia-robo",
    "conferido": "2026-12-26",
    "vagas": [],
    "lido": "2026-12-26"
@@ -1726,7 +1726,7 @@
    "conferido": "2026-12-26"
   },
   "aiqon": {
-   "link": "ok",
+   "link": "bloqueia-robo",
    "conferido": "2026-12-26"
   },
   "esy": {
@@ -1753,7 +1753,7 @@
    "conferido": "2026-12-26"
   },
   "td-synnex": {
-   "link": "ok",
+   "link": "bloqueia-robo",
    "conferido": "2026-12-26",
    "vagas": [],
    "lido": "2026-12-26",
@@ -1775,7 +1775,7 @@
    "lido": "2026-12-26"
   },
   "wdc-networks": {
-   "link": "sem-resposta",
+   "link": "ok",
    "conferido": "2026-12-26"
   },
   "connectoway": {
@@ -1864,7 +1864,7 @@
    "falha": "429 em crowdstrike.wd5.myworkdayjobs.com"
   },
   "check-point": {
-   "link": "ok",
+   "link": "bloqueia-robo",
    "conferido": "2026-12-26",
    "vagas": [
     {
@@ -2036,7 +2036,7 @@
    "conferido": "2026-12-26"
   },
   "radware": {
-   "link": "bloqueia-robo",
+   "link": "ok",
    "conferido": "2026-12-26"
   },
   "a10-networks": {
@@ -2408,7 +2408,7 @@
    "lido": "2026-12-26"
   },
   "lumu": {
-   "link": "ok",
+   "link": "bloqueia-robo",
    "conferido": "2026-12-26"
   },
   "darktrace": {
