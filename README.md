@@ -1,0 +1,40 @@
+# Quem Contrata Ciber
+
+Empresas de cibersegurança e fabricantes que contratam no Brasil, com o link oficial de vagas de cada uma, as vagas abertas e um mapa por região.
+
+## Como funciona
+
+- `dados/empresas.json` é a lista, feita à mão a partir do site oficial de cada empresa.
+- `robo/atualizar.js` roda todo dia no GitHub Actions. Ele confere os links e lê as vagas das empresas que usam plataforma com lista pública: Gupy, InHire, Sólides, Greenhouse, Lever, Ashby, SmartRecruiters, Workday, Oracle, Recruitee, Breezy, Workable e BambooHR.
+- `dados/vagas.json` é o resultado. Se uma leitura falha, fica a última que deu certo, com a data dela.
+- A página é estática, sem rastreio e sem servidor.
+
+## Limites
+
+- As marcas de ciber, estágio e júnior saem do título da vaga e podem errar.
+- Empresas que não são só de cibersegurança aparecem apenas com as vagas de ciber.
+- O mapa conta só vagas que informam cidade ou estado.
+- O Workday limita consultas, então essas empresas podem levar alguns dias para serem relidas.
+- Estar na lista não é recomendação da empresa.
+
+## Incluir uma empresa
+
+Abra uma issue ou acrescente uma linha em `dados/empresas.json`:
+
+```json
+{"id":"exemplo","nome":"Exemplo","tipo":"mssp","origem":"brasileira","foco":"ciber","resumo":"O que ela faz.","site":"https://exemplo.com.br/","vagas":"https://exemplo.gupy.io/","plataforma":{"nome":"gupy","conta":"exemplo"}}
+```
+
+`foco` é `ciber` (mostra todas as vagas) ou `geral` (mostra só as de ciber). `vagas` e `plataforma` são opcionais.
+
+## Rodar
+
+```
+npm run servir      # http://localhost:8137
+npm run teste
+npm run atualizar
+```
+
+Contorno do mapa: [malha dos estados do IBGE](https://servicodados.ibge.gov.br/api/docs/malhas?versao=3). Fonte Inter sob a licença em `fontes/OFL-Inter.txt`.
+
+Be Safe Academy | Powered by Mariana BS

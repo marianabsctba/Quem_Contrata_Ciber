@@ -1,0 +1,13 @@
+name: Sugerir empresa ou corrigir dado
+description: Falta uma empresa, o link quebrou ou algo está errado
+body:
+  - type: input
+    id: empresa
+    attributes: { label: Empresa }
+    validations: { required: true }
+  - type: input
+    id: link
+    attributes: { label: Página oficial de vagas, description: O link do site da empresa ou da plataforma que ela usa }
+  - type: textarea
+    id: detalhe
+    attributes: { label: O que precisa mudar }
