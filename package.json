@@ -1,0 +1,13 @@
+{
+  "name": "quem-contrata-ciber",
+  "version": "1.0.0",
+  "description": "Empresas de cibersegurança e fabricantes que contratam no Brasil, com o link oficial e as vagas abertas",
+  "license": "MIT",
+  "private": true,
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "teste": "node --test \"testes/*.test.js\"",
+    "atualizar": "node --dns-result-order=ipv4first --network-family-autoselection-attempt-timeout=2000 robo/atualizar.js",
+    "servir": "node servidor.js"
+  }
+}
