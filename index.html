@@ -48,6 +48,8 @@
     <label><span>Tipo</span><select id="tipo"><option value="">Todos</option></select></label>
   </div>
 
+  <ul class="lista achadas" id="achadas" aria-label="Empresas com esse nome" hidden></ul>
+  <button type="button" class="quantas" id="mais-achadas" hidden></button>
   <p class="contagem" id="contagem" role="status" aria-live="polite"></p>
   <button type="button" class="quantas" id="limpar" hidden></button>
   <ul class="lista" id="lista" role="tabpanel" aria-labelledby="aba-vagas"></ul>
@@ -57,7 +59,7 @@
 <footer>
   <details>
     <summary>De onde vêm as vagas</summary>
-    <p>Um robô confere os links todo dia. Quando a empresa usa uma plataforma com lista pública, ele também lê as vagas abertas. Nas outras, o botão leva à página oficial.</p>
+    <p>Um robô confere os links todo dia. Quando a empresa usa uma plataforma com lista pública, ele também lê as vagas abertas. Nas outras, o botão leva à página oficial. Além da lista, ele procura vagas de ciber em qualquer empresa na Gupy, no Sólides e no InHire.</p>
     <p>A marca de ciber, estágio e júnior é tirada do título da vaga e pode errar. O mapa conta as vagas que informam cidade ou estado, conforme os filtros ligados. A vaga pode fechar entre uma leitura e outra. Estar na lista não é recomendação da empresa.</p>
   </details>
   <details>

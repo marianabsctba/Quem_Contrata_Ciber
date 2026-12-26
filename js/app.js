@@ -2,7 +2,7 @@
 (() => {
   const TIPOS = {
     fabricante: 'Fabricante', produto: 'Produto nacional', identidade: 'Identidade e antifraude', mssp: 'SOC e serviços gerenciados',
-    integrador: 'Integrador e telecom', consultoria: 'Consultoria e pentest', distribuidor: 'Distribuidor', pesquisa: 'Pesquisa e inovação',
+    integrador: 'Integrador e telecom', consultoria: 'Consultoria e pentest', distribuidor: 'Distribuidor', pesquisa: 'Pesquisa e inovação', outras: 'Outra empresa com vaga de ciber',
   };
   const ESTADOS = 'AC AL AP AM BA CE DF ES GO MA MT MS MG PA PB PR PE PI RJ RN RS RO RR SC SP SE TO'.split(' ');
   const REGIAO = {};
@@ -11,6 +11,8 @@
   const CIDADES = [[/s[aã]o[ -]paulo|barueri|campinas/, 'SP'], [/rio de janeiro/, 'RJ'], [/bras[ií]lia/, 'DF'], [/belo horizonte|santa rita do sapuca[ií]/, 'MG'], [/curitiba/, 'PR'], [/porto alegre/, 'RS'], [/recife/, 'PE'], [/florian[oó]polis/, 'SC']];
   const el = (id) => document.getElementById(id);
   const limpo = (t) => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+  /* Só letras e números, com um espaço antes de cada palavra: "e-Safer" vira " e safer". */
+  const palavras = (t) => limpo(t).replace(/[^a-z0-9]+/g, ' ').replace(/^ ?/, ' ').trimEnd();
   const data = (iso) => iso.slice(0, 10).split('-').reverse().join('/');
   const plural = (n, um, varios) => `${n} ${n === 1 ? um : varios}`;
 
@@ -65,17 +67,25 @@
       if (e.lido) nota += e.foco === 'geral' ? ' · nenhuma vaga de ciber na última leitura' : ' · nenhuma vaga no Brasil na última leitura';
       texto.append(criar('span', 'linha', nota));
     }
-    if (!e.vagas) texto.append(criar('br'), criar('span', 'nota', 'Não encontrei página de vagas. Vale escrever pelo site.'));
+    const soVaga = e.tipo === 'outras' && !e.vagas;
+    if (soVaga) { li.append(texto, link(e.site, 'Ver vaga', e.nome)); return li; }
+    if (!e.vagas) texto.append(criar('br'), criar('span', 'nota', e.linkedin ? 'Não encontrei página de vagas no site. Vale olhar o LinkedIn oficial.' : 'Não encontrei página de vagas. Vale escrever pelo site.'));
     else if (quebrada) texto.append(criar('br'), criar('span', 'nota', 'A página de vagas não abriu na última conferência.'));
     else if (e.link === 'bloqueia-robo') texto.append(criar('br'), criar('span', 'linha', 'O site não deixa o robô conferir o link.'));
-    li.append(texto, e.vagas ? link(e.vagas, 'Página de vagas', e.nome) : link(e.site, 'Abrir o site', e.nome, true));
+    li.append(texto, e.vagas ? link(e.vagas, 'Página de vagas', e.nome) : e.linkedin ? link(e.linkedin, 'Ver no LinkedIn', e.nome, true) : link(e.site, 'Abrir o site', e.nome, true));
     return li;
   }
 
-  function combina(texto) {
-    const termos = limpo(el('busca').value).split(/\s+/).filter(Boolean);
-    return termos.every((t) => texto.includes(t));
+  /* Termo curto só vale no começo da palavra: "ish" acha ISH, e não phishing.
+     A busca inteira também vale sem espaços: "esafer" acha e-Safer. */
+  const comeca = (texto, t) => texto.includes(` ${t}`);
+  const colado = (nome, t) => t.length > 2 && nome.replace(/ /g, '').startsWith(t.replace(/ /g, ''));
+  const termosDa = () => palavras(el('busca').value).trim();
+  function combina(x) {
+    const busca = termosDa();
+    return colado(x.apelido, busca) || busca.split(' ').every((t) => (t.length < 4 ? comeca(x.texto, t) : x.texto.includes(t)));
   }
+  const porNome = (e, busca) => busca.length > 1 && (colado(e.apelido, busca) || busca.split(' ').every((t) => comeca(e.apelido, t)));
 
   /* As regiões contam o que os outros filtros deixam passar, para o número bater com a lista ao clicar. */
   function pintarMapa(base) {
@@ -119,23 +129,31 @@
 
   function desenhar() {
     const lista = el('lista');
-    let itens;
+    let itens, achadas = [];
+    const busca = termosDa();
     const buscaVagas = aba === 'vagas' ? combina : () => true;
-    const base = vagas.filter((v) => (!filtros.ciber || v.ciber) && (!filtros.entrada || v.entrada) && (!filtros.remoto || v.remoto) && buscaVagas(v.texto));
+    const base = vagas.filter((v) => (!filtros.ciber || v.ciber) && (!filtros.entrada || v.entrada) && (!filtros.remoto || v.remoto) && buscaVagas(v));
     pintarMapa(base);
     if (aba === 'vagas') {
       const uf = el('estado').value;
       itens = base.filter((v) => (!uf || v.uf === uf) && (!regiao || v.regiao === regiao));
+      achadas = empresas.filter((e) => porNome(e, busca));
       el('contagem').textContent = `${plural(itens.length, 'vaga', 'vagas')}${regiao ? (regiao === SEM ? ' sem cidade informada' : ` · ${regiao}`) : ''} · atualizado em ${leitura}`;
     } else {
       const tipo = el('tipo').value;
-      itens = empresas.filter((e) => (!filtros.abertas || e.abertas.length) && (!filtros.brasileira || e.origem === 'brasileira') && (!tipo || e.tipo === tipo) && combina(e.texto));
+      itens = empresas.filter((e) => (!filtros.abertas || e.abertas.length) && (!filtros.brasileira || e.origem === 'brasileira') && (!tipo || e.tipo === tipo) && combina(e));
+      if (busca) itens = [...itens.filter((e) => porNome(e, busca)), ...itens.filter((e) => !porNome(e, busca))];
       el('contagem').textContent = `${plural(itens.length, 'empresa', 'empresas')} · atualizado em ${leitura}`;
     }
     el('limpar').hidden = aba !== 'vagas' || !regiao;
     el('limpar').textContent = 'Ver todas as regiões';
+    /* Quem busca o nome de uma empresa na aba de vagas também precisa achar a empresa. */
+    el('achadas').replaceChildren(...achadas.slice(0, 4).map(itemEmpresa));
+    el('achadas').hidden = !achadas.length;
+    el('mais-achadas').hidden = achadas.length <= 4;
+    el('mais-achadas').textContent = `Ver as ${achadas.length} empresas com esse nome`;
     lista.replaceChildren(...itens.map(aba === 'vagas' ? itemVaga : itemEmpresa));
-    if (!itens.length) lista.append(criar('li', 'fraco', aba === 'vagas' ? 'Nada com esses filtros. Tire um deles ou veja a aba Empresas.' : 'Nada com esses filtros.'));
+    if (!itens.length) lista.append(criar('li', 'fraco', aba === 'vagas' ? (achadas.length ? 'Nenhuma vaga dessa busca com os filtros ligados.' : 'Nada com esses filtros. Tire um deles ou veja a aba Empresas.') : 'Nada com esses filtros.'));
     document.querySelectorAll('[data-filtro]').forEach((b) => b.setAttribute('aria-pressed', filtros[b.dataset.filtro]));
   }
 
@@ -154,27 +172,51 @@
 
   function ligar() {
     for (const n of ['vagas', 'empresas']) {
-      el(`aba-${n}`).addEventListener('click', () => { if (aba !== n) { el('busca').value = ''; trocar(n); } });
+      el(`aba-${n}`).addEventListener('click', () => { if (aba !== n) trocar(n); });
       el(`aba-${n}`).addEventListener('keydown', (ev) => { if (ev.key === 'ArrowLeft' || ev.key === 'ArrowRight') { const outra = n === 'vagas' ? 'empresas' : 'vagas'; el(`aba-${outra}`).click(); el(`aba-${outra}`).focus(); } });
     }
     document.querySelectorAll('[data-filtro]').forEach((b) => b.addEventListener('click', () => { filtros[b.dataset.filtro] = !filtros[b.dataset.filtro]; desenhar(); }));
     el('busca').addEventListener('input', desenhar);
+    el('mais-achadas').addEventListener('click', () => { trocar('empresas'); el('aba-empresas').focus(); });
     el('estado').addEventListener('change', () => { regiao = ''; desenhar(); });
     el('tipo').addEventListener('change', desenhar);
+  }
+
+  /* Junta as vagas da busca geral: na empresa da lista, quando é ela, ou em uma empresa nova. */
+  function juntarMercado(lista, mercado) {
+    const casa = (url) => { try { return new URL(url).host; } catch { return ''; } };
+    const contas = new Map(), nomes = new Map();
+    for (const e of lista) {
+      if (e.vagas) contas.set(casa(e.vagas), e);
+      if (e.plataforma) contas.set(casa({ gupy: `https://${e.plataforma.conta}.gupy.io`, inhire: `https://${e.plataforma.conta}.inhire.app`, solides: `https://${e.plataforma.conta}.vagas.solides.com.br` }[e.plataforma.nome]), e);
+      nomes.set(palavras(e.nome), e);
+    }
+    for (const v of Object.values(mercado || {}).flatMap((m) => m.vagas)) {
+      const { empresa: nome, pagina, fechada, ...vaga } = v;
+      let e = contas.get(casa(pagina)) || nomes.get(palavras(nome));
+      if (!e) {
+        e = { nome, resumo: 'Tem vaga de cibersegurança aberta.', tipo: 'outras', site: vaga.url, vagas: fechada ? '' : pagina, link: 'ok', abertas: [] };
+        nomes.set(palavras(nome), e);
+        lista.push(e);
+      }
+      const igual = (o) => o.url === vaga.url || (o.titulo === vaga.titulo && o.local === vaga.local);
+      if (!e.abertas.some(igual)) e.abertas.push(vaga);
+    }
+    return lista;
   }
 
   async function iniciar() {
     const [base, estado, mapa] = await Promise.all(['dados/empresas.json', 'dados/vagas.json', 'dados/mapa.json'].map((u) => fetch(u, { cache: 'no-cache' }).then((r) => { if (!r.ok) throw new Error(u); return r.json(); })));
     leitura = data(estado.atualizado);
-    empresas = base.map((e) => {
+    empresas = juntarMercado(base.map((e) => {
       const s = estado.empresas[e.id] || {};
-      return { ...e, link: s.link, lido: s.lido, abertas: s.vagas || [], texto: limpo(`${e.nome} ${e.resumo} ${TIPOS[e.tipo]}`) };
-    }).sort((a, b) => a.nome.localeCompare(b.nome, 'pt-BR'));
-    vagas = empresas.flatMap((e) => e.abertas.map((v) => { const uf = estadoDe(v.local); return { ...v, empresa: e, uf, regiao: REGIAO[uf] || SEM, texto: limpo(`${v.titulo} ${e.nome} ${v.local}`) }; }))
+      return { ...e, link: s.link, lido: s.lido, abertas: [...(s.vagas || [])] };
+    }), estado.mercado).map((e) => Object.assign(e, { apelido: palavras(e.nome), texto: palavras(`${e.nome} ${e.resumo} ${TIPOS[e.tipo]}`) })).sort((a, b) => a.nome.localeCompare(b.nome, 'pt-BR'));
+    vagas = empresas.flatMap((e) => e.abertas.map((v) => { const uf = estadoDe(v.local); return { ...v, empresa: e, uf, regiao: REGIAO[uf] || SEM, apelido: e.apelido, texto: palavras(`${v.titulo} ${e.nome} ${v.local}`) }; }))
       .sort((a, b) => !!a.banco - !!b.banco || a.titulo.localeCompare(b.titulo, 'pt-BR'));
     for (const uf of [...new Set(vagas.map((v) => v.uf).filter(Boolean))].sort()) el('estado').append(new Option(uf, uf));
     for (const [id, nome] of Object.entries(TIPOS)) el('tipo').append(new Option(nome, id));
-    el('resumo').textContent = `${empresas.length} empresas e fabricantes, com ${vagas.length} vagas abertas lidas direto da fonte. Todo link leva à página oficial.`;
+    el('resumo').textContent = `${empresas.length} empresas e ${vagas.length} vagas abertas, ${vagas.filter((v) => v.ciber).length} delas de ciber, lidas direto da fonte.`;
     montarMapa(mapa);
     ligar();
     trocar(location.hash === '#empresas' ? 'empresas' : 'vagas');

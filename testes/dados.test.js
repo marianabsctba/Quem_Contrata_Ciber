@@ -2,7 +2,7 @@
 const teste = require('node:test'), certo = require('node:assert/strict'), fs = require('node:fs'), path = require('node:path');
 const ler = (n) => JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'dados', n), 'utf8'));
 const { leitores } = require('../robo/plataformas');
-const empresas = ler('empresas.json'), vagas = ler('vagas.json').empresas, mapa = ler('mapa.json');
+const empresas = ler('empresas.json'), tudo = ler('vagas.json'), vagas = tudo.empresas, mapa = ler('mapa.json');
 const TIPOS = ['fabricante', 'produto', 'identidade', 'mssp', 'integrador', 'consultoria', 'distribuidor', 'pesquisa'];
 
 teste('toda empresa está completa e sem repetição', () => {
@@ -32,4 +32,20 @@ teste('o mapa tem as 5 regiões e os 27 estados', () => {
   certo.equal(de('Sudeste'), 'ES MG RJ SP');
   certo.equal(de('Sul'), 'PR RS SC');
   for (const [uf, d] of estados) certo.match(d, /^(M[\d.-]+ [\d.-]+(L[\d.-]+ [\d.-]+)+Z)+$/, uf);
+});
+teste('a busca geral só traz vaga de ciber, com empresa e link da plataforma', () => {
+  for (const [fonte, m] of Object.entries(tudo.mercado)) {
+    certo.ok(m.vagas.length, fonte);
+    for (const v of m.vagas) {
+      certo.ok(v.ciber && v.titulo && v.empresa, v.url);
+      for (const u of [v.url, v.pagina]) certo.match(u, /^https:\/\/[a-z0-9-]+\.(gupy\.io|vagas\.solides\.com\.br|inhire\.app)\//);
+    }
+  }
+});
+teste('o nome da empresa não é lema nem razão social em caixa alta', () => {
+  const { nomeLimpo } = require('../robo/mercado');
+  certo.equal(nomeLimpo('Quem somos', 'abcbrasil'), 'ABC Brasil');
+  certo.equal(nomeLimpo('🚀 Vem com a gente?', 'exemplo'), 'Exemplo');
+  certo.equal(nomeLimpo('SECURITY FIRST LTDA', 'securityfirst'), 'Security First');
+  certo.equal(nomeLimpo('Itaú Unibanco', 'vemproitau'), 'Itaú Unibanco');
 });

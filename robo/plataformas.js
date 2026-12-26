@@ -7,7 +7,44 @@ const junta = (...p) => [...new Set(p.filter(Boolean).map((x) => String(x).trim(
 const apelido = (t) => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const post = (corpo) => ({ method: 'POST', headers: { 'content-type': 'application/json', accept: 'application/json' }, body: JSON.stringify(corpo) });
 
+/* O Quickin guarda os dados da página em uma lista achatada, com índices no lugar dos valores. */
+function desachatar(lista) {
+  const feitos = new Map();
+  const abrir = (i) => {
+    if (i < 0) return null;
+    if (feitos.has(i)) return feitos.get(i);
+    const v = lista[i];
+    if (v === null || typeof v !== 'object') return v;
+    if (Array.isArray(v)) {
+      if (typeof v[0] === 'string') return v.length === 2 ? abrir(v[1]) : null;
+      const o = [];
+      feitos.set(i, o);
+      for (const x of v) o.push(abrir(x));
+      return o;
+    }
+    const o = {};
+    feitos.set(i, o);
+    for (const k of Object.keys(v)) o[k] = abrir(v[k]);
+    return o;
+  };
+  return abrir(0);
+}
+
 const leitores = {
+  async quickin(conta) {
+    const r = await buscar(`https://jobs.quickin.io/${conta}/jobs`);
+    const m = r.texto.match(/id="__NUXT_DATA__"[^>]*>([\s\S]*?)<\/script>/);
+    if (!m) throw new Error(`Quickin sem lista (${r.codigo || r.erro})`);
+    const vagas = [], vistos = new Set();
+    const andar = (o) => {
+      if (!o || typeof o !== 'object' || vistos.has(o)) return;
+      vistos.add(o);
+      if (o._id && o.title && o.publicate === 'published') vagas.push(o);
+      Object.values(o).forEach(andar);
+    };
+    andar(desachatar(JSON.parse(m[1])));
+    return vagas.map((v) => ({ titulo: v.title, local: junta(v.city, v.region, v.country), url: `https://jobs.quickin.io/${conta}/jobs/${v._id}`, remoto: v.workplace_type === 'remote' }));
+  },
   async gupy(conta) {
     const r = await buscar(`https://${conta}.gupy.io/`);
     const m = r.texto.match(/__NEXT_DATA__"[^>]*>([\s\S]*?)<\/script>/);
@@ -21,8 +58,10 @@ const leitores = {
   async inhire(conta) {
     const d = await buscarJson('https://api.inhire.app/job-posts/public/pages', { headers: { 'x-tenant': conta } });
     if (!Array.isArray(d.jobsPage)) throw new Error('InHire sem lista');
-    return d.jobsPage.filter((v) => v.status === 'published').map((v) => ({
-      titulo: v.displayName, local: v.location || junta(v.locationCity, v.locationState), url: `https://${conta}.inhire.app/vagas/${v.jobId}/${apelido(v.displayName)}`, remoto: v.workplaceType === 'Remote',
+    /* O lugar termina no país quando ele é informado: "BR", "AR". */
+    const fora = (v) => /(^|, )(AR|CL|CO|MX|UY|PT|US)$/.test(v.location || '');
+    return d.jobsPage.filter((v) => v.status === 'published' && !fora(v)).map((v) => ({
+      conta: String(d.tenantName || conta).trim(), titulo: v.displayName, local: v.location || junta(v.locationCity, v.locationState), url: `https://${conta}.inhire.app/vagas/${v.jobId}/${apelido(v.displayName)}`, remoto: v.workplaceType === 'Remote',
     }));
   },
   async solides(conta) {

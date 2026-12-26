@@ -3,6 +3,7 @@
 const fs = require('node:fs'), path = require('node:path');
 const { esperar, buscar, emFila } = require('./rede');
 const { leitores } = require('./plataformas');
+const { fontes } = require('./mercado');
 const { ehEntrada, noBrasil, naAmericaLatina, ehCiber, ehBanco, paginaInexistente } = require('./filtros');
 
 const PASTA = path.join(__dirname, '..', 'dados'), SAIDA = path.join(PASTA, 'vagas.json');
@@ -59,9 +60,25 @@ async function conferir(empresa, antes = {}, hoje, soLink) {
   return { agora, mudou, falha: leitura?.erro || '', lidas: leitura?.lidas, detalhe: link.codigo || link.erro };
 }
 
+/* Vagas de ciber em empresas que não estão na lista. Se a busca falhar, fica a anterior. */
+async function lerMercado(antes, hoje) {
+  const saida = {};
+  await Promise.all(Object.entries(fontes).map(async ([nome, ler]) => {
+    try {
+      const vagas = await ler(), porUrl = new Map(vagas.map((v) => [v.url, v]));
+      saida[nome] = { lido: hoje, vagas: escolher(vagas, { foco: 'geral', plataforma: { nome } }).map((v) => { const { empresa, pagina, fechada } = porUrl.get(v.url); return { ...v, empresa, pagina, ...(fechada && { fechada }) }; }) };
+      console.log(`busca geral ${nome}: ${vagas.length} lidas, ${saida[nome].vagas.length} de ciber`);
+    } catch (erro) {
+      console.log(`busca geral ${nome}: ${erro.message}`);
+      saida[nome] = antes[nome] || { vagas: [] };
+    }
+  }));
+  return { gupy: saida.gupy, solides: saida.solides, inhire: saida.inhire };
+}
+
 async function principal() {
   const empresas = JSON.parse(fs.readFileSync(path.join(PASTA, 'empresas.json'), 'utf8'));
-  const antes = fs.existsSync(SAIDA) ? JSON.parse(fs.readFileSync(SAIDA, 'utf8')).empresas : {};
+  const salvo = fs.existsSync(SAIDA) ? JSON.parse(fs.readFileSync(SAIDA, 'utf8')) : {}, antes = salvo.empresas || {};
   const so = new Set(process.argv.slice(2)), hoje = new Date().toISOString().slice(0, 10), depois = {};
   for (const e of empresas) if (antes[e.id]) depois[e.id] = antes[e.id];
   const tarefa = async (e, soLink) => {
@@ -76,7 +93,8 @@ async function principal() {
      No primeiro 429 as consultas a ele param; as que faltaram vão na frente amanhã. */
   const antiga = (e) => antes[e.id]?.lido || '';
   let cheio = false;
-  await Promise.all([
+  const [mercado] = await Promise.all([
+    so.size ? salvo.mercado : lerMercado(salvo.mercado || {}, hoje),
     emFila(pedidas.filter((e) => !devagar(e)), 20, tarefa),
     emFila(pedidas.filter(devagar).sort(() => Math.random() - 0.5).sort((a, b) => antiga(a).localeCompare(antiga(b))), 1, async (e) => {
       const falha = await tarefa(e, cheio);
@@ -90,7 +108,7 @@ async function principal() {
   /* Se quase nada respondeu, o problema é a rede do robô: não publica. */
   if (!so.size && lidas < comLeitura * 0.5) { console.error('Menos da metade das leituras deu certo. Nada foi gravado.'); process.exit(1); }
   const ordenadas = Object.fromEntries(empresas.filter((e) => depois[e.id]).map((e) => [e.id, depois[e.id]]));
-  fs.writeFileSync(SAIDA, JSON.stringify({ atualizado: new Date().toISOString(), empresas: ordenadas }, null, 1) + '\n');
+  fs.writeFileSync(SAIDA, JSON.stringify({ atualizado: new Date().toISOString(), empresas: ordenadas, mercado }, null, 1) + '\n');
 }
 
 module.exports = { paginaInicial, situacao, escolher };

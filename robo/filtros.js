@@ -12,7 +12,7 @@ const CIBER = new RegExp([
   'pen ?test', 'intrus[ãa]o', '(red|blue|purple) ?team', 'threat', 'amea[çc]a', 'vulnerab', 'malware', 'firewall', 'hacker', 'bug bounty',
   'resposta a incidente', 'incident respon', 'forens', 'fraud', 'criptogra', 'cryptograph', '\\bgrc\\b', '\\blgpd\\b', '\\bdpo\\b', 'privacidade', 'privacy', 'gest[ãa]o de (acesso|identidade)', 'identity',
 ].join('|'), 'i');
-const NAO_CIBER = /seguran[çc]a (do trabalho|patrimonial|alimentar|viária)|security (guard|officer - physical)|vigilante|bombeiro/i;
+const NAO_CIBER = /seguran[çc]a (do trabalho|patrimonial|alimentar|viária)|security (guard|officer - physical)|vigilante|bombeiro|driller|sondador/i;
 const BANCO = /banco de (talento|curr[ií]culo|candidat)|talent (pool|community|network)|cadastro (de )?reserva/i;
 
 const ENTRADA = /est[áa]gi|\bintern(ship)?\b|trainee|aprendiz|apprentice|j[úu]nior|\bjr\b|\bN1\b|n[íi]vel 1/i;
