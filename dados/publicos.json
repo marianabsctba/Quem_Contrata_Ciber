@@ -1,0 +1,117 @@
+{
+ "concursos": {
+  "lido": "2026-12-27",
+  "prazos": {
+   "anpd-2026": {
+    "fim": "2027-01-25"
+   },
+   "cdhu-2026": {
+    "fim": "2027-02-18"
+   },
+   "dpeam-2026": {
+    "fim": "2027-01-04"
+   },
+   "dpepb-2026": {
+    "fim": "2027-01-04",
+    "prorrogado": true
+   },
+   "pcac-2026": {
+    "fim": "2027-01-14",
+    "prorrogado": true
+   },
+   "pcto-2026": {
+    "fim": "2027-02-01"
+   },
+   "guarulhos-2026": {
+    "fim": "2027-01-20"
+   }
+  },
+  "novos": []
+ },
+ "bolsas": {
+  "lido": "2026-12-27",
+  "olhadas": 98,
+  "itens": []
+ },
+ "paginas": {
+  "lido": "2026-12-27",
+  "itens": {
+   "anpd-2026": {
+    "link": "ok"
+   },
+   "pcac-2026": {
+    "link": "sem-leitura"
+   },
+   "pcto-2026": {
+    "link": "ok"
+   },
+   "cdhu-2026": {
+    "link": "ok"
+   },
+   "guarulhos-2026": {
+    "link": "ok"
+   },
+   "dpepb-2026": {
+    "link": "ok"
+   },
+   "dpeam-2026": {
+    "link": "ok"
+   },
+   "tjes-2027": {
+    "link": "ok"
+   },
+   "cissa": {
+    "link": "ok"
+   },
+   "google-phd": {
+    "link": "ok",
+    "fim": "2026-04-30",
+    "inicio": "2026-03-05"
+   },
+   "bloomberg-phd": {
+    "link": "sem-leitura"
+   },
+   "kryptus-usp": {
+    "link": "ok"
+   },
+   "clavis-unifei": {
+    "link": "ok"
+   },
+   "tempest-ufpe": {
+    "link": "ok"
+   },
+   "motorola-uea": {
+    "link": "ok"
+   },
+   "usp-larc": {
+    "link": "ok"
+   },
+   "telios-unimar": {
+    "link": "ok"
+   },
+   "fortinet-academico": {
+    "link": "ok"
+   },
+   "paloalto-academy": {
+    "link": "ok"
+   }
+  }
+ },
+ "noticias": {
+  "lido": "2026-12-27",
+  "itens": [
+   {
+    "titulo": "Evento reúne universidades e Clavis para discutir tópicos emergentes em cibersegurança",
+    "link": "https://clavis.com.br/blog/workshop-sobre-topicos-emergentes-em-ciberseguranca/",
+    "dia": "2025-10-17",
+    "fonte": "Clavis"
+   },
+   {
+    "titulo": "Aluno da UFF, participante de projeto de pesquisa da Clavis, tem artigo aceito no principal evento acadêmico de cibersegurança do Brasil",
+    "link": "https://clavis.com.br/blog/aluno-do-projeto-platciber-tem-artigo-aceito-no-sbseg/",
+    "dia": "2025-08-05",
+    "fonte": "Clavis"
+   }
+  ]
+ }
+}

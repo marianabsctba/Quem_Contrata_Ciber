@@ -4,6 +4,7 @@ const fs = require('node:fs'), path = require('node:path');
 const { esperar, buscar, emFila } = require('./rede');
 const { leitores } = require('./plataformas');
 const { fontes } = require('./mercado');
+const { atualizarPublicos } = require('./publicos');
 const { dia, datasDe, completarDatas } = require('./datas');
 const { ehEntrada, noBrasil, naAmericaLatina, ehCiber, ehBanco, ehTeste, paginaInexistente } = require('./filtros');
 
@@ -96,6 +97,7 @@ async function principal() {
   let cheio = false;
   const [mercado] = await Promise.all([
     so.size ? salvo.mercado : lerMercado(salvo.mercado || {}, hoje),
+    so.size ? null : atualizarPublicos(),
     emFila(pedidas.filter((e) => !devagar(e)), 20, tarefa),
     emFila(pedidas.filter(devagar).sort(() => Math.random() - 0.5).sort((a, b) => antiga(a).localeCompare(antiga(b))), 1, async (e) => {
       const falha = await tarefa(e, cheio);

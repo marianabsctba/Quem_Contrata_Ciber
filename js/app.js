@@ -20,10 +20,10 @@
   const data = (iso) => iso.slice(0, 10).split('-').reverse().join('/');
   const plural = (n, um, varios) => `${n} ${n === 1 ? um : varios}`;
 
-  const ABAS = ['vagas', 'empresas', 'concursos'];
-  const DICAS = { vagas: 'Cargo, empresa ou cidade', empresas: 'Nome ou área, como firewall', concursos: 'Órgão, cargo ou estado' };
+  const ABAS = ['vagas', 'empresas', 'concursos', 'pesquisa'];
+  const DICAS = { vagas: 'Cargo, empresa ou cidade', empresas: 'Nome ou área, como firewall', concursos: 'Órgão, cargo ou estado', pesquisa: 'Empresa, universidade ou estado' };
 
-  let empresas = [], vagas = [], concursos = [], conferidos = '', aba = 'vagas', leitura = '', regiao = '';
+  let empresas = [], vagas = [], concursos = [], pesquisa = [], publicos = {}, aba = 'vagas', leitura = '', regiao = '';
   const filtros = { ciber: true, entrada: false, remoto: false, abertas: false, brasileira: false };
 
   function criar(tag, classe, texto) {
@@ -92,17 +92,18 @@
   }
 
   /* A situação sai das datas do edital e do dia de hoje em Brasília. */
-  const SITUACOES = { abertas: 'Inscrições abertas', breve: 'Abrem em breve', previsto: 'Previstos, sem edital', encerradas: 'Inscrições encerradas' };
+  const SITUACOES = { abertas: 'Inscrições abertas', breve: 'Abrem em breve', previsto: 'Previstos, sem edital', encerradas: 'Inscrições encerradas', suspenso: 'Suspensos' };
   const hoje = () => new Date().toLocaleDateString('sv-SE', { timeZone: 'America/Sao_Paulo' });
-  const situacao = (c, dia) => (!c.inicio ? 'previsto' : dia < c.inicio ? 'breve' : dia <= c.fim ? 'abertas' : 'encerradas');
+  const situacao = (c, dia) => (c.suspenso ? 'suspenso' : !c.fim ? 'previsto' : c.inicio && dia < c.inicio ? 'breve' : dia <= c.fim ? 'abertas' : 'encerradas');
   function itemConcurso(c) {
     const li = criar('li'), texto = criar('div'), linha = criar('span', 'linha');
-    linha.append(criar('span', 'quem', c.orgao), ` · ${c.uf}${c.banca ? ` · ${c.banca}` : ''}`);
+    linha.append(criar('span', 'quem', c.orgao), `${c.uf ? ` · ${c.uf}` : ''}${c.banca ? ` · ${c.banca}` : ''}`);
     texto.append(criar('strong', '', c.cargo), linha);
-    if (c.vagas) texto.append(criar('span', 'linha data', `${c.vagas} · ${c.salario}`));
-    if (c.inicio) texto.append(criar('span', 'linha data', `Inscrições de ${data(c.inicio)} a ${data(c.fim)}${c.hora ? `, até ${c.hora}` : ''} · prova prevista para ${data(c.prova)}`));
+    if (c.vagas) texto.append(criar('span', 'linha data', c.salario ? `${c.vagas} · ${c.salario}` : `${c.vagas} no concurso todo`));
+    if (c.fim) texto.append(criar('span', 'linha data', `Inscrições ${c.inicio ? `de ${data(c.inicio)} a` : 'até'} ${data(c.fim)}${c.hora ? `, até ${c.hora}` : ''}${c.prova ? ` · prova prevista para ${data(c.prova)}` : ''}`));
     if (c.nota) texto.append(criar('span', 'linha data', c.nota));
-    li.append(texto, link(c.link, 'Página oficial', `${c.orgao}, ${c.cargo}`));
+    if (c.doRobo) texto.append(criar('span', 'linha data', 'Achado pelo robô. Confirme no edital antes de se inscrever.'));
+    li.append(texto, link(c.link, c.doRobo ? 'Ver no PCI' : 'Página oficial', `${c.orgao}, ${c.cargo}`, c.doRobo));
     return li;
   }
   function grupos(itens) {
@@ -114,6 +115,49 @@
       titulo.append(criar('h2', '', nome));
       return [titulo, ...deste.map(itemConcurso)];
     });
+  }
+
+  /* Junta a lista feita à mão com o que o robô leu hoje: prazo que mudou e concurso novo. */
+  function juntarConcursos(lista, { prazos = {}, novos = [] } = {}) {
+    const dia = hoje();
+    return [...lista.map((c) => {
+      const p = prazos[c.id] || {}, s = { ...c, suspenso: p.suspenso };
+      if (!c.fim || !p.fim || p.fim === c.fim) return s;
+      /* Prazo novo costuma mudar a prova também. A data antiga sai, para ninguém se guiar por ela. */
+      return { ...s, fim: p.fim, hora: '', prova: '', nota: 'O prazo mudou, segundo o PCI Concursos. Confira o prazo e a prova na página oficial.' };
+    }), ...novos.map((n) => ({ ...n, cargo: n.cargos.join(' · '), doRobo: true }))].filter((c) => !c.fim || dia <= (c.prova || c.fim));
+  }
+
+  const GRUPOS = { aberta: 'Bolsas de ciber abertas na FAPESP', bolsa: 'Com bolsa para aluno', pesquisa: 'Parcerias de pesquisa', ensino: 'Parcerias de ensino', noticia: 'Notícias recentes' };
+  function itemPesquisa(p) {
+    const li = criar('li'), texto = criar('div'), linha = criar('span', 'linha'), dia = hoje();
+    texto.append(criar('strong', '', p.empresa));
+    if (p.com) { linha.append(criar('span', 'quem', p.com), p.uf ? ` · ${p.uf}` : ''); texto.append(linha); }
+    if (p.resumo) texto.append(criar('span', 'linha data', p.resumo));
+    if (p.fim) texto.append(criar('span', 'linha data', dia > p.fim ? `O último prazo foi ${data(p.fim)}. O próximo ainda não apareceu na página.` : p.inicio && dia < p.inicio ? `Inscrições de ${data(p.inicio)} a ${data(p.fim)}` : `Inscrições abertas até ${data(p.fim)}`));
+    if (p.nota) texto.append(criar('span', 'linha data', p.nota));
+    if (p.link404) texto.append(criar('span', 'nota', 'A página não abriu na última conferência.'));
+    li.append(texto, link(p.link, p.botao || 'Ver a fonte', p.empresa, p.grupo === 'noticia'));
+    return li;
+  }
+  function gruposPesquisa(itens) {
+    const { bolsas } = publicos;
+    return Object.entries(GRUPOS).flatMap(([g, nome]) => {
+      const deste = itens.filter((p) => p.grupo === g), vazia = g === 'aberta' && !deste.length && bolsas && !termosDa();
+      if (!deste.length && !vazia) return [];
+      const titulo = criar('li', 'divisa');
+      titulo.append(criar('h2', '', nome));
+      if (vazia) titulo.append(criar('span', 'linha', `Nenhuma aberta em ${data(bolsas.lido)}. O robô olha todo dia.`));
+      return [titulo, ...deste.map(itemPesquisa)];
+    });
+  }
+  function juntarPesquisa(lista, { bolsas, paginas, noticias }) {
+    const lidas = paginas?.itens || {}, dia = hoje();
+    return [
+      ...(bolsas?.itens || []).filter((b) => b.fim >= dia).map((b) => ({ grupo: 'aberta', empresa: b.titulo, com: b.onde, resumo: b.cidade, fim: b.fim, link: b.link, botao: 'Ver a bolsa' })),
+      ...lista.map((p) => { const l = lidas[p.id] || {}; return { ...p, ...(l.fim && { fim: l.fim, inicio: l.inicio }), link404: l.link === 'quebrado' }; }),
+      ...(noticias?.itens || []).map((n) => ({ grupo: 'noticia', empresa: n.titulo, com: n.fonte, resumo: data(n.dia), link: n.link, botao: 'Ler notícia' })),
+    ].map((p) => ({ ...p, apelido: palavras(p.empresa), texto: palavras(`${p.empresa} ${p.com || ''} ${p.resumo || ''} ${p.uf || ''} ${NOMES[p.uf] || ''} ${GRUPOS[p.grupo]}`) }));
   }
 
   /* Termo curto só vale no começo da palavra: "ish" acha ISH, e não phishing.
@@ -187,7 +231,10 @@
       el('contagem').textContent = `${plural(itens.length, 'vaga', 'vagas')}${regiao ? (regiao === SEM ? ' sem cidade informada' : ` · ${regiao}`) : ''} · atualizado em ${leitura}`;
     } else if (aba === 'concursos') {
       itens = concursos.filter(combina);
-      el('contagem').textContent = `${plural(itens.length, 'concurso', 'concursos')} · conferidos em ${data(conferidos)}`;
+      el('contagem').textContent = `${plural(itens.length, 'concurso', 'concursos')} · atualizado em ${data(publicos.concursos?.lido || publicos.conferido)}`;
+    } else if (aba === 'pesquisa') {
+      itens = pesquisa.filter(combina);
+      el('contagem').textContent = `${plural(itens.length, 'item', 'itens')} · atualizado em ${data(publicos.paginas?.lido || publicos.conferido)}`;
     } else {
       const tipo = el('tipo').value;
       itens = empresas.filter((e) => (!filtros.abertas || e.abertas.length) && (!filtros.brasileira || e.origem === 'brasileira') && (!tipo || e.tipo === tipo) && combina(e));
@@ -201,8 +248,8 @@
     el('achadas').hidden = !achadas.length;
     el('mais-achadas').hidden = achadas.length <= 4;
     el('mais-achadas').textContent = `Ver as ${achadas.length} empresas com esse nome`;
-    lista.replaceChildren(...(aba === 'concursos' ? grupos(itens) : itens.map(aba === 'vagas' ? itemVaga : itemEmpresa)));
-    if (!itens.length) lista.append(criar('li', 'fraco', aba === 'vagas' ? (remotas.length ? `Nenhuma vaga com endereço ${onde} agora, com os filtros ligados. Veja as remotas.` : achadas.length ? 'Nenhuma vaga dessa busca com os filtros ligados.' : 'Nada com esses filtros. Tire um deles ou veja a aba Empresas.') : aba === 'concursos' ? 'Nenhum concurso com essa busca.' : 'Nada com esses filtros.'));
+    lista.replaceChildren(...(aba === 'concursos' ? grupos(itens) : aba === 'pesquisa' ? gruposPesquisa(itens) : itens.map(aba === 'vagas' ? itemVaga : itemEmpresa)));
+    if (!itens.length) lista.append(criar('li', 'fraco', aba === 'vagas' ? (remotas.length ? `Nenhuma vaga com endereço ${onde} agora, com os filtros ligados. Veja as remotas.` : achadas.length ? 'Nenhuma vaga dessa busca com os filtros ligados.' : 'Nada com esses filtros. Tire um deles ou veja a aba Empresas.') : aba === 'concursos' ? 'Nenhum concurso com essa busca.' : aba === 'pesquisa' ? 'Nada com essa busca.' : 'Nada com esses filtros.'));
     if (remotas.length) {
       const titulo = criar('li', 'divisa');
       titulo.append(criar('h2', '', plural(remotas.length, 'vaga remota', 'vagas remotas')), criar('span', 'linha', `Confira no anúncio se aceitam quem mora ${onde}.`));
@@ -261,7 +308,7 @@
   }
 
   async function iniciar() {
-    const [base, estado, mapa, publicos] = await Promise.all(['dados/empresas.json', 'dados/vagas.json', 'dados/mapa.json', 'dados/concursos.json'].map((u) => fetch(u, { cache: 'no-cache' }).then((r) => { if (!r.ok) throw new Error(u); return r.json(); })));
+    const [base, estado, mapa, manual, parcerias, doRobo] = await Promise.all(['dados/empresas.json', 'dados/vagas.json', 'dados/mapa.json', 'dados/concursos.json', 'dados/pesquisa.json', 'dados/publicos.json'].map((u) => fetch(u, { cache: 'no-cache' }).then((r) => { if (!r.ok) throw new Error(u); return r.json(); })));
     leitura = data(estado.atualizado);
     empresas = juntarMercado(base.map((e) => {
       const s = estado.empresas[e.id] || {};
@@ -272,8 +319,9 @@
     for (const uf of [...ESTADOS].sort()) el('estado').append(new Option(uf, uf));
     for (const [id, nome] of Object.entries(TIPOS)) el('tipo').append(new Option(nome, id));
     el('resumo').textContent = `${empresas.length} empresas e ${vagas.length} vagas abertas, ${vagas.filter((v) => v.ciber).length} delas de ciber, lidas direto da fonte.`;
-    conferidos = publicos.conferido;
-    concursos = publicos.concursos.map((c) => ({ ...c, apelido: palavras(c.orgao), texto: palavras(`${c.orgao} ${c.cargo} ${c.banca || ''} ${c.uf} ${NOMES[c.uf]} concurso ${/perito/i.test(c.cargo) ? 'perícia polícia forense' : ''}`) }));
+    publicos = { ...doRobo, conferido: manual.conferido };
+    pesquisa = juntarPesquisa(parcerias.itens, doRobo);
+    concursos = juntarConcursos(manual.concursos, doRobo.concursos).map((c) => ({ ...c, apelido: palavras(c.orgao), texto: palavras(`${c.orgao} ${c.cargo} ${c.banca || ''} ${c.uf} ${NOMES[c.uf] || ''} concurso ${/perito/i.test(c.cargo) ? 'perícia polícia forense' : ''}`) }));
     montarMapa(mapa);
     ligar();
     trocar(ABAS.includes(location.hash.slice(1)) ? location.hash.slice(1) : 'vagas');
