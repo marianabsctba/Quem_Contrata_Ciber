@@ -38,10 +38,10 @@
   "olhadas": 30,
   "itens": [
    {
-    "titulo": "Bolsa de Pós-Doutorado – Cibersegurança",
+    "titulo": "Bolsas de Iniciação Científica (IC) – Projeto de Detecção de Golpes Digitais",
     "onde": "UFMG, Ciência da Computação",
     "cidade": "Belo Horizonte",
-    "link": "https://dcc.ufmg.br/oportunidade/bolsa-de-pos-doutorado-vagas-abertas-em-ciberseguranca/"
+    "link": "https://dcc.ufmg.br/oportunidade/bolsas-de-iniciacao-cientifica-ic-projeto-de-deteccao-de-golpes-digitais/"
    },
    {
     "titulo": "Bolsa de pesquisa – Mestrando (Direito) – Segurança Cibernética e LGPD no Combate ao Crime Organizado – Projeto GSI/MPMG",
@@ -56,16 +56,16 @@
     "link": "https://dcc.ufmg.br/oportunidade/bolsa-de-pesquisa-graduando-seguranca-cibernetica-no-combate-ao-crime-organizado-programa-capacidades-analiticas-projeto-dcc-ufmg-gsi-mpmg/"
    },
    {
+    "titulo": "Bolsa de Pós-Doutorado – Cibersegurança",
+    "onde": "UFMG, Ciência da Computação",
+    "cidade": "Belo Horizonte",
+    "link": "https://dcc.ufmg.br/oportunidade/bolsa-de-pos-doutorado-vagas-abertas-em-ciberseguranca/"
+   },
+   {
     "titulo": "Postdoctoral Fellowship – Open Positions in Cybersecurity",
     "onde": "UFMG, Ciência da Computação",
     "cidade": "Belo Horizonte",
     "link": "https://dcc.ufmg.br/oportunidade/postdoctoral-fellowship-open-positions-in-cybersecurity/"
-   },
-   {
-    "titulo": "Bolsas de Iniciação Científica (IC) – Projeto de Detecção de Golpes Digitais",
-    "onde": "UFMG, Ciência da Computação",
-    "cidade": "Belo Horizonte",
-    "link": "https://dcc.ufmg.br/oportunidade/bolsas-de-iniciacao-cientifica-ic-projeto-de-deteccao-de-golpes-digitais/"
    },
    {
     "titulo": "Pesquisador(a) Principal com Bolsa PE/FAPESP (PIPE) - segurança, criptografia aplicada e sistemas distribuídos",
@@ -153,10 +153,10 @@
     "link": "sem-leitura"
    },
    "motorola-uea": {
-    "link": "sem-leitura"
+    "link": "ok"
    },
    "usp-larc": {
-    "link": "sem-leitura"
+    "link": "ok"
    },
    "telios-unimar": {
     "link": "ok"
