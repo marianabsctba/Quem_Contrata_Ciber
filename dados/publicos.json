@@ -38,16 +38,10 @@
   "olhadas": 30,
   "itens": [
    {
-    "titulo": "Bolsa de pesquisa – Graduando – Segurança Cibernética no Combate ao Crime Organizado – Programa Capacidades Analíticas – Projeto DCC/UFMG – GSI/MPMG",
+    "titulo": "Bolsa de Pós-Doutorado – Cibersegurança",
     "onde": "UFMG, Ciência da Computação",
     "cidade": "Belo Horizonte",
-    "link": "https://dcc.ufmg.br/oportunidade/bolsa-de-pesquisa-graduando-seguranca-cibernetica-no-combate-ao-crime-organizado-programa-capacidades-analiticas-projeto-dcc-ufmg-gsi-mpmg/"
-   },
-   {
-    "titulo": "Bolsas de Iniciação Científica (IC) – Projeto de Detecção de Golpes Digitais",
-    "onde": "UFMG, Ciência da Computação",
-    "cidade": "Belo Horizonte",
-    "link": "https://dcc.ufmg.br/oportunidade/bolsas-de-iniciacao-cientifica-ic-projeto-de-deteccao-de-golpes-digitais/"
+    "link": "https://dcc.ufmg.br/oportunidade/bolsa-de-pos-doutorado-vagas-abertas-em-ciberseguranca/"
    },
    {
     "titulo": "Bolsa de pesquisa – Mestrando (Direito) – Segurança Cibernética e LGPD no Combate ao Crime Organizado – Projeto GSI/MPMG",
@@ -56,16 +50,22 @@
     "link": "https://dcc.ufmg.br/oportunidade/bolsa-de-pesquisa-mestrando-direito-seguranca-cibernetica-e-lgpd-no-combate-ao-crime-organizado-projeto-gsi-mpmg/"
    },
    {
+    "titulo": "Bolsa de pesquisa – Graduando – Segurança Cibernética no Combate ao Crime Organizado – Programa Capacidades Analíticas – Projeto DCC/UFMG – GSI/MPMG",
+    "onde": "UFMG, Ciência da Computação",
+    "cidade": "Belo Horizonte",
+    "link": "https://dcc.ufmg.br/oportunidade/bolsa-de-pesquisa-graduando-seguranca-cibernetica-no-combate-ao-crime-organizado-programa-capacidades-analiticas-projeto-dcc-ufmg-gsi-mpmg/"
+   },
+   {
     "titulo": "Postdoctoral Fellowship – Open Positions in Cybersecurity",
     "onde": "UFMG, Ciência da Computação",
     "cidade": "Belo Horizonte",
     "link": "https://dcc.ufmg.br/oportunidade/postdoctoral-fellowship-open-positions-in-cybersecurity/"
    },
    {
-    "titulo": "Bolsa de Pós-Doutorado – Cibersegurança",
+    "titulo": "Bolsas de Iniciação Científica (IC) – Projeto de Detecção de Golpes Digitais",
     "onde": "UFMG, Ciência da Computação",
     "cidade": "Belo Horizonte",
-    "link": "https://dcc.ufmg.br/oportunidade/bolsa-de-pos-doutorado-vagas-abertas-em-ciberseguranca/"
+    "link": "https://dcc.ufmg.br/oportunidade/bolsas-de-iniciacao-cientifica-ic-projeto-de-deteccao-de-golpes-digitais/"
    },
    {
     "titulo": "Pesquisador(a) Principal com Bolsa PE/FAPESP (PIPE) - segurança, criptografia aplicada e sistemas distribuídos",
@@ -97,7 +97,7 @@
     "link": "ok"
    },
    "guarulhos-2026": {
-    "link": "ok"
+    "link": "sem-leitura"
    },
    "dpepb-2026": {
     "link": "ok"
@@ -106,7 +106,7 @@
     "link": "ok"
    },
    "tjes-2027": {
-    "link": "ok"
+    "link": "sem-leitura"
    },
    "cissa": {
     "link": "ok"
@@ -132,7 +132,7 @@
     "link": "ok"
    },
    "bradesco-usp": {
-    "link": "ok"
+    "link": "sem-leitura"
    },
    "bb-unb": {
     "link": "ok"
@@ -150,13 +150,13 @@
     "link": "ok"
    },
    "tempest-ufpe": {
-    "link": "ok"
+    "link": "sem-leitura"
    },
    "motorola-uea": {
-    "link": "ok"
+    "link": "sem-leitura"
    },
    "usp-larc": {
-    "link": "ok"
+    "link": "sem-leitura"
    },
    "telios-unimar": {
     "link": "ok"
