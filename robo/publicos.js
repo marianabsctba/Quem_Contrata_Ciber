@@ -8,11 +8,13 @@ const { paginaInexistente } = require('./filtros');
 
 const PASTA = path.join(__dirname, '..', 'dados'), SAIDA = path.join(PASTA, 'publicos.json');
 const PCI = 'https://www.pciconcursos.com.br', FAPESP = 'https://oportunidades.fapesp.br/';
+const UFMG = 'https://dcc.ufmg.br', ICMC = 'https://www.icmc.usp.br/oportunidades/bolsas';
 const TERMOS = ['seguranca-da-informacao', 'seguranca-de-dados', 'seguranca-cibernetica', 'ciberseguranca', 'cibernetica', 'seguranca-digital', 'seguranca-de-redes', 'informatica-forense', 'computacao-forense', 'perito-informatica', 'perito-computacao', 'perito-sistemas', 'protecao-de-dados', 'privacidade', 'encarregado-de-dados'];
 const NOTICIAS = [
   ['Clavis', 'https://clavis.com.br/?s=universidade&feed=rss2'],
   ['Poli-USP', 'https://www.poli.usp.br/?s=ciberseguran%C3%A7a&feed=rss2'],
   ['Convergência Digital', 'https://convergenciadigital.com.br/?s=ciberseguran%C3%A7a+universidade&feed=rss2'],
+  ['UFC, Computação', 'https://dc.ufc.br/?s=ciberneti&feed=rss2'],
 ];
 const MESES = ['january', 'february', 'march', 'april', 'may', 'june', 'july', 'august', 'september', 'october', 'november', 'december'];
 
@@ -28,9 +30,9 @@ const simples = (t) => limpar(t).normalize('NFD').replace(/[\u0300-\u036f]/g, ''
 
 const CARGO = /ciber|seguranca d[aeo]s? (informac|dados|ti\b|redes?\b|sistemas)|seguranca digital|(informatica|computa|digital|sistemas).*forense|forense.*(informatica|computa|digital)|perito.*(informatica|computa|sistemas)|protecao de dados|encarregado.*dados|privacidade/;
 const cargoDeCiber = (t) => CARGO.test(simples(t)) && !/professor formador|do trabalho|trafego/.test(simples(t));
-const PESQUISA = /ciberseg|cybersec|seguranca (cibern|computac|digital|d[aeo]s? (informac|dados|redes?\b|software|sistemas))|criptogra|malware|privacidade|forense digital|computacao forense/;
+const PESQUISA = /ciberseg|cybersec|seguranca (cibern|computac|digital|d[aeo]s? (informac|dados|redes?\b|software|sistemas))|criptogra|malware|privacidade|forense digital|computacao forense|golpes digitais|quantum-safe|post-quantum/;
 const temaDeCiber = (t) => PESQUISA.test(simples(t));
-const noticiaDeParceria = (t) => temaDeCiber(t) && /parceri|universidade|bolsas? (de|para) (pesquisa|mestrado|doutorado|iniciacao)|\balun[oa]s?\b|pesquisador|projeto de pesquisa|centro de pesquisa|laboratorio|convenio/.test(simples(t));
+const noticiaDeParceria = (t) => temaDeCiber(t) && /parceri|universidade|bolsas? (de|para) (pesquisa|mestrado|doutorado|iniciacao)|residencia|\balun[oa]s?\b|pesquisador|projeto de pesquisa|centro de pesquisa|laboratorio|convenio/.test(simples(t));
 
 /* "Prorrogado de 02/12 a 04/01/2027" vira { inicio, fim, prorrogado }. O ano que falta sai da data final. */
 function prazoPci(texto) {
@@ -126,6 +128,36 @@ async function bolsas(hoje) {
   return { olhadas: lista.length, itens: saida.sort((a, b) => a.fim.localeCompare(b.fim) || a.link.localeCompare(b.link)) };
 }
 
+/* Mural da Computação da UFMG: só o bloco "Chamadas abertas". */
+function muralUfmg(html) {
+  const i = html.indexOf('Chamadas abertas'), f = html.indexOf('Chamadas fechadas');
+  if (i < 0 || f < i) return [];
+  return html.slice(i, f).split('<article').slice(1).map((b) => {
+    const caminho = (b.match(/href="(?:https:\/\/dcc\.ufmg\.br)?(\/oportunidade\/[\w-]+\/)"/) || [])[1];
+    return { titulo: limpar((b.match(/<h3[\s\S]*?<\/h3>/) || [])[0]), onde: 'UFMG, Ciência da Computação', cidade: 'Belo Horizonte', ...prazoMural(limpar(b.split('</h3>')[1])), link: caminho && UFMG + caminho };
+  }).filter((b) => b.titulo && b.link);
+}
+/* Mural do ICMC-USP: anúncios de várias instituições na mesma página, separados por uma linha. */
+function muralIcmc(html) {
+  return html.split(/<hr\b[^>]*>/).map((b) => {
+    const t = limpar(b), campo = (nome, seguinte) => (t.match(new RegExp(`${nome}: ?(.*?) ?${seguinte}:`)) || [])[1] || '';
+    const quem = t.split('Público-alvo:')[0].trim();
+    return { titulo: campo('Título da oportunidade', 'Data-limite'), onde: quem.length < 80 ? quem : 'Mural do ICMC-USP', cidade: campo('Local de atuação', 'Descrição da oportunidade'), ...prazoMural(campo('Data-limite', 'Remuneração')), link: ICMC };
+  }).filter((b) => b.titulo);
+}
+function prazoMural(t) {
+  const m = t.match(/(\d{2})\/(\d{2})\/(20\d\d)/);
+  return m ? { fim: `${m[3]}-${m[2]}-${m[1]}` } : {};
+}
+async function murais(hoje) {
+  const [ufmg, icmc] = await Promise.all([lerPagina(`${UFMG}/oportunidades/`, 'mural da UFMG'), lerPagina(ICMC, 'mural do ICMC')]);
+  const listas = [muralUfmg(ufmg), muralIcmc(icmc)];
+  if (!listas[0].length) throw new Error('mural da UFMG vazio: a página mudou');
+  /* O mural do ICMC pode ficar vazio de verdade, mas o título da página tem de estar lá. */
+  if (!listas[1].length && !/Bolsas/.test(icmc)) throw new Error('mural do ICMC: a página mudou');
+  return { olhadas: listas.flat().length, itens: listas.flat().filter((b) => temaDeCiber(b.titulo) || /seguranca, criptografia/.test(simples(b.titulo))).filter((b) => !b.fim || b.fim >= hoje) };
+}
+
 const diaIngles = (t) => { const m = t.match(/([A-Z][a-z]+) (\d{1,2}), (20\d\d)/), mes = m ? MESES.indexOf(m[1].toLowerCase()) + 1 : 0; return mes ? `${m[3]}-${String(mes).padStart(2, '0')}-${m[2].padStart(2, '0')}` : ''; };
 /* Programas em que a própria página diz quando a inscrição abre e fecha. */
 const PRAZOS = {
@@ -175,6 +207,7 @@ async function atualizarPublicos() {
   const tarefas = {
     concursos: () => concursos(listaC, hoje),
     bolsas: () => bolsas(hoje),
+    murais: () => murais(hoje),
     paginas: async () => ({ itens: await paginas([...listaC, ...listaP], antes.paginas?.itens || {}) }),
     noticias: () => noticias(listaP, hoje),
   };
@@ -182,9 +215,9 @@ async function atualizarPublicos() {
     try { return [nome, { lido: hoje, ...await fazer() }]; } catch (erro) { console.log(`${nome}: ${erro.message}; fica a leitura anterior`); return [nome, antes[nome]]; }
   })));
   for (const nome of Object.keys(tarefas)) if (resultado[nome]) depois[nome] = resultado[nome];
-  console.log(`concursos: ${Object.keys(depois.concursos?.prazos || {}).length} prazos conferidos, ${depois.concursos?.novos.length ?? 0} novos; bolsas ${depois.bolsas?.itens.length ?? 0} de ${depois.bolsas?.olhadas ?? 0}; notícias ${depois.noticias?.itens.length ?? 0}`);
+  console.log(`concursos: ${Object.keys(depois.concursos?.prazos || {}).length} prazos conferidos, ${depois.concursos?.novos.length ?? 0} novos; bolsas ${depois.bolsas?.itens.length ?? 0} de ${depois.bolsas?.olhadas ?? 0} na FAPESP, ${depois.murais?.itens.length ?? 0} de ${depois.murais?.olhadas ?? 0} nos murais; notícias ${depois.noticias?.itens.length ?? 0}`);
   fs.writeFileSync(SAIDA, JSON.stringify(depois, null, 1) + '\n');
 }
 
-module.exports = { limpar, cargoDeCiber, temaDeCiber, noticiaDeParceria, prazoPci, comoTitulo, abertosPci, cargosPci, separar, listaFapesp, assuntoFapesp, PRAZOS, itensRss, atualizarPublicos };
+module.exports = { limpar, cargoDeCiber, temaDeCiber, noticiaDeParceria, prazoPci, comoTitulo, abertosPci, cargosPci, separar, listaFapesp, muralUfmg, muralIcmc, assuntoFapesp, PRAZOS, itensRss, atualizarPublicos };
 if (require.main === module) atualizarPublicos().then(() => process.exit(0));

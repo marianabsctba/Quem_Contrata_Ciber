@@ -37,6 +37,17 @@ teste('lê a lista de bolsas da FAPESP e olha só o assunto do projeto', () => {
   certo.ok(!r.temaDeCiber(r.assuntoFapesp(pagina)));
   certo.ok(r.temaDeCiber('Detecção de malware') && r.temaDeCiber('Segurança cibernética'));
 });
+teste('lê só as chamadas abertas do mural da UFMG', () => {
+  const vaga = (n, t, prazo) => `<article class="x"><h3 class="t"> <a href="/oportunidade/${n}/" > ${t} </a></h3><p>${prazo}</p></article>`;
+  const html = `<h2>Chamadas abertas</h2>${vaga('a', 'Bolsa &#8211; Ciberseguran&ccedil;a', 'Inscrições abertas até o preenchimento da vaga')}${vaga('b', 'Bolsa de IA', 'Inscrições até o dia 31/10/2026')}<h2>Chamadas fechadas</h2>${vaga('c', 'Bolsa antiga', '')}`;
+  const local = { onde: 'UFMG, Ciência da Computação', cidade: 'Belo Horizonte' };
+  certo.deepEqual(r.muralUfmg(html), [{ titulo: 'Bolsa – Cibersegurança', ...local, link: 'https://dcc.ufmg.br/oportunidade/a/' }, { titulo: 'Bolsa de IA', ...local, fim: '2026-10-31', link: 'https://dcc.ufmg.br/oportunidade/b/' }]);
+});
+teste('separa os anúncios do mural do ICMC', () => {
+  const html = 'menu <hr><div>CIn/UFPE<br><strong>Público-alvo:</strong> Alunos<br><strong>Título da oportunidade:</strong> PhD in Quantum-Safe Security: QKD<br><strong>Data-limite:</strong> 10/01/2027<br><strong>Remuneração:</strong> integral<br><strong>Local de atuação:</strong> Montreal, Canadá<br><strong>Descrição da oportunidade:</strong> texto</div><hr/> rodapé';
+  certo.deepEqual(r.muralIcmc(html), [{ titulo: 'PhD in Quantum-Safe Security: QKD', onde: 'CIn/UFPE', cidade: 'Montreal, Canadá', fim: '2027-01-10', link: 'https://www.icmc.usp.br/oportunidades/bolsas' }]);
+  certo.ok(r.temaDeCiber('PhD in Quantum-Safe Security') && r.temaDeCiber('Projeto de Detecção de Golpes Digitais'));
+});
 teste('acha o prazo na página do programa', () => {
   certo.deepEqual(r.PRAZOS.google('Applications open March 5, 2026 Applications close April 30, 2026 Notification'), { inicio: '2026-03-05', fim: '2026-04-30' });
   certo.deepEqual(r.PRAZOS.bloomberg('with all the necessary documents by Friday, July 17, 2026 (11:59 PM AoE)'), { fim: '2026-07-17' });
@@ -55,5 +66,6 @@ teste('toda parceria tem fonte segura, e o que o robô gravou aponta só para as
   for (const p of Object.values(feito.concursos.prazos)) certo.ok(p.suspenso || dia.test(p.fim));
   for (const n of feito.concursos.novos) certo.ok(n.link.startsWith('https://www.pciconcursos.com.br/noticias/') && n.cargos.length && (n.suspenso || dia.test(n.fim)), n.link);
   for (const b of feito.bolsas.itens) certo.ok(b.link.startsWith('https://oportunidades.fapesp.br/') && dia.test(b.fim), b.link);
-  for (const n of feito.noticias.itens) certo.ok(/^https:\/\/((www\.)?clavis\.com\.br|www\.poli\.usp\.br|convergenciadigital\.com\.br)\//.test(n.link) && dia.test(n.dia), n.link);
+  for (const b of feito.murais.itens) certo.ok(b.titulo && /^https:\/\/(dcc\.ufmg\.br|www\.icmc\.usp\.br)\//.test(b.link) && (!b.fim || dia.test(b.fim)), b.link);
+  for (const n of feito.noticias.itens) certo.ok(/^https:\/\/((www\.)?clavis\.com\.br|www\.poli\.usp\.br|convergenciadigital\.com\.br|dc\.ufc\.br)\//.test(n.link) && dia.test(n.dia), n.link);
 });

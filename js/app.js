@@ -128,33 +128,33 @@
     }), ...novos.map((n) => ({ ...n, cargo: n.cargos.join(' · '), doRobo: true }))].filter((c) => !c.fim || dia <= (c.prova || c.fim));
   }
 
-  const GRUPOS = { aberta: 'Bolsas de ciber abertas na FAPESP', bolsa: 'Com bolsa para aluno', pesquisa: 'Parcerias de pesquisa', ensino: 'Parcerias de ensino', noticia: 'Notícias recentes' };
+  const GRUPOS = { aberta: 'Vagas de pesquisa e bolsas abertas', bolsa: 'Com bolsa para aluno', pesquisa: 'Parcerias de pesquisa', ensino: 'Parcerias de ensino', noticia: 'Notícias recentes' };
   function itemPesquisa(p) {
     const li = criar('li'), texto = criar('div'), linha = criar('span', 'linha'), dia = hoje();
     texto.append(criar('strong', '', p.empresa));
     if (p.com) { linha.append(criar('span', 'quem', p.com), p.uf ? ` · ${p.uf}` : ''); texto.append(linha); }
     if (p.resumo) texto.append(criar('span', 'linha data', p.resumo));
-    if (p.fim) texto.append(criar('span', 'linha data', dia > p.fim ? `O último prazo foi ${data(p.fim)}. O próximo ainda não apareceu na página.` : p.inicio && dia < p.inicio ? `Inscrições de ${data(p.inicio)} a ${data(p.fim)}` : `Inscrições abertas até ${data(p.fim)}`));
+    if (p.fim) texto.append(criar('span', 'linha data', dia > p.fim ? `O último prazo foi ${data(p.fim)}. Ainda não achei o próximo.` : p.inicio && dia < p.inicio ? `Inscrições de ${data(p.inicio)} a ${data(p.fim)}` : `Inscrições abertas até ${data(p.fim)}`));
     if (p.nota) texto.append(criar('span', 'linha data', p.nota));
     if (p.link404) texto.append(criar('span', 'nota', 'A página não abriu na última conferência.'));
     li.append(texto, link(p.link, p.botao || 'Ver a fonte', p.empresa, p.grupo === 'noticia'));
     return li;
   }
   function gruposPesquisa(itens) {
-    const { bolsas } = publicos;
+    const { bolsas, murais } = publicos, lido = [bolsas, murais].map((x) => x?.lido).filter(Boolean).sort()[0];
     return Object.entries(GRUPOS).flatMap(([g, nome]) => {
-      const deste = itens.filter((p) => p.grupo === g), vazia = g === 'aberta' && !deste.length && bolsas && !termosDa();
+      const deste = itens.filter((p) => p.grupo === g), vazia = g === 'aberta' && !deste.length && lido && !termosDa();
       if (!deste.length && !vazia) return [];
       const titulo = criar('li', 'divisa');
       titulo.append(criar('h2', '', nome));
-      if (vazia) titulo.append(criar('span', 'linha', `Nenhuma aberta em ${data(bolsas.lido)}. O robô olha todo dia.`));
+      if (vazia) titulo.append(criar('span', 'linha', `Nenhuma aberta em ${data(lido)}. O robô olha todo dia.`));
       return [titulo, ...deste.map(itemPesquisa)];
     });
   }
-  function juntarPesquisa(lista, { bolsas, paginas, noticias }) {
+  function juntarPesquisa(lista, { bolsas, murais, paginas, noticias }) {
     const lidas = paginas?.itens || {}, dia = hoje();
     return [
-      ...(bolsas?.itens || []).filter((b) => b.fim >= dia).map((b) => ({ grupo: 'aberta', empresa: b.titulo, com: b.onde, resumo: b.cidade, fim: b.fim, link: b.link, botao: 'Ver a bolsa' })),
+      ...[...(bolsas?.itens || []), ...(murais?.itens || [])].filter((b) => !b.fim || b.fim >= dia).map((b) => ({ grupo: 'aberta', empresa: b.titulo, com: b.onde, resumo: b.cidade, fim: b.fim, nota: b.fim ? '' : 'Sem data-limite no mural. Confirme se a vaga continua aberta.', link: b.link, botao: 'Ver a vaga' })),
       ...lista.map((p) => { const l = lidas[p.id] || {}; return { ...p, ...(l.fim && { fim: l.fim, inicio: l.inicio }), link404: l.link === 'quebrado' }; }),
       ...(noticias?.itens || []).map((n) => ({ grupo: 'noticia', empresa: n.titulo, com: n.fonte, resumo: data(n.dia), link: n.link, botao: 'Ler notícia' })),
     ].map((p) => ({ ...p, apelido: palavras(p.empresa), texto: palavras(`${p.empresa} ${p.com || ''} ${p.resumo || ''} ${p.uf || ''} ${NOMES[p.uf] || ''} ${GRUPOS[p.grupo]}`) }));

@@ -10,7 +10,7 @@ Empresas de cibersegurança e fabricantes que contratam no Brasil, com o link of
 - `robo/mercado.js` procura vagas de ciber em qualquer empresa, nas buscas públicas da Gupy e do Sólides e nas contas do InHire listadas em `dados/inhire.json`.
 - `dados/concursos.json` é a lista de concursos, feita à mão a partir do edital, da banca ou do órgão. `pci` é o começo do nome do órgão no PCI Concursos, para o robô achar o mesmo concurso lá. A situação (aberta, em breve, encerrada) sai das datas.
 - `dados/pesquisa.json` é a lista de parcerias entre empresas e universidades, feita à mão, com a fonte de cada uma.
-- `robo/publicos.js` roda junto e grava `dados/publicos.json`: concurso novo e prazo que mudou (PCI Concursos), bolsas de ciber abertas (FAPESP), prazo de programas de bolsa, links que caíram e notícias de parceria. Prazo que mudou aparece na página com aviso para conferir a prova.
+- `robo/publicos.js` roda junto e grava `dados/publicos.json`: concurso novo e prazo que mudou (PCI Concursos), vagas de pesquisa e bolsas de ciber abertas (FAPESP e murais da Computação da UFMG e do ICMC-USP), prazo de programas de bolsa, links que caíram e notícias de parceria. Prazo que mudou aparece na página com aviso para conferir a prova.
 - `dados/vagas.json` é o resultado. Se uma leitura falha, fica a última que deu certo, com a data dela.
 - A página é estática, sem rastreio e sem servidor.
 
