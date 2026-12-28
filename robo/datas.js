@@ -26,12 +26,15 @@ function datasDe(v, hoje) {
   return s;
 }
 
+/* No InHire, `updatedAt` muda sozinho, até de madrugada e sem ninguém editar a vaga. Vale o dia em que a empresa publicou de novo. */
+const datasInhire = (d) => ({ publicada: d.publishedAt, atualizada: d.lastPublishedAt });
+
 /* Plataformas que só mostram a data na página da própria vaga. */
 const paginas = {
   async inhire(url) {
     const [, conta, id] = url.match(/^https:\/\/([^.]+)\.inhire\.app\/vagas\/([^/]+)/);
     const d = await buscarJson(`https://api.inhire.app/job-posts/public/pages/${id}`, { headers: { 'x-tenant': conta } });
-    return { publicada: d.publishedAt, atualizada: d.updatedAt };
+    return datasInhire(d);
   },
   async gupy(url) {
     return { publicada: ((await buscar(url)).texto.match(/"publishedAt":"([^"]+)"/) || [])[1] };
@@ -56,4 +59,4 @@ async function completarDatas(vagas, antigas, hoje) {
   });
 }
 
-module.exports = { dia, diaWorkday, datasDe, completarDatas };
+module.exports = { dia, diaWorkday, datasDe, datasInhire, completarDatas };

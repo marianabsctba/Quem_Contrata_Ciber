@@ -29,3 +29,9 @@ teste('as datas gravadas são válidas e cobrem quase todas as vagas', () => {
   for (const v of vagas) for (const k of ['publicada', 'atualizada', 'antes']) if (v[k]) certo.match(v[k], /^20\d\d-\d\d-\d\d$/, v.url);
   certo.ok(vagas.filter((v) => v.publicada || v.antes).length > vagas.length * 0.8);
 });
+require('node:test')('no InHire, usa o dia em que a empresa publicou de novo', () => {
+  const { datasInhire, datasDe } = require('../robo/datas');
+  const d = { publishedAt: '2026-12-14T12:14:22.478Z', lastPublishedAt: '2026-12-14T13:25:16.505Z', updatedAt: '2026-12-28T03:16:42.890Z' };
+  require('node:assert/strict').deepEqual(datasDe(datasInhire(d), '2026-12-28'), { publicada: '2026-12-14' });
+  require('node:assert/strict').deepEqual(datasDe(datasInhire({ ...d, lastPublishedAt: '2026-12-22T13:00:00Z' }), '2026-12-28'), { publicada: '2026-12-14', atualizada: '2026-12-22' });
+});

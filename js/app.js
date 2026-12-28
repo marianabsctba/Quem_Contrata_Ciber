@@ -24,7 +24,7 @@
   const DICAS = { vagas: 'Cargo, empresa ou cidade', empresas: 'Nome ou área, como firewall', concursos: 'Órgão, cargo ou estado', pesquisa: 'Empresa, universidade ou estado' };
 
   let empresas = [], vagas = [], concursos = [], pesquisa = [], publicos = {}, aba = 'vagas', leitura = '', regiao = '';
-  const filtros = { ciber: true, entrada: false, remoto: false, abertas: false, brasileira: false };
+  const filtros = { ciber: true, recente: false, entrada: false, remoto: false, abertas: false, brasileira: false };
 
   function criar(tag, classe, texto) {
     const n = document.createElement(tag);
@@ -58,9 +58,17 @@
 
   const recente = (v) => v.atualizada || v.publicada || v.antes || '';
 
+  /* Recente é até 7 dias. "Publicada antes de" não conta, porque não diz o dia. */
+  function selo(v, dia) {
+    const corte = new Date(Date.parse(dia) - 7 * 864e5).toISOString().slice(0, 10);
+    return v.publicada >= corte ? 'Nova' : v.atualizada >= corte ? 'Atualizada' : '';
+  }
+
   function itemVaga(v) {
     const li = criar('li'), texto = criar('div');
-    texto.append(criar('strong', '', v.titulo));
+    const titulo = criar('strong', '', v.titulo);
+    if (v.selo) titulo.append(' ', criar('span', 'selo', v.selo));
+    texto.append(titulo);
     const linha = criar('span', 'linha');
     linha.append(criar('span', 'quem', v.empresa.nome), ` · ${lugar(v)}`);
     if (v.banco) linha.append(' · Banco de talentos');
@@ -75,7 +83,7 @@
     if (e.abertas.length) {
       const b = criar('button', 'quantas', plural(e.abertas.length, 'vaga aberta', 'vagas abertas'));
       b.type = 'button';
-      b.addEventListener('click', () => { filtros.ciber = filtros.entrada = filtros.remoto = false; el('estado').value = regiao = ''; el('busca').value = e.nome; trocar('vagas'); el('aba-vagas').focus(); });
+      b.addEventListener('click', () => { filtros.ciber = filtros.recente = filtros.entrada = filtros.remoto = false; el('estado').value = regiao = ''; el('busca').value = e.nome; trocar('vagas'); el('aba-vagas').focus(); });
       texto.append(b);
     } else {
       let nota = TIPOS[e.tipo];
@@ -220,7 +228,7 @@
     const busca = termosDa();
     const digitado = aba === 'vagas' && !vagas.some(combina) ? estadoDigitado(busca) : '';
     const buscaVagas = aba === 'vagas' && !digitado ? combina : () => true;
-    const base = vagas.filter((v) => (!filtros.ciber || v.ciber) && (!filtros.entrada || v.entrada) && (!filtros.remoto || v.remoto) && buscaVagas(v));
+    const base = vagas.filter((v) => (!filtros.ciber || v.ciber) && (!filtros.recente || v.selo) && (!filtros.entrada || v.entrada) && (!filtros.remoto || v.remoto) && buscaVagas(v));
     pintarMapa(base);
     if (aba === 'vagas') {
       const uf = el('estado').value || digitado;
@@ -228,18 +236,18 @@
       onde = uf ? NOMES[uf] : regiao && regiao !== SEM ? `no ${regiao}` : '';
       if (onde) remotas = base.filter((v) => v.remoto && !itens.includes(v));
       achadas = empresas.filter((e) => porNome(e, busca));
-      el('contagem').textContent = `${plural(itens.length, 'vaga', 'vagas')}${regiao ? (regiao === SEM ? ' sem cidade informada' : ` · ${regiao}`) : ''} · atualizado em ${leitura}`;
+      el('contagem').textContent = `${plural(itens.length, 'vaga', 'vagas')}${regiao ? (regiao === SEM ? ' sem cidade informada' : ` · ${regiao}`) : ''} · lista conferida em ${leitura}`;
     } else if (aba === 'concursos') {
       itens = concursos.filter(combina);
-      el('contagem').textContent = `${plural(itens.length, 'concurso', 'concursos')} · atualizado em ${data(publicos.concursos?.lido || publicos.conferido)}`;
+      el('contagem').textContent = `${plural(itens.length, 'concurso', 'concursos')} · lista conferida em ${data(publicos.concursos?.lido || publicos.conferido)}`;
     } else if (aba === 'pesquisa') {
       itens = pesquisa.filter(combina);
-      el('contagem').textContent = `${plural(itens.length, 'item', 'itens')} · atualizado em ${data(publicos.paginas?.lido || publicos.conferido)}`;
+      el('contagem').textContent = `${plural(itens.length, 'item', 'itens')} · lista conferida em ${data(publicos.paginas?.lido || publicos.conferido)}`;
     } else {
       const tipo = el('tipo').value;
       itens = empresas.filter((e) => (!filtros.abertas || e.abertas.length) && (!filtros.brasileira || e.origem === 'brasileira') && (!tipo || e.tipo === tipo) && combina(e));
       if (busca) itens = [...itens.filter((e) => porNome(e, busca)), ...itens.filter((e) => !porNome(e, busca))];
-      el('contagem').textContent = `${plural(itens.length, 'empresa', 'empresas')} · atualizado em ${leitura}`;
+      el('contagem').textContent = `${plural(itens.length, 'empresa', 'empresas')} · lista conferida em ${leitura}`;
     }
     el('limpar').hidden = aba !== 'vagas' || !regiao;
     el('limpar').textContent = 'Ver todas as regiões';
@@ -314,7 +322,7 @@
       const s = estado.empresas[e.id] || {};
       return { ...e, link: s.link, lido: s.lido, abertas: [...(s.vagas || [])] };
     }), estado.mercado).map((e) => Object.assign(e, { apelido: palavras(e.nome), texto: palavras(`${e.nome} ${e.resumo} ${TIPOS[e.tipo]}`) })).sort((a, b) => a.nome.localeCompare(b.nome, 'pt-BR'));
-    vagas = empresas.flatMap((e) => e.abertas.map((v) => { const uf = estadoDe(v.local); return { ...v, empresa: e, uf, regiao: REGIAO[uf] || SEM, apelido: e.apelido, texto: palavras(`${v.titulo} ${e.nome} ${v.local}`) }; }))
+    vagas = empresas.flatMap((e) => e.abertas.map((v) => { const uf = estadoDe(v.local); return { ...v, selo: selo(v, hoje()), empresa: e, uf, regiao: REGIAO[uf] || SEM, apelido: e.apelido, texto: palavras(`${v.titulo} ${e.nome} ${v.local}`) }; }))
       .sort((a, b) => !!a.banco - !!b.banco || recente(b).localeCompare(recente(a)) || a.titulo.localeCompare(b.titulo, 'pt-BR'));
     for (const uf of [...ESTADOS].sort()) el('estado').append(new Option(uf, uf));
     for (const [id, nome] of Object.entries(TIPOS)) el('tipo').append(new Option(nome, id));

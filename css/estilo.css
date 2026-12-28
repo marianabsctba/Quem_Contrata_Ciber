@@ -52,6 +52,7 @@ select { font-size: 16px; padding: 9px 12px; max-width: 260px; }
 .lista.achadas { min-height: 0; margin-top: 24px; }
 .lista li { display: grid; grid-template-columns: 1fr auto; gap: 4px 24px; align-items: center; padding: 20px 0; border-bottom: 1px solid var(--linha); }
 .lista strong { display: block; font-size: 19px; font-weight: 600; line-height: 1.35; overflow-wrap: anywhere; }
+.selo { display: inline-block; vertical-align: 2px; padding: 1px 10px; border-radius: 99px; background: #3a0b28; color: var(--claro); font-size: 14px; font-weight: 600; white-space: nowrap; }
 .lista .linha { color: var(--fraco); font-size: 16px; }
 .lista .quem { color: var(--texto); }
 .lista .nota { color: var(--claro); font-size: 15px; }

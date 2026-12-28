@@ -39,3 +39,12 @@ teste('escolhe só o que serve e tira repetidas', () => {
   certo.deepEqual(geral.map((x) => x.url), ['https://x.com/1']);
   certo.equal(ciber.length, 2);
 });
+teste('dá o selo só para o que mudou em até 7 dias', () => {
+  const tela = require('node:fs').readFileSync(require('node:path').join(__dirname, '../js/app.js'), 'utf8');
+  const selo = new Function(`${tela.match(/ {2}function selo\(v, dia\) \{[\s\S]*?\n {2}\}/)[0]} return selo;`)(), dia = '2026-12-28';
+  certo.equal(selo({ publicada: '2026-12-21' }, dia), 'Nova');
+  certo.equal(selo({ publicada: '2026-12-20' }, dia), '');
+  certo.equal(selo({ publicada: '2024-01-01', atualizada: '2026-12-28' }, dia), 'Atualizada');
+  certo.equal(selo({ antes: '2026-12-27' }, dia), '');
+  certo.equal(selo({}, dia), '');
+});

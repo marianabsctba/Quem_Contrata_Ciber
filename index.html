@@ -40,6 +40,7 @@
 
   <div class="filtros" id="filtros-vagas">
     <button class="chip" data-filtro="ciber" aria-pressed="true">Só ciber</button>
+    <button class="chip" data-filtro="recente" aria-pressed="false">Últimos 7 dias</button>
     <button class="chip" data-filtro="entrada" aria-pressed="false">Estágio e júnior</button>
     <button class="chip" data-filtro="remoto" aria-pressed="false">Remoto</button>
     <label><span>Estado</span><select id="estado"><option value="">Todos</option></select></label>
@@ -62,7 +63,7 @@
   <details>
     <summary>De onde vêm as vagas</summary>
     <p>Um robô confere os links todo dia. Quando a empresa usa uma plataforma com lista pública, ele também lê as vagas abertas. Nas outras, o botão leva à página oficial. Além da lista, ele procura vagas de ciber em qualquer empresa na Gupy, no Sólides e no InHire.</p>
-    <p>As vagas mais recentes vêm primeiro. As datas são as que a plataforma informa. Algumas só dizem quando a vaga foi publicada, não quando foi atualizada. Vaga publicada há muito tempo pode já ter sido preenchida.</p>
+    <p>As vagas mais recentes vêm primeiro. "Nova" foi publicada nos últimos 7 dias. "Atualizada" é mais antiga, mas a empresa atualizou ou publicou de novo nesse período. O filtro "Últimos 7 dias" mostra as duas e deixa de fora as vagas sem data. As datas são as da própria vaga, informadas pela plataforma, e não as da leitura do robô. Algumas só dizem quando a vaga foi publicada, não quando foi atualizada. Vaga publicada há muito tempo pode já ter sido preenchida.</p>
     <p>A marca de ciber, estágio e júnior é tirada do título da vaga e pode errar. O mapa conta as vagas que informam cidade ou estado, conforme os filtros ligados. A vaga pode fechar entre uma leitura e outra. Estar na lista não é recomendação da empresa.</p>
   </details>
   <details>
