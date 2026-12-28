@@ -30,6 +30,12 @@ teste('concurso conhecido só atualiza o prazo; o resto entra como novo', () => 
   const conhecidos = [{ id: 'x', pci: 'PCAC', uf: 'AC' }], a = { orgao: 'PCAC - Polícia Civil', uf: 'AC', fim: '2027-01-14', prorrogado: true }, b = { orgao: 'Prefeitura Y', uf: 'SP', fim: '2027-01-20' };
   certo.deepEqual(r.separar([a, b, { ...b, fim: '2026-12-01' }], conhecidos, '2026-12-27'), { prazos: { x: { fim: '2027-01-14', prorrogado: true } }, novos: [b] });
 });
+teste('guarda o dia da notícia do concurso', () => {
+  certo.equal(r.diaDaNoticia('{"datePublished":"2026-12-21T09:54:32-03:00","dateModified":"2026-12-22"}'), '2026-12-21');
+  certo.equal(r.diaDaNoticia('sem data'), '');
+  const a = { orgao: 'PCAC', uf: 'AC', fim: '2027-01-14', noticia: '2026-12-15' };
+  certo.equal(r.separar([a], [{ id: 'x', pci: 'PCAC', uf: 'AC' }], '2026-12-27').prazos.x.noticia, '2026-12-15');
+});
 teste('lê a lista de bolsas da FAPESP e olha só o assunto do projeto', () => {
   const html = '<li class="box_col aberta area_1 sao-paulo pt"> <a href="/Control/../um-projeto/123/" class="link_col"><strong class="title">Bolsa de PD em Criptografia</strong><br><strong>Institui&ccedil;&atilde;o:</strong> USP<br><strong>Instituição:</strong> IME-USP<br> <strong>Cidade:</strong> São Paulo <br> <strong>Inscrições até:</strong> 28/12/2026<br></a></li>';
   certo.deepEqual(r.listaFapesp(html), [{ titulo: 'Bolsa de PD em Criptografia', onde: 'IME-USP', cidade: 'São Paulo', fim: '2026-12-28', link: 'https://oportunidades.fapesp.br/um-projeto/123/' }]);

@@ -3,27 +3,34 @@
   "lido": "2026-12-28",
   "prazos": {
    "anpd-2026": {
-    "fim": "2027-01-25"
+    "fim": "2027-01-25",
+    "noticia": "2026-12-21"
    },
    "cdhu-2026": {
-    "fim": "2027-02-18"
+    "fim": "2027-02-18",
+    "noticia": "2026-12-18"
    },
    "dpeam-2026": {
-    "fim": "2027-01-04"
+    "fim": "2027-01-04",
+    "noticia": "2026-11-03"
    },
    "dpepb-2026": {
     "fim": "2027-01-04",
-    "prorrogado": true
+    "prorrogado": true,
+    "noticia": "2026-11-27"
    },
    "pcac-2026": {
     "fim": "2027-01-14",
-    "prorrogado": true
+    "prorrogado": true,
+    "noticia": "2026-12-15"
    },
    "pcto-2026": {
-    "fim": "2027-02-01"
+    "fim": "2027-02-01",
+    "noticia": "2026-12-18"
    },
    "guarulhos-2026": {
-    "fim": "2027-01-20"
+    "fim": "2027-01-20",
+    "noticia": "2026-12-12"
    }
   },
   "novos": []
@@ -89,11 +96,27 @@
   "itens": [
    {
     "mural": "ufmg",
+    "titulo": "Bolsas de Iniciação Científica (IC) – Projeto de Detecção de Golpes Digitais",
+    "onde": "UFMG, Ciência da Computação",
+    "cidade": "Belo Horizonte",
+    "link": "https://dcc.ufmg.br/oportunidade/bolsas-de-iniciacao-cientifica-ic-projeto-de-deteccao-de-golpes-digitais/",
+    "publicada": "2026-08-21"
+   },
+   {
+    "mural": "ufmg",
     "titulo": "Bolsa de Pós-Doutorado – Cibersegurança",
     "onde": "UFMG, Ciência da Computação",
     "cidade": "Belo Horizonte",
     "link": "https://dcc.ufmg.br/oportunidade/bolsa-de-pos-doutorado-vagas-abertas-em-ciberseguranca/",
     "publicada": "2024-06-03"
+   },
+   {
+    "mural": "ufmg",
+    "titulo": "Bolsa de pesquisa – Mestrando (Direito) – Segurança Cibernética e LGPD no Combate ao Crime Organizado – Projeto GSI/MPMG",
+    "onde": "UFMG, Ciência da Computação",
+    "cidade": "Belo Horizonte",
+    "link": "https://dcc.ufmg.br/oportunidade/bolsa-de-pesquisa-mestrando-direito-seguranca-cibernetica-e-lgpd-no-combate-ao-crime-organizado-projeto-gsi-mpmg/",
+    "publicada": "2025-09-11"
    },
    {
     "mural": "ufmg",
@@ -105,27 +128,11 @@
    },
    {
     "mural": "ufmg",
-    "titulo": "Bolsas de Iniciação Científica (IC) – Projeto de Detecção de Golpes Digitais",
-    "onde": "UFMG, Ciência da Computação",
-    "cidade": "Belo Horizonte",
-    "link": "https://dcc.ufmg.br/oportunidade/bolsas-de-iniciacao-cientifica-ic-projeto-de-deteccao-de-golpes-digitais/",
-    "publicada": "2026-08-21"
-   },
-   {
-    "mural": "ufmg",
     "titulo": "Bolsa de pesquisa – Graduando – Segurança Cibernética no Combate ao Crime Organizado – Programa Capacidades Analíticas – Projeto DCC/UFMG – GSI/MPMG",
     "onde": "UFMG, Ciência da Computação",
     "cidade": "Belo Horizonte",
     "link": "https://dcc.ufmg.br/oportunidade/bolsa-de-pesquisa-graduando-seguranca-cibernetica-no-combate-ao-crime-organizado-programa-capacidades-analiticas-projeto-dcc-ufmg-gsi-mpmg/",
     "publicada": "2026-02-12"
-   },
-   {
-    "mural": "ufmg",
-    "titulo": "Bolsa de pesquisa – Mestrando (Direito) – Segurança Cibernética e LGPD no Combate ao Crime Organizado – Projeto GSI/MPMG",
-    "onde": "UFMG, Ciência da Computação",
-    "cidade": "Belo Horizonte",
-    "link": "https://dcc.ufmg.br/oportunidade/bolsa-de-pesquisa-mestrando-direito-seguranca-cibernetica-e-lgpd-no-combate-ao-crime-organizado-projeto-gsi-mpmg/",
-    "publicada": "2025-09-11"
    },
    {
     "mural": "icmc",
@@ -194,7 +201,7 @@
     "link": "ok"
    },
    "guarulhos-2026": {
-    "link": "sem-leitura"
+    "link": "ok"
    },
    "dpepb-2026": {
     "link": "ok"
@@ -203,7 +210,7 @@
     "link": "ok"
    },
    "tjes-2027": {
-    "link": "sem-leitura"
+    "link": "ok"
    },
    "cissa": {
     "link": "ok"
@@ -229,7 +236,7 @@
     "link": "ok"
    },
    "bradesco-usp": {
-    "link": "sem-leitura"
+    "link": "ok"
    },
    "bb-unb": {
     "link": "ok"
@@ -247,7 +254,7 @@
     "link": "ok"
    },
    "tempest-ufpe": {
-    "link": "sem-leitura"
+    "link": "ok"
    },
    "motorola-uea": {
     "link": "ok"

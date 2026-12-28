@@ -76,8 +76,8 @@ function separar(achados, conhecidos, hoje) {
   for (const a of achados) {
     const c = conhecidos.find((k) => k.pci && k.uf === a.uf && simples(a.orgao).startsWith(simples(k.pci)));
     if (c) {
-      const { fim, prorrogado, suspenso } = a, antes = prazos[c.id];
-      if (!antes || (fim || '') > (antes.fim || '')) prazos[c.id] = { ...(fim && { fim }), ...(prorrogado && { prorrogado }), ...(suspenso && { suspenso }) };
+      const { fim, prorrogado, suspenso, noticia } = a, antes = prazos[c.id];
+      if (!antes || (fim || '') > (antes.fim || '')) prazos[c.id] = { ...(fim && { fim }), ...(prorrogado && { prorrogado }), ...(suspenso && { suspenso }), ...(noticia && { noticia }) };
     } else if (a.suspenso || a.fim >= hoje) novos.push(a);
   }
   return { prazos, novos };
@@ -89,7 +89,10 @@ async function lerPagina(url, erro) {
   return r.texto;
 }
 
-async function concursos(conhecidos, hoje) {
+/* Dia da notícia do concurso, escrito na página dela. O PCI troca a data quando refaz a notícia, como na prorrogação. */
+const diaDaNoticia = (html) => (html.match(/"datePublished":\s*"(20\d\d-\d\d-\d\d)/) || [])[1] || '';
+
+async function concursos(conhecidos, hoje, antes = {}) {
   const abertos = abertosPci(await lerPagina(`${PCI}/concursos/`, 'PCI sem lista'));
   if (abertos.size < 50) throw new Error(`PCI com só ${abertos.size} concursos: a página mudou`);
   const porUrl = new Map();
@@ -105,7 +108,15 @@ async function concursos(conhecidos, hoje) {
       porUrl.set(url, item);
     }
   });
-  return separar([...porUrl.values()].sort((a, b) => a.link.localeCompare(b.link)), conhecidos, hoje);
+  await emFila([...porUrl.values()], 3, async (item) => {
+    const noticia = diaDaNoticia((await buscar(item.link)).texto || '');
+    if (noticia && noticia <= hoje) item.noticia = noticia;
+  });
+  const feito = separar([...porUrl.values()].sort((a, b) => a.link.localeCompare(b.link)), conhecidos, hoje);
+  /* Se a notícia não abriu hoje, fica o dia lido antes. */
+  for (const [id, p] of Object.entries(feito.prazos)) if (!p.noticia && antes.prazos?.[id]?.noticia) p.noticia = antes.prazos[id].noticia;
+  for (const n of feito.novos) { const a = antes.novos?.find((x) => x.link === n.link); if (!n.noticia && a?.noticia) n.noticia = a.noticia; }
+  return feito;
 }
 
 function listaFapesp(html) {
@@ -378,7 +389,7 @@ async function atualizarPublicos() {
   const antes = fs.existsSync(SAIDA) ? JSON.parse(fs.readFileSync(SAIDA, 'utf8')) : {};
   const hoje = new Date().toLocaleDateString('sv-SE', { timeZone: 'America/Sao_Paulo' }), depois = {};
   const tarefas = {
-    concursos: () => concursos(listaC, hoje),
+    concursos: () => concursos(listaC, hoje, antes.concursos),
     bolsas: () => bolsas(hoje),
     murais: () => murais(hoje, antes.murais),
     paginas: async () => ({ itens: await paginas([...listaC, ...listaP], antes.paginas?.itens || {}) }),
@@ -392,5 +403,5 @@ async function atualizarPublicos() {
   fs.writeFileSync(SAIDA, JSON.stringify(depois, null, 1) + '\n');
 }
 
-module.exports = { limpar, cargoDeCiber, temaDeCiber, noticiaDeParceria, prazoPci, comoTitulo, abertosPci, cargosPci, separar, listaFapesp, muralUfmg, muralIcmc, muralUnb, muralSmartness, detalheSmartness, muralUfrn, editalUfrn, publicadaEm, muralCnpq, muralRnp, muralIacr, vagaNoSite, vagasDoSite, prazoNoTexto, murais, MURAIS, SITES, FONTES, assuntoFapesp, PRAZOS, itensRss, atualizarPublicos };
+module.exports = { limpar, cargoDeCiber, temaDeCiber, noticiaDeParceria, prazoPci, comoTitulo, abertosPci, cargosPci, diaDaNoticia, separar, listaFapesp, muralUfmg, muralIcmc, muralUnb, muralSmartness, detalheSmartness, muralUfrn, editalUfrn, publicadaEm, muralCnpq, muralRnp, muralIacr, vagaNoSite, vagasDoSite, prazoNoTexto, murais, MURAIS, SITES, FONTES, assuntoFapesp, PRAZOS, itensRss, atualizarPublicos };
 if (require.main === module) atualizarPublicos().then(() => process.exit(0));
