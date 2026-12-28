@@ -48,6 +48,31 @@ teste('separa os anúncios do mural do ICMC', () => {
   certo.deepEqual(r.muralIcmc(html), [{ titulo: 'PhD in Quantum-Safe Security: QKD', onde: 'CIn/UFPE', cidade: 'Montreal, Canadá', fim: '2027-01-10', link: 'https://www.icmc.usp.br/oportunidades/bolsas' }]);
   certo.ok(r.temaDeCiber('PhD in Quantum-Safe Security') && r.temaDeCiber('Projeto de Detecção de Golpes Digitais'));
 });
+teste('lê só as chamadas vigentes da UnB', () => {
+  const c = (situacao, n, tema) => `<div class="elementor e-loop-item e-loop-item-1 chamada situacao_chamada-${situacao}" data-x="1"><span>Vigente</span><h3 class="t">Chamada ${n}</h3><div>Pesquisadores para o projeto ${n}. Fluxo contínuo: inscrições por e-mail.</div>Início das inscrições 02/11/2026 Prazo das inscrições 30/06/2028 Objeto ${tema}<a href="https://www.latitude.unb.br/wp-content/uploads/2026/12/${n}.pdf">Baixar</a></div>`;
+  const lidas = r.muralUnb(c('vigentes', 'A', 'segurança cibernética') + c('vigentes', 'B', 'saúde') + c('concluidas', 'C', 'segurança cibernética'));
+  certo.deepEqual(lidas.map((b) => [b.titulo, b.resumo, b.fim, b.ciber, b.link.slice(-5)]), [['Chamada A', 'Pesquisadores para o projeto A.', '2028-06-30', true, 'A.pdf'], ['Chamada B', 'Pesquisadores para o projeto B.', '2028-06-30', false, 'B.pdf']]);
+});
+teste('lê as vagas abertas do Smartness', () => {
+  const v = (n, tipo, t) => `<article class="x"><a class="elementor-post-info__terms-list-item">${tipo}</a><p class="elementor-heading-title elementor-size-default"><a href="https://smartness2030.tech/opportunities/${n}/">${t}</a></p></article>`;
+  const lidas = r.muralSmartness(`Open Opportunities${v('a', 'MSc', 'Using fuzzing to detect 5G vulnerabilities')}${v('b', 'PhD', 'Vehicular networks')}Closed Opportunities${v('c', 'PhD', 'Old')}`);
+  certo.deepEqual(lidas.map((b) => [b.titulo, r.temaDeCiber(b.titulo)]), [['Mestrado: Using fuzzing to detect 5G vulnerabilities', true], ['Doutorado: Vehicular networks', false]]);
+  certo.deepEqual(r.detalheSmartness('Location: São Paulo Funding: FAPESP', [{ link: 'x', date: '2023-10-27T19:13:51' }], 'x'), { cidade: 'São Paulo', nota: 'Anúncio de 2023, ainda na lista de vagas abertas. Confirme antes.' });
+});
+teste('lê os editais da UFRN e ignora o menu de outros editais', () => {
+  const html = '<a class="x" href="/portal/visualizar/887"> <span class="badge y">001/2026 - PROJETO AI4 CYBER GRTID</span><h5>PROCESSO</h5><span>Inscrições até 26/09/2026</span></a>';
+  certo.deepEqual(r.muralUfrn(html), [{ titulo: 'Edital 001/2026 - PROJETO AI4 CYBER GRTID', onde: 'UFRN, Instituto Metrópole Digital', cidade: 'Natal', fim: '2026-09-26', link: 'https://www.metropoledigital.ufrn.br/portal/visualizar/887' }]);
+  certo.ok(!r.temaDeCiber(r.editalUfrn('<p>Projeto de IA</p> Outros Editais <p>Cibersegurança</p>')));
+});
+teste('mural fora do ar guarda a leitura anterior por até 7 dias', async () => {
+  const guardado = globalThis.fetch;
+  globalThis.fetch = async (u) => new Response(String(u).includes('icmc') ? 'Bolsas' : 'erro', { status: String(u).includes('icmc') ? 200 : 404 });
+  try {
+    const antes = { fontes: { ufmg: '2026-12-25', unb: '2026-12-01' }, itens: [{ mural: 'ufmg', titulo: 'a' }, { mural: 'unb', titulo: 'b' }] };
+    const d = await r.murais('2026-12-28', antes);
+    certo.deepEqual([d.fontes, d.itens], [{ ufmg: '2026-12-25', icmc: '2026-12-28' }, [{ mural: 'ufmg', titulo: 'a' }]]);
+  } finally { globalThis.fetch = guardado; }
+});
 teste('acha o prazo na página do programa', () => {
   certo.deepEqual(r.PRAZOS.google('Applications open March 5, 2026 Applications close April 30, 2026 Notification'), { inicio: '2026-03-05', fim: '2026-04-30' });
   certo.deepEqual(r.PRAZOS.bloomberg('with all the necessary documents by Friday, July 17, 2026 (11:59 PM AoE)'), { fim: '2026-07-17' });
@@ -66,6 +91,6 @@ teste('toda parceria tem fonte segura, e o que o robô gravou aponta só para as
   for (const p of Object.values(feito.concursos.prazos)) certo.ok(p.suspenso || dia.test(p.fim));
   for (const n of feito.concursos.novos) certo.ok(n.link.startsWith('https://www.pciconcursos.com.br/noticias/') && n.cargos.length && (n.suspenso || dia.test(n.fim)), n.link);
   for (const b of feito.bolsas.itens) certo.ok(b.link.startsWith('https://oportunidades.fapesp.br/') && dia.test(b.fim), b.link);
-  for (const b of feito.murais.itens) certo.ok(b.titulo && /^https:\/\/(dcc\.ufmg\.br|www\.icmc\.usp\.br)\//.test(b.link) && (!b.fim || dia.test(b.fim)), b.link);
+  for (const b of feito.murais.itens) certo.ok(b.titulo && /^https:\/\/(dcc\.ufmg\.br|www\.icmc\.usp\.br|www\.latitude\.unb\.br|smartness2030\.tech|www\.metropoledigital\.ufrn\.br)\//.test(b.link) && (!b.fim || dia.test(b.fim)), b.link);
   for (const n of feito.noticias.itens) certo.ok(/^https:\/\/((www\.)?clavis\.com\.br|www\.poli\.usp\.br|convergenciadigital\.com\.br|dc\.ufc\.br)\//.test(n.link) && dia.test(n.dia), n.link);
 });

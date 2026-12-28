@@ -1,6 +1,6 @@
 {
  "concursos": {
-  "lido": "2026-12-27",
+  "lido": "2026-12-28",
   "prazos": {
    "anpd-2026": {
     "fim": "2027-01-25"
@@ -29,60 +29,108 @@
   "novos": []
  },
  "bolsas": {
-  "lido": "2026-12-27",
+  "lido": "2026-12-28",
   "olhadas": 98,
   "itens": []
  },
  "murais": {
-  "lido": "2026-12-27",
-  "olhadas": 30,
+  "lido": "2026-12-28",
+  "fontes": {
+   "ufmg": "2026-12-28",
+   "icmc": "2026-12-28",
+   "unb": "2026-12-28",
+   "smartness": "2026-12-28",
+   "ufrn": "2026-12-28"
+  },
+  "olhadas": 56,
   "itens": [
    {
-    "titulo": "Bolsas de Iniciação Científica (IC) – Projeto de Detecção de Golpes Digitais",
-    "onde": "UFMG, Ciência da Computação",
-    "cidade": "Belo Horizonte",
-    "link": "https://dcc.ufmg.br/oportunidade/bolsas-de-iniciacao-cientifica-ic-projeto-de-deteccao-de-golpes-digitais/"
-   },
-   {
-    "titulo": "Bolsa de pesquisa – Mestrando (Direito) – Segurança Cibernética e LGPD no Combate ao Crime Organizado – Projeto GSI/MPMG",
-    "onde": "UFMG, Ciência da Computação",
-    "cidade": "Belo Horizonte",
-    "link": "https://dcc.ufmg.br/oportunidade/bolsa-de-pesquisa-mestrando-direito-seguranca-cibernetica-e-lgpd-no-combate-ao-crime-organizado-projeto-gsi-mpmg/"
-   },
-   {
-    "titulo": "Bolsa de pesquisa – Graduando – Segurança Cibernética no Combate ao Crime Organizado – Programa Capacidades Analíticas – Projeto DCC/UFMG – GSI/MPMG",
-    "onde": "UFMG, Ciência da Computação",
-    "cidade": "Belo Horizonte",
-    "link": "https://dcc.ufmg.br/oportunidade/bolsa-de-pesquisa-graduando-seguranca-cibernetica-no-combate-ao-crime-organizado-programa-capacidades-analiticas-projeto-dcc-ufmg-gsi-mpmg/"
-   },
-   {
-    "titulo": "Bolsa de Pós-Doutorado – Cibersegurança",
-    "onde": "UFMG, Ciência da Computação",
-    "cidade": "Belo Horizonte",
-    "link": "https://dcc.ufmg.br/oportunidade/bolsa-de-pos-doutorado-vagas-abertas-em-ciberseguranca/"
-   },
-   {
+    "mural": "ufmg",
     "titulo": "Postdoctoral Fellowship – Open Positions in Cybersecurity",
     "onde": "UFMG, Ciência da Computação",
     "cidade": "Belo Horizonte",
     "link": "https://dcc.ufmg.br/oportunidade/postdoctoral-fellowship-open-positions-in-cybersecurity/"
    },
    {
+    "mural": "ufmg",
+    "titulo": "Bolsas de Iniciação Científica (IC) – Projeto de Detecção de Golpes Digitais",
+    "onde": "UFMG, Ciência da Computação",
+    "cidade": "Belo Horizonte",
+    "link": "https://dcc.ufmg.br/oportunidade/bolsas-de-iniciacao-cientifica-ic-projeto-de-deteccao-de-golpes-digitais/"
+   },
+   {
+    "mural": "ufmg",
+    "titulo": "Bolsa de pesquisa – Mestrando (Direito) – Segurança Cibernética e LGPD no Combate ao Crime Organizado – Projeto GSI/MPMG",
+    "onde": "UFMG, Ciência da Computação",
+    "cidade": "Belo Horizonte",
+    "link": "https://dcc.ufmg.br/oportunidade/bolsa-de-pesquisa-mestrando-direito-seguranca-cibernetica-e-lgpd-no-combate-ao-crime-organizado-projeto-gsi-mpmg/"
+   },
+   {
+    "mural": "ufmg",
+    "titulo": "Bolsa de pesquisa – Graduando – Segurança Cibernética no Combate ao Crime Organizado – Programa Capacidades Analíticas – Projeto DCC/UFMG – GSI/MPMG",
+    "onde": "UFMG, Ciência da Computação",
+    "cidade": "Belo Horizonte",
+    "link": "https://dcc.ufmg.br/oportunidade/bolsa-de-pesquisa-graduando-seguranca-cibernetica-no-combate-ao-crime-organizado-programa-capacidades-analiticas-projeto-dcc-ufmg-gsi-mpmg/"
+   },
+   {
+    "mural": "ufmg",
+    "titulo": "Bolsa de Pós-Doutorado – Cibersegurança",
+    "onde": "UFMG, Ciência da Computação",
+    "cidade": "Belo Horizonte",
+    "link": "https://dcc.ufmg.br/oportunidade/bolsa-de-pos-doutorado-vagas-abertas-em-ciberseguranca/"
+   },
+   {
+    "mural": "icmc",
     "titulo": "Pesquisador(a) Principal com Bolsa PE/FAPESP (PIPE) - segurança, criptografia aplicada e sistemas distribuídos",
     "onde": "AdLoop (ADL Tecnologia Ltda.)",
     "cidade": "Híbrido - Rio Claro / Santa Gertrudes - SP",
     "link": "https://www.icmc.usp.br/oportunidades/bolsas"
    },
    {
+    "mural": "icmc",
     "titulo": "Fully Funded PhD Position in Quantum-Safe Security: QKD and Post-Quantum Cryptography",
     "onde": "CIn/UFPE",
     "cidade": "Montreal, Canadá",
     "link": "https://www.icmc.usp.br/oportunidades/bolsas"
+   },
+   {
+    "mural": "unb",
+    "titulo": "Chamada Pública COAF nº 001/2026",
+    "onde": "UnB, laboratório LATITUDE",
+    "cidade": "Brasília",
+    "resumo": "Seleção de pesquisadores (PD&I, apoio técnico, apoio operacional e bolsa de graduação) para o projeto LATITUDE/UnB–COAF em Prevenção à Lavagem de Dinheiro.",
+    "fim": "2028-06-30",
+    "nota": "Segurança é um dos temas do projeto. Veja no edital quem pode concorrer.",
+    "link": "https://www.latitude.unb.br/wp-content/uploads/2026/12/CHAMADA-PUBLICA-COAF-No-001-2026.pdf"
+   },
+   {
+    "mural": "smartness",
+    "titulo": "Doutorado: Trustable devices communication and efficient cybersecurity mechanisms in 5G and B5G",
+    "onde": "Centro de pesquisa Smartness",
+    "link": "https://smartness2030.tech/opportunities/trustable-devices-communication-and-efficient-cybersecurity-mechanisms-in-5g-and-b5g/",
+    "cidade": "São Paulo, SP",
+    "nota": "Anúncio de 2023, ainda na lista de vagas abertas. Confirme antes."
+   },
+   {
+    "mural": "smartness",
+    "titulo": "Mestrado: Intrusion Detection in future networks powered by machine learning with legal regulations compliance",
+    "onde": "Centro de pesquisa Smartness",
+    "link": "https://smartness2030.tech/opportunities/intrusion-detection-in-future-networks-powered-by-machine-learning-with-legal-regulations-compliance-2/",
+    "cidade": "São Paulo",
+    "nota": "Anúncio de 2023, ainda na lista de vagas abertas. Confirme antes."
+   },
+   {
+    "mural": "smartness",
+    "titulo": "Mestrado: Using fuzzing to detect 5G and B5G network vulnerabilities sustainably",
+    "onde": "Centro de pesquisa Smartness",
+    "link": "https://smartness2030.tech/opportunities/intrusion-detection-in-future-networks-powered-by-machine-learning-with-legal-regulations-compliance/",
+    "cidade": "São Paulo",
+    "nota": "Anúncio de 2023, ainda na lista de vagas abertas. Confirme antes."
    }
   ]
  },
  "paginas": {
-  "lido": "2026-12-27",
+  "lido": "2026-12-28",
   "itens": {
    "anpd-2026": {
     "link": "ok"
@@ -94,10 +142,10 @@
     "link": "ok"
    },
    "cdhu-2026": {
-    "link": "ok"
+    "link": "sem-leitura"
    },
    "guarulhos-2026": {
-    "link": "sem-leitura"
+    "link": "ok"
    },
    "dpepb-2026": {
     "link": "ok"
@@ -106,7 +154,7 @@
     "link": "ok"
    },
    "tjes-2027": {
-    "link": "sem-leitura"
+    "link": "ok"
    },
    "cissa": {
     "link": "ok"
@@ -132,7 +180,7 @@
     "link": "ok"
    },
    "bradesco-usp": {
-    "link": "sem-leitura"
+    "link": "ok"
    },
    "bb-unb": {
     "link": "ok"
@@ -150,7 +198,7 @@
     "link": "ok"
    },
    "tempest-ufpe": {
-    "link": "sem-leitura"
+    "link": "ok"
    },
    "motorola-uea": {
     "link": "ok"
@@ -173,7 +221,7 @@
   }
  },
  "noticias": {
-  "lido": "2026-12-27",
+  "lido": "2026-12-28",
   "itens": [
    {
     "titulo": "Evento reúne universidades e Clavis para discutir tópicos emergentes em cibersegurança",

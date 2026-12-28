@@ -154,7 +154,7 @@
   function juntarPesquisa(lista, { bolsas, murais, paginas, noticias }) {
     const lidas = paginas?.itens || {}, dia = hoje();
     return [
-      ...[...(bolsas?.itens || []), ...(murais?.itens || [])].filter((b) => !b.fim || b.fim >= dia).map((b) => ({ grupo: 'aberta', empresa: b.titulo, com: b.onde, resumo: b.cidade, fim: b.fim, nota: b.fim ? '' : 'Sem data-limite no mural. Confirme se a vaga continua aberta.', link: b.link, botao: 'Ver a vaga' })),
+      ...[...(bolsas?.itens || []), ...(murais?.itens || [])].filter((b) => !b.fim || b.fim >= dia).map((b) => ({ grupo: 'aberta', empresa: b.titulo, com: b.onde, resumo: [b.cidade, b.resumo].filter(Boolean).join('. '), fim: b.fim, nota: b.nota ? b.nota : b.fim ? '' : 'Sem data-limite no mural. Confirme se a vaga continua aberta.', link: b.link, botao: 'Ver a vaga' })),
       ...lista.map((p) => { const l = lidas[p.id] || {}; return { ...p, ...(l.fim && { fim: l.fim, inicio: l.inicio }), link404: l.link === 'quebrado' }; }),
       ...(noticias?.itens || []).map((n) => ({ grupo: 'noticia', empresa: n.titulo, com: n.fonte, resumo: data(n.dia), link: n.link, botao: 'Ler notícia' })),
     ].map((p) => ({ ...p, apelido: palavras(p.empresa), texto: palavras(`${p.empresa} ${p.com || ''} ${p.resumo || ''} ${p.uf || ''} ${NOMES[p.uf] || ''} ${GRUPOS[p.grupo]}`) }));

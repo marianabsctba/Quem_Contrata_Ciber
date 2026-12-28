@@ -9,6 +9,7 @@ const { paginaInexistente } = require('./filtros');
 const PASTA = path.join(__dirname, '..', 'dados'), SAIDA = path.join(PASTA, 'publicos.json');
 const PCI = 'https://www.pciconcursos.com.br', FAPESP = 'https://oportunidades.fapesp.br/';
 const UFMG = 'https://dcc.ufmg.br', ICMC = 'https://www.icmc.usp.br/oportunidades/bolsas';
+const UNB = 'https://www.latitude.unb.br/?page_id=19261', UFRN = 'https://www.metropoledigital.ufrn.br', SMARTNESS = 'https://smartness2030.tech/';
 const TERMOS = ['seguranca-da-informacao', 'seguranca-de-dados', 'seguranca-cibernetica', 'ciberseguranca', 'cibernetica', 'seguranca-digital', 'seguranca-de-redes', 'informatica-forense', 'computacao-forense', 'perito-informatica', 'perito-computacao', 'perito-sistemas', 'protecao-de-dados', 'privacidade', 'encarregado-de-dados'];
 const NOTICIAS = [
   ['Clavis', 'https://clavis.com.br/?s=universidade&feed=rss2'],
@@ -30,7 +31,7 @@ const simples = (t) => limpar(t).normalize('NFD').replace(/[\u0300-\u036f]/g, ''
 
 const CARGO = /ciber|seguranca d[aeo]s? (informac|dados|ti\b|redes?\b|sistemas)|seguranca digital|(informatica|computa|digital|sistemas).*forense|forense.*(informatica|computa|digital)|perito.*(informatica|computa|sistemas)|protecao de dados|encarregado.*dados|privacidade/;
 const cargoDeCiber = (t) => CARGO.test(simples(t)) && !/professor formador|do trabalho|trafego/.test(simples(t));
-const PESQUISA = /ciberseg|cybersec|seguranca (cibern|computac|digital|d[aeo]s? (informac|dados|redes?\b|software|sistemas))|criptogra|malware|privacidade|forense digital|computacao forense|golpes digitais|quantum-safe|post-quantum/;
+const PESQUISA = /ciberseg|cybersec|seguranca (cibern|computac|digital|d[aeo]s? (informac|dados|redes?\b|software|sistemas))|criptogra|malware|privacidade|forense digital|computacao forense|golpes digitais|quantum-safe|post-quantum|intrusion detection|fuzzing|\bcyber\b/;
 const temaDeCiber = (t) => PESQUISA.test(simples(t));
 const noticiaDeParceria = (t) => temaDeCiber(t) && /parceri|universidade|bolsas? (de|para) (pesquisa|mestrado|doutorado|iniciacao)|residencia|\balun[oa]s?\b|pesquisador|projeto de pesquisa|centro de pesquisa|laboratorio|convenio/.test(simples(t));
 
@@ -149,13 +150,68 @@ function prazoMural(t) {
   const m = t.match(/(\d{2})\/(\d{2})\/(20\d\d)/);
   return m ? { fim: `${m[3]}-${m[2]}-${m[1]}` } : {};
 }
-async function murais(hoje) {
-  const [ufmg, icmc] = await Promise.all([lerPagina(`${UFMG}/oportunidades/`, 'mural da UFMG'), lerPagina(ICMC, 'mural do ICMC')]);
-  const listas = [muralUfmg(ufmg), muralIcmc(icmc)];
-  if (!listas[0].length) throw new Error('mural da UFMG vazio: a página mudou');
-  /* O mural do ICMC pode ficar vazio de verdade, mas o título da página tem de estar lá. */
-  if (!listas[1].length && !/Bolsas/.test(icmc)) throw new Error('mural do ICMC: a página mudou');
-  return { olhadas: listas.flat().length, itens: listas.flat().filter((b) => temaDeCiber(b.titulo) || /seguranca, criptografia/.test(simples(b.titulo))).filter((b) => !b.fim || b.fim >= hoje) };
+/* LATITUDE, da UnB: chamadas com inscrição contínua. O tema aparece no texto da chamada, não no título. */
+function muralUnb(html) {
+  return html.split(/class="[^"]*\be-loop-item-\d+/).slice(1).filter((b) => /^[^"]*situacao_chamada-vigentes/.test(b)).map((b) => {
+    const t = limpar(b.replace(/^[^>]*>/, '')), titulo = limpar((b.match(/<h3[\s\S]*?<\/h3>/) || [])[0]);
+    return { titulo, onde: 'UnB, laboratório LATITUDE', cidade: 'Brasília', resumo: (t.split(titulo)[1] || '').split(/Fluxo contínuo|Início das inscrições/)[0].trim(), ...prazoMural((t.match(/Prazo das inscrições (\S+)/) || [])[1] || ''),
+      ciber: temaDeCiber(t), nota: 'Segurança é um dos temas do projeto. Veja no edital quem pode concorrer.', link: (b.match(/href="(https:\/\/www\.latitude\.unb\.br\/wp-content\/uploads\/[^"]+\.pdf)"/) || [])[1] || UNB };
+  }).filter((b) => b.titulo);
+}
+/* Centro Smartness: Unicamp, USP e outras. Só o bloco das vagas abertas. */
+function muralSmartness(html) {
+  const i = html.indexOf('Open Opportunities'), f = html.indexOf('Closed Opportunities');
+  if (i < 0 || f < i) return [];
+  return html.slice(i, f).split('<article').slice(1).map((b) => {
+    const m = b.match(/<p class="elementor-heading-title[^>]*><a href="(https:\/\/smartness2030\.tech\/opportunities\/[\w-]+\/)">([\s\S]*?)<\/a>/), nivel = limpar((b.match(/terms-list-item">([^<]*)/) || [])[1]);
+    return m && { titulo: `${{ PhD: 'Doutorado', MSc: 'Mestrado', 'Post-doc': 'Pós-doutorado' }[nivel] || nivel}: ${limpar(m[2])}`, onde: 'Centro de pesquisa Smartness', link: m[1] };
+  }).filter(Boolean);
+}
+/* A página não mostra a data do anúncio; ela vem da lista pública do próprio site. */
+function detalheSmartness(html, lista, link) {
+  const cidade = (limpar(html).match(/Location: (.{2,40}?) Funding:/) || [])[1], desde = lista.find((x) => x.link === link)?.date;
+  return { ...(cidade && { cidade }), ...(desde && { nota: `Anúncio de ${desde.slice(0, 4)}, ainda na lista de vagas abertas. Confirme antes.` }) };
+}
+/* Instituto Metrópole Digital, da UFRN: o tema só aparece na página de cada edital. */
+function muralUfrn(html) {
+  return [...html.matchAll(/<a [^>]*href="(\/portal\/visualizar\/\d+)">([\s\S]*?)<\/a>/g)].map(([, caminho, b]) => {
+    const edital = limpar((b.match(/<span class="badge[^>]*>([\s\S]*?)<\/span>/) || [])[1]);
+    return { titulo: `Edital ${edital}`, onde: 'UFRN, Instituto Metrópole Digital', cidade: 'Natal', ...prazoMural(limpar(b)), link: UFRN + caminho, edital };
+  }).filter((b) => b.edital && b.fim).map(({ edital, ...b }) => b);
+}
+const editalUfrn = (html) => limpar(html.replace(/<(script|style)[\s\S]*?<\/\1>/g, ' ')).split('Outros Editais')[0];
+
+const ciberNoTitulo = (b) => temaDeCiber(b.titulo) || /seguranca, criptografia/.test(simples(b.titulo));
+const MURAIS = {
+  ufmg: { url: `${UFMG}/oportunidades/`, ler: muralUfmg },
+  icmc: { url: ICMC, ler: muralIcmc, vazio: /Bolsas/ },
+  unb: { url: UNB, ler: muralUnb, vazio: /Chamadas Públicas/ },
+  smartness: { url: SMARTNESS + 'opportunities/', ler: muralSmartness, detalhe: async (b) => Object.assign(b, detalheSmartness((await buscar(b.link)).texto, JSON.parse(await lerPagina(SMARTNESS + 'wp-json/wp/v2/opportunities?per_page=100&_fields=date,link', 'datas do Smartness')), b.link)) },
+  ufrn: { url: `${UFRN}/portal/editais`, ler: muralUfrn, abrir: async (b) => temaDeCiber(editalUfrn(await lerPagina(b.link, 'edital da UFRN'))) },
+};
+/* Cada mural é lido sozinho: se um cair, ficam as vagas da última leitura dele, por até 7 dias. */
+async function murais(hoje, antes = {}) {
+  const lidos = {}, itens = [], limite = new Date(Date.parse(hoje) - 7 * 864e5).toISOString().slice(0, 10);
+  let olhadas = 0;
+  const partes = await Promise.all(Object.entries(MURAIS).map(async ([mural, m]) => {
+    try {
+      const html = await lerPagina(m.url, 'sem leitura'), lista = m.ler(html), ficam = [];
+      if (!lista.length && !m.vazio?.test(html)) throw new Error('a página mudou');
+      for (const b of lista.filter((b) => !b.fim || b.fim >= hoje)) if (b.ciber || ciberNoTitulo(b) || await m.abrir?.(b)) ficam.push(b);
+      for (const b of ficam) { delete b.ciber; await m.detalhe?.(b); }
+      olhadas += lista.length;
+      lidos[mural] = hoje;
+      return ficam.map((b) => ({ mural, ...b }));
+    } catch (erro) {
+      console.log(`mural ${mural}: ${erro.message}; fica a leitura anterior`);
+      if (!(antes.fontes?.[mural] >= limite)) return [];
+      lidos[mural] = antes.fontes[mural];
+      return antes.itens.filter((b) => b.mural === mural);
+    }
+  }));
+  if (!Object.values(lidos).includes(hoje)) throw new Error('nenhum mural respondeu');
+  itens.push(...partes.flat());
+  return { fontes: Object.fromEntries(Object.keys(MURAIS).filter((n) => lidos[n]).map((n) => [n, lidos[n]])), olhadas, itens };
 }
 
 const diaIngles = (t) => { const m = t.match(/([A-Z][a-z]+) (\d{1,2}), (20\d\d)/), mes = m ? MESES.indexOf(m[1].toLowerCase()) + 1 : 0; return mes ? `${m[3]}-${String(mes).padStart(2, '0')}-${m[2].padStart(2, '0')}` : ''; };
@@ -207,7 +263,7 @@ async function atualizarPublicos() {
   const tarefas = {
     concursos: () => concursos(listaC, hoje),
     bolsas: () => bolsas(hoje),
-    murais: () => murais(hoje),
+    murais: () => murais(hoje, antes.murais),
     paginas: async () => ({ itens: await paginas([...listaC, ...listaP], antes.paginas?.itens || {}) }),
     noticias: () => noticias(listaP, hoje),
   };
@@ -219,5 +275,5 @@ async function atualizarPublicos() {
   fs.writeFileSync(SAIDA, JSON.stringify(depois, null, 1) + '\n');
 }
 
-module.exports = { limpar, cargoDeCiber, temaDeCiber, noticiaDeParceria, prazoPci, comoTitulo, abertosPci, cargosPci, separar, listaFapesp, muralUfmg, muralIcmc, assuntoFapesp, PRAZOS, itensRss, atualizarPublicos };
+module.exports = { limpar, cargoDeCiber, temaDeCiber, noticiaDeParceria, prazoPci, comoTitulo, abertosPci, cargosPci, separar, listaFapesp, muralUfmg, muralIcmc, muralUnb, muralSmartness, detalheSmartness, muralUfrn, editalUfrn, murais, MURAIS, assuntoFapesp, PRAZOS, itensRss, atualizarPublicos };
 if (require.main === module) atualizarPublicos().then(() => process.exit(0));
