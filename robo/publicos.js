@@ -278,6 +278,8 @@ const FONTES = [...Object.keys(MURAIS), ...Object.keys(SITES)];
 async function murais(hoje, antes = {}) {
   const lidos = {}, itens = [], limite = diasAntes(hoje, 7), partes = {};
   let olhadas = 0;
+  const falhas = [];
+  let ultima = false;
   const ler = async (mural) => {
     try {
       if (SITES[mural]) {
@@ -295,6 +297,8 @@ async function murais(hoje, antes = {}) {
       lidos[mural] = hoje;
       return ficam.map((b) => ({ mural, ...b }));
     } catch (erro) {
+      falhas.push(mural);
+      if (!ultima) return [];
       console.log(`mural ${mural}: ${erro.message}; fica a leitura anterior`);
       if (!(antes.fontes?.[mural] >= limite)) return [];
       lidos[mural] = antes.fontes[mural];
@@ -302,7 +306,12 @@ async function murais(hoje, antes = {}) {
     }
   };
   await emFila(FONTES, 10, async (n) => { partes[n] = await ler(n); });
-  if (!Object.values(lidos).includes(hoje)) throw new Error('nenhum mural respondeu');
+  /* Quem falhou ganha uma segunda chance, com menos gente ao mesmo tempo. */
+  const deNovo = falhas.splice(0);
+  ultima = true;
+  await emFila(deNovo, 4, async (n) => { partes[n] = await ler(n); });
+  if (falhas.length) console.log(`${FONTES.length - falhas.length} de ${FONTES.length} murais e sites lidos agora`);
+  if (falhas.length === FONTES.length) throw new Error('nenhum mural respondeu');
   /* A mesma vaga pode sair em mais de um site. */
   const vistas = new Set();
   for (const b of FONTES.flatMap((n) => partes[n])) { const chave = simples(b.titulo); if (!vistas.has(chave)) { vistas.add(chave); itens.push(b); } }
@@ -366,7 +375,7 @@ async function atualizarPublicos() {
     try { return [nome, { lido: hoje, ...await fazer() }]; } catch (erro) { console.log(`${nome}: ${erro.message}; fica a leitura anterior`); return [nome, antes[nome]]; }
   })));
   for (const nome of Object.keys(tarefas)) if (resultado[nome]) depois[nome] = resultado[nome];
-  console.log(`concursos: ${Object.keys(depois.concursos?.prazos || {}).length} prazos conferidos, ${depois.concursos?.novos.length ?? 0} novos; bolsas ${depois.bolsas?.itens.length ?? 0} de ${depois.bolsas?.olhadas ?? 0} na FAPESP, ${depois.murais?.itens.length ?? 0} de ${depois.murais?.olhadas ?? 0} em ${Object.values(depois.murais?.fontes || {}).filter((d) => d === hoje).length} de ${FONTES.length} murais e sites; notícias ${depois.noticias?.itens.length ?? 0}`);
+  console.log(`concursos: ${Object.keys(depois.concursos?.prazos || {}).length} prazos conferidos, ${depois.concursos?.novos.length ?? 0} novos; bolsas ${depois.bolsas?.itens.length ?? 0} de ${depois.bolsas?.olhadas ?? 0} na FAPESP, ${depois.murais?.itens.length ?? 0} de ${depois.murais?.olhadas ?? 0} nos murais e sites; notícias ${depois.noticias?.itens.length ?? 0}`);
   fs.writeFileSync(SAIDA, JSON.stringify(depois, null, 1) + '\n');
 }
 
