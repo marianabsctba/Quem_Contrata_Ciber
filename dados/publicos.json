@@ -2,10 +2,6 @@
  "concursos": {
   "lido": "2026-12-28",
   "prazos": {
-   "anpd-2026": {
-    "fim": "2027-01-25",
-    "noticia": "2026-12-21"
-   },
    "cdhu-2026": {
     "fim": "2027-02-18",
     "noticia": "2026-12-18"
@@ -33,7 +29,31 @@
     "noticia": "2026-12-12"
    }
   },
-  "novos": []
+  "novos": [
+   {
+    "orgao": "ANPD - Agência Nacional de Proteção de Dados",
+    "uf": "",
+    "vagas": "50 vagas até R$ 17.726,42",
+    "fim": "2027-01-25",
+    "cargos": [
+     "Especialista em Regulação de Proteção de Dados - Dados e Regulação"
+    ],
+    "link": "https://www.pciconcursos.com.br/noticias/anpd-abre-concurso-com-50-vagas-de-especialista-e-salario-de-17726",
+    "noticia": "2026-12-21"
+   },
+   {
+    "orgao": "BCB - Banco Central do Brasil",
+    "uf": "",
+    "vagas": "100 vagas até R$ 20.000,00",
+    "inicio": "2027-01-04",
+    "fim": "2027-02-04",
+    "cargos": [
+     "Auditor - Segurança Cibernética"
+    ],
+    "link": "https://www.pciconcursos.com.br/noticias/banco-central-do-brasil-abre-concurso-com-100-vagas-de-auditor-no-df-rj-e-sp",
+    "noticia": "2026-12-28"
+   }
+  ]
  },
  "bolsas": {
   "lido": "2026-12-28",
@@ -96,27 +116,27 @@
   "itens": [
    {
     "mural": "ufmg",
-    "titulo": "Bolsa de pesquisa – Mestrando (Direito) – Segurança Cibernética e LGPD no Combate ao Crime Organizado – Projeto GSI/MPMG",
-    "onde": "UFMG, Ciência da Computação",
-    "cidade": "Belo Horizonte",
-    "link": "https://dcc.ufmg.br/oportunidade/bolsa-de-pesquisa-mestrando-direito-seguranca-cibernetica-e-lgpd-no-combate-ao-crime-organizado-projeto-gsi-mpmg/",
-    "publicada": "2025-09-11"
-   },
-   {
-    "mural": "ufmg",
-    "titulo": "Bolsa de Pós-Doutorado – Cibersegurança",
-    "onde": "UFMG, Ciência da Computação",
-    "cidade": "Belo Horizonte",
-    "link": "https://dcc.ufmg.br/oportunidade/bolsa-de-pos-doutorado-vagas-abertas-em-ciberseguranca/",
-    "publicada": "2024-06-03"
-   },
-   {
-    "mural": "ufmg",
     "titulo": "Bolsas de Iniciação Científica (IC) – Projeto de Detecção de Golpes Digitais",
     "onde": "UFMG, Ciência da Computação",
     "cidade": "Belo Horizonte",
     "link": "https://dcc.ufmg.br/oportunidade/bolsas-de-iniciacao-cientifica-ic-projeto-de-deteccao-de-golpes-digitais/",
     "publicada": "2026-08-21"
+   },
+   {
+    "mural": "ufmg",
+    "titulo": "Postdoctoral Fellowship – Open Positions in Cybersecurity",
+    "onde": "UFMG, Ciência da Computação",
+    "cidade": "Belo Horizonte",
+    "link": "https://dcc.ufmg.br/oportunidade/postdoctoral-fellowship-open-positions-in-cybersecurity/",
+    "publicada": "2022-09-22"
+   },
+   {
+    "mural": "ufmg",
+    "titulo": "Bolsa de pesquisa – Mestrando (Direito) – Segurança Cibernética e LGPD no Combate ao Crime Organizado – Projeto GSI/MPMG",
+    "onde": "UFMG, Ciência da Computação",
+    "cidade": "Belo Horizonte",
+    "link": "https://dcc.ufmg.br/oportunidade/bolsa-de-pesquisa-mestrando-direito-seguranca-cibernetica-e-lgpd-no-combate-ao-crime-organizado-projeto-gsi-mpmg/",
+    "publicada": "2025-09-11"
    },
    {
     "mural": "ufmg",
@@ -128,11 +148,11 @@
    },
    {
     "mural": "ufmg",
-    "titulo": "Postdoctoral Fellowship – Open Positions in Cybersecurity",
+    "titulo": "Bolsa de Pós-Doutorado – Cibersegurança",
     "onde": "UFMG, Ciência da Computação",
     "cidade": "Belo Horizonte",
-    "link": "https://dcc.ufmg.br/oportunidade/postdoctoral-fellowship-open-positions-in-cybersecurity/",
-    "publicada": "2022-09-22"
+    "link": "https://dcc.ufmg.br/oportunidade/bolsa-de-pos-doutorado-vagas-abertas-em-ciberseguranca/",
+    "publicada": "2024-06-03"
    },
    {
     "mural": "icmc",

@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-28T19:08:06.414Z",
+ "atualizado": "2026-12-28T20:12:43.761Z",
  "empresas": {
   "ogasec": {
    "link": "ok",
@@ -2398,7 +2398,7 @@
    "conferido": "2026-12-28"
   },
   "nova8": {
-   "link": "sem-resposta",
+   "link": "ok",
    "conferido": "2026-12-28"
   },
   "aiqon": {
@@ -2429,7 +2429,7 @@
    "conferido": "2026-12-28"
   },
   "td-synnex": {
-   "link": "bloqueia-robo",
+   "link": "ok",
    "conferido": "2026-12-28",
    "vagas": [],
    "lido": "2026-12-26",
@@ -6244,15 +6244,6 @@
      "pagina": "https://futurevagas.vagas.solides.com.br/"
     },
     {
-     "titulo": "Gerente de Fraude",
-     "local": "Monte Belo, MG",
-     "url": "https://grupoadrianocobuccio.vagas.solides.com.br/vaga/964917",
-     "ciber": true,
-     "publicada": "2026-12-09",
-     "empresa": "Brasil Card Instituicao de Pagamentos",
-     "pagina": "https://grupoadrianocobuccio.vagas.solides.com.br/"
-    },
-    {
      "titulo": "Gerente de Negócios - Cyber Security",
      "local": "São Paulo, SP",
      "url": "https://sealsistemas.vagas.solides.com.br/vaga/920091",
@@ -6267,6 +6258,15 @@
      "url": "https://grupoadrianocobuccio.vagas.solides.com.br/vaga/966323",
      "ciber": true,
      "publicada": "2026-12-14",
+     "empresa": "Brasil Card Instituicao de Pagamentos",
+     "pagina": "https://grupoadrianocobuccio.vagas.solides.com.br/"
+    },
+    {
+     "titulo": "Gerente de Prevenção a Fraudes | Financeiro e Meios de Pagamento",
+     "local": "Monte Belo, MG",
+     "url": "https://grupoadrianocobuccio.vagas.solides.com.br/vaga/964917",
+     "ciber": true,
+     "publicada": "2026-12-08",
      "empresa": "Brasil Card Instituicao de Pagamentos",
      "pagina": "https://grupoadrianocobuccio.vagas.solides.com.br/"
     },
