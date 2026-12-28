@@ -73,6 +73,27 @@ teste('mural fora do ar guarda a leitura anterior por até 7 dias', async () => 
     certo.deepEqual([d.fontes, d.itens], [{ ufmg: '2026-12-25', icmc: '2026-12-28' }, [{ mural: 'ufmg', titulo: 'a' }]]);
   } finally { globalThis.fetch = guardado; }
 });
+teste('lê CNPq, RNP e IACR', () => {
+  certo.deepEqual(r.muralCnpq('<h2 class="headline"> <a class="url" href="https://www.gov.br/cnpq/pt-br/x">Chamada A</a></h2><li><strong>Inscrições:</strong> 26/10/2026 a 15/01/2027</li>'), [{ titulo: 'Chamada A', onde: 'CNPq', cidade: '', fim: '2027-01-15', link: 'https://www.gov.br/cnpq/pt-br/x' }]);
+  const c = (n) => `<h2 class="entry-title"> <a href="https://www.rnp.br/chamadas-publicas/${n}/">${n}</a></h2>`;
+  certo.deepEqual(r.muralRnp(`EDITAIS ABERTOS${c('nova')}EDITAIS ANTERIORES${c('velha')}`).map((b) => b.titulo), ['nova']);
+  const v = (n, onde) => `<h5><a href="#"><span id="position-${n}">PhD in Cryptography </span></a></h5> <h6 id="place-${n}" class="i">${onde}</h6>`;
+  certo.deepEqual(r.muralIacr(v(1, 'VIT Vellore') + v(2, 'Unicamp, Campinas, Brazil')).map((b) => [b.onde, b.link]), [['Unicamp, Campinas, Brazil', 'https://iacr.org/jobs/item/2']]);
+});
+teste('separa vaga de notícia nos sites das universidades', () => {
+  const texto = 'na área de Segurança Cibernética';
+  for (const t of ['Seleção – Residência em Segurança Cibernética (Turma 2026)', 'Edital de cibersegurança', 'PPEE/UnB abre inscrições para o Mestrado Profissional']) certo.ok(r.vagaNoSite(t, texto), t);
+  for (const t of ['Resultado da Residência em Segurança Cibernética', 'Pesquisador em cibersegurança apresenta seminário de pesquisa', 'Feira de Oportunidades aproxima participantes', 'Edital PQUFF', 'Mestrado exclusivo para servidores do STF', 'Doutoranda recebe bolsa do Google']) certo.ok(!r.vagaNoSite(t, texto), t);
+  certo.ok(!r.vagaNoSite('Bolsa de mestrado em botânica', 'plantas'));
+});
+teste('acha a data-limite escrita no texto', () => {
+  const p = (t, dia = '2026-10-16') => r.prazoNoTexto(t, dia);
+  certo.equal(p('Inscrições: 19 a 30 de outubro de 2026. Divulgação da homologação das inscrições: 4 de novembro de 2026'), '2026-10-30');
+  certo.equal(p('O prazo de inscrição é dia 18/01/2027.'), '2027-01-18');
+  certo.equal(p('Inscrições até 5 de janeiro', '2026-12-20'), '2027-01-05');
+  certo.equal(p('Inscrições até 02/12. Entrevistas em 20/12/2026'), '2026-12-02');
+  certo.equal(p('As aulas começam em 10/03/2027'), '');
+});
 teste('acha o prazo na página do programa', () => {
   certo.deepEqual(r.PRAZOS.google('Applications open March 5, 2026 Applications close April 30, 2026 Notification'), { inicio: '2026-03-05', fim: '2026-04-30' });
   certo.deepEqual(r.PRAZOS.bloomberg('with all the necessary documents by Friday, July 17, 2026 (11:59 PM AoE)'), { fim: '2026-07-17' });
@@ -91,6 +112,8 @@ teste('toda parceria tem fonte segura, e o que o robô gravou aponta só para as
   for (const p of Object.values(feito.concursos.prazos)) certo.ok(p.suspenso || dia.test(p.fim));
   for (const n of feito.concursos.novos) certo.ok(n.link.startsWith('https://www.pciconcursos.com.br/noticias/') && n.cargos.length && (n.suspenso || dia.test(n.fim)), n.link);
   for (const b of feito.bolsas.itens) certo.ok(b.link.startsWith('https://oportunidades.fapesp.br/') && dia.test(b.fim), b.link);
-  for (const b of feito.murais.itens) certo.ok(b.titulo && /^https:\/\/(dcc\.ufmg\.br|www\.icmc\.usp\.br|www\.latitude\.unb\.br|smartness2030\.tech|www\.metropoledigital\.ufrn\.br)\//.test(b.link) && (!b.fim || dia.test(b.fim)), b.link);
+  const sites = new Set([...Object.values(r.MURAIS).map((m) => new URL(m.url).host), ...Object.values(r.SITES).map(([, base]) => base.split('/')[0])]);
+  certo.equal(new Set(r.FONTES).size, r.FONTES.length);
+  for (const b of feito.murais.itens) certo.ok(b.titulo && b.link.startsWith('https://') && sites.has(new URL(b.link).host) && (!b.fim || dia.test(b.fim)), b.link);
   for (const n of feito.noticias.itens) certo.ok(/^https:\/\/((www\.)?clavis\.com\.br|www\.poli\.usp\.br|convergenciadigital\.com\.br|dc\.ufc\.br)\//.test(n.link) && dia.test(n.dia), n.link);
 });

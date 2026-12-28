@@ -40,9 +40,52 @@
    "icmc": "2026-12-28",
    "unb": "2026-12-28",
    "smartness": "2026-12-28",
-   "ufrn": "2026-12-28"
+   "ufrn": "2026-12-28",
+   "cnpq": "2026-12-28",
+   "rnp": "2026-12-28",
+   "cpqd": "2026-12-28",
+   "each": "2026-12-28",
+   "facepe": "2026-12-28",
+   "facti": "2026-12-28",
+   "fapesc": "2026-12-28",
+   "finatec": "2026-12-28",
+   "ime": "2026-12-28",
+   "larc": "2026-12-28",
+   "lsitec": "2026-12-28",
+   "poli": "2026-12-28",
+   "pucrio": "2026-12-28",
+   "rnpnoticias": "2026-12-28",
+   "sbc": "2026-12-28",
+   "cimatec": "2026-12-28",
+   "uece": "2026-12-28",
+   "uerj": "2026-12-28",
+   "ufc": "2026-12-28",
+   "great": "2026-12-28",
+   "insight": "2026-12-28",
+   "ufcg": "2026-12-28",
+   "ufersa": "2026-12-28",
+   "uffic": "2026-12-28",
+   "uff": "2026-12-28",
+   "ufjf": "2026-12-28",
+   "ufjfpos": "2026-12-28",
+   "ufms": "2026-12-28",
+   "ufpb": "2026-12-28",
+   "ufpe": "2026-12-28",
+   "ufpel": "2026-12-28",
+   "ufpr": "2026-12-28",
+   "ufrgs": "2026-12-28",
+   "ufrgspos": "2026-12-28",
+   "ufrrj": "2026-12-28",
+   "ufsc": "2026-12-28",
+   "ufscine": "2026-12-28",
+   "labsec": "2026-12-28",
+   "ufv": "2026-12-28",
+   "unbcic": "2026-12-28",
+   "unbdpg": "2026-12-28",
+   "unbppee": "2026-12-28",
+   "unicamp": "2026-12-28"
   },
-  "olhadas": 56,
+  "olhadas": 72,
   "itens": [
    {
     "mural": "ufmg",
@@ -50,20 +93,6 @@
     "onde": "UFMG, Ciência da Computação",
     "cidade": "Belo Horizonte",
     "link": "https://dcc.ufmg.br/oportunidade/bolsas-de-iniciacao-cientifica-ic-projeto-de-deteccao-de-golpes-digitais/"
-   },
-   {
-    "mural": "ufmg",
-    "titulo": "Postdoctoral Fellowship – Open Positions in Cybersecurity",
-    "onde": "UFMG, Ciência da Computação",
-    "cidade": "Belo Horizonte",
-    "link": "https://dcc.ufmg.br/oportunidade/postdoctoral-fellowship-open-positions-in-cybersecurity/"
-   },
-   {
-    "mural": "ufmg",
-    "titulo": "Bolsa de pesquisa – Graduando – Segurança Cibernética no Combate ao Crime Organizado – Programa Capacidades Analíticas – Projeto DCC/UFMG – GSI/MPMG",
-    "onde": "UFMG, Ciência da Computação",
-    "cidade": "Belo Horizonte",
-    "link": "https://dcc.ufmg.br/oportunidade/bolsa-de-pesquisa-graduando-seguranca-cibernetica-no-combate-ao-crime-organizado-programa-capacidades-analiticas-projeto-dcc-ufmg-gsi-mpmg/"
    },
    {
     "mural": "ufmg",
@@ -78,6 +107,20 @@
     "onde": "UFMG, Ciência da Computação",
     "cidade": "Belo Horizonte",
     "link": "https://dcc.ufmg.br/oportunidade/bolsa-de-pesquisa-mestrando-direito-seguranca-cibernetica-e-lgpd-no-combate-ao-crime-organizado-projeto-gsi-mpmg/"
+   },
+   {
+    "mural": "ufmg",
+    "titulo": "Bolsa de pesquisa – Graduando – Segurança Cibernética no Combate ao Crime Organizado – Programa Capacidades Analíticas – Projeto DCC/UFMG – GSI/MPMG",
+    "onde": "UFMG, Ciência da Computação",
+    "cidade": "Belo Horizonte",
+    "link": "https://dcc.ufmg.br/oportunidade/bolsa-de-pesquisa-graduando-seguranca-cibernetica-no-combate-ao-crime-organizado-programa-capacidades-analiticas-projeto-dcc-ufmg-gsi-mpmg/"
+   },
+   {
+    "mural": "ufmg",
+    "titulo": "Postdoctoral Fellowship – Open Positions in Cybersecurity",
+    "onde": "UFMG, Ciência da Computação",
+    "cidade": "Belo Horizonte",
+    "link": "https://dcc.ufmg.br/oportunidade/postdoctoral-fellowship-open-positions-in-cybersecurity/"
    },
    {
     "mural": "icmc",
@@ -145,7 +188,7 @@
     "link": "sem-leitura"
    },
    "guarulhos-2026": {
-    "link": "sem-leitura"
+    "link": "ok"
    },
    "dpepb-2026": {
     "link": "ok"
@@ -154,7 +197,7 @@
     "link": "ok"
    },
    "tjes-2027": {
-    "link": "sem-leitura"
+    "link": "ok"
    },
    "cissa": {
     "link": "ok"
@@ -180,7 +223,7 @@
     "link": "ok"
    },
    "bradesco-usp": {
-    "link": "sem-leitura"
+    "link": "ok"
    },
    "bb-unb": {
     "link": "ok"
@@ -198,10 +241,10 @@
     "link": "ok"
    },
    "tempest-ufpe": {
-    "link": "sem-leitura"
+    "link": "ok"
    },
    "motorola-uea": {
-    "link": "sem-leitura"
+    "link": "ok"
    },
    "usp-larc": {
     "link": "ok"

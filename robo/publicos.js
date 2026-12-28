@@ -181,6 +181,87 @@ function muralUfrn(html) {
 }
 const editalUfrn = (html) => limpar(html.replace(/<(script|style)[\s\S]*?<\/\1>/g, ' ')).split('Outros Editais')[0];
 
+/* CNPq: chamadas abertas, com o período de inscrição em cada uma. */
+function muralCnpq(html) {
+  return html.split('<h2 class="headline">').slice(1).map((b) => {
+    const m = b.match(/href="(https:\/\/www\.gov\.br\/cnpq\/[^"]+)"[^>]*>([\s\S]*?)<\/a>/), prazo = limpar(b).match(/Inscrições: ?\S+ a (\S+)/);
+    return m && { titulo: limpar(m[2]), onde: 'CNPq', cidade: '', ...prazoMural(prazo?.[1] || ''), link: m[1] };
+  }).filter(Boolean);
+}
+/* RNP: só o que está entre "abertos" e "anteriores". */
+function muralRnp(html) {
+  const i = html.indexOf('EDITAIS ABERTOS'), f = html.indexOf('EDITAIS ANTERIORES');
+  if (i < 0 || f < i) return [];
+  return [...html.slice(i, f).matchAll(/<h2 class="entry-title">\s*<a href="(https:\/\/www\.rnp\.br\/[^"]+)"[^>]*>([\s\S]*?)<\/a>/g)].map((m) => ({ titulo: limpar(m[2]), onde: 'RNP', cidade: '', link: m[1] }));
+}
+
+/* IACR: mural mundial de criptografia. Só interessam as vagas no Brasil. */
+function muralIacr(html) {
+  return [...html.matchAll(/id="position-(\d+)">([\s\S]*?)<\/span>[\s\S]*?<h6 id="place-\1"[^>]*>([\s\S]*?)<\/h6>/g)].filter((m) => /bra[sz]il/.test(simples(m[3])))
+    .map((m) => ({ titulo: limpar(m[2]), onde: limpar(m[3]), cidade: '', ciber: true, link: `https://iacr.org/jobs/item/${m[1]}` }));
+}
+
+/* Sites que respondem à busca em RSS. A maioria não tem mural: a vaga sai como notícia. */
+const SITES = {
+  cpqd: ['CPQD', 'www.cpqd.com.br'], each: ['USP, EACH', 'www5.each.usp.br'], facepe: ['Facepe', 'www.facepe.br'], facti: ['Facti', 'facti.com.br'], fapesc: ['Fapesc', 'fapesc.sc.gov.br'],
+  finatec: ['Finatec', 'www.finatec.org.br'], ime: ['USP, IME', 'www.ime.usp.br'], larc: ['USP, LARC', 'www.larc.usp.br'], lsitec: ['LSI-TEC', 'www.lsitec.org.br'], poli: ['USP, Escola Politécnica', 'www.poli.usp.br'],
+  pucrio: ['PUC-Rio, Informática', 'www.inf.puc-rio.br'], rnpnoticias: ['RNP', 'www.rnp.br'], sbc: ['Sociedade Brasileira de Computação', 'www.sbc.org.br'], cimatec: ['SENAI CIMATEC', 'www.senaicimatec.com.br'],
+  uece: ['UECE', 'www.uece.br'], uerj: ['UERJ, IME', 'www.ime.uerj.br'], ufc: ['UFC, Computação', 'dc.ufc.br'], great: ['UFC, GREat', 'www.great.ufc.br'], insight: ['UFC, Insight Lab', 'www.insightlab.ufc.br'],
+  ufcg: ['UFCG, Computação', 'www.computacao.ufcg.edu.br'], ufersa: ['UFERSA', 'ufersa.edu.br'], uffic: ['UFF, Computação', 'www.ic.uff.br'], uff: ['UFF', 'www.uff.br'], ufjf: ['UFJF, Computação', 'www2.ufjf.br/deptocomputacao'],
+  ufjfpos: ['UFJF, pós em Computação', 'www2.ufjf.br/pgcc'], ufms: ['UFMS, Computação', 'www.facom.ufms.br'], ufpb: ['UFPB, Informática', 'ci.ufpb.br'], ufpe: ['UFPE, Informática', 'portal.cin.ufpe.br'], ufpel: ['UFPel, Computação', 'wp.ufpel.edu.br/computacao'],
+  ufpr: ['UFPR, Informática', 'web.inf.ufpr.br'], ufrgs: ['UFRGS, Informática', 'www.inf.ufrgs.br/site'], ufrgspos: ['UFRGS, pós em Computação', 'www.inf.ufrgs.br/ppgc'], ufrrj: ['UFRRJ', 'portal.ufrrj.br'],
+  ufsc: ['UFSC', 'noticias.ufsc.br'], ufscine: ['UFSC, Informática', 'ine.ufsc.br'], labsec: ['UFSC, LabSEC', 'labsec.ufsc.br'], ufv: ['UFV, pós em Computação', 'ppgcc.ufv.br'],
+  unbcic: ['UnB, Computação', 'cic.unb.br'], unbdpg: ['UnB, pós-graduação', 'dpg.unb.br'], unbppee: ['UnB, Engenharia Elétrica', 'ppee.unb.br'], unicamp: ['Unicamp, Computação', 'ic.unicamp.br'],
+};
+const VAGA = /bolsa|bolsista|mestrado|doutorado|pos-doc|iniciacao cientifica|residencia|processo seletivo|vagas? (de|para) (pesquis|estagi)|selecao (de|para) (pesquis|estudant|alun)/;
+const NAO_VAGA = /resultado|homologa|selecionad|classifica|aprovad|conquista|recebe|premi|defesa|palestra|seminario|banca|para empresas|servidores|exclusiv|hackers do bem|\bcursos? (gratuit|livre|online|de extensao)/;
+/* Título de vaga com o tema no título ou no texto. "Edital" e "chamada" sozinhos só valem com o tema no título. */
+function vagaNoSite(titulo, texto) {
+  const t = simples(titulo);
+  if (NAO_VAGA.test(t)) return false;
+  return temaDeCiber(titulo) ? VAGA.test(t) || /edital|chamada|inscric|selecao|vagas?\b/.test(t) : VAGA.test(t) && temaDeCiber(texto);
+}
+/* Último dia de inscrição escrito no texto: "até 18/01/2027", "de 19 a 30 de outubro". Sem ano, vale o da publicação. */
+function prazoNoTexto(texto, publicada) {
+  const t = simples(texto).replace(/(homologacao|deferimento|resultado) das inscricoes/g, ' '), dias = [];
+  for (const m of t.matchAll(/inscric(?:ao|oes)|inscrever|candidatura|\bprazo\b/g)) {
+    const trecho = t.slice(m.index, m.index + 110).split(/homologa|divulga|resultado|entrevista|inicio das (aulas|atividades)/)[0];
+    for (const d of trecho.matchAll(/(\d{1,2})(?:º|o)?(?:\/(\d{1,2})(?:\/(20\d\d|\d\d)\b)?| de ([a-z]+)(?: de (20\d\d))?)/g)) {
+      const mes = d[2] ? +d[2] : MESES_PT.indexOf(d[4]) + 1;
+      if (mes < 1 || mes > 12 || +d[1] < 1 || +d[1] > 31) continue;
+      const escrito = d[3] || d[5], ano = escrito ? (escrito.length === 2 ? `20${escrito}` : escrito) : publicada.slice(0, 4), dia = (a) => `${a}-${String(mes).padStart(2, '0')}-${d[1].padStart(2, '0')}`;
+      dias.push(!escrito && dia(ano) < publicada ? dia(+ano + 1) : dia(ano));
+    }
+  }
+  return dias.sort().pop() || '';
+}
+const MESES_PT = ['janeiro', 'fevereiro', 'marco', 'abril', 'maio', 'junho', 'julho', 'agosto', 'setembro', 'outubro', 'novembro', 'dezembro'];
+const diasAntes = (hoje, n) => new Date(Date.parse(hoje) - n * 864e5).toISOString().slice(0, 10);
+const miolo = (html) => { const h = html.replace(/<(script|style|nav|header|footer|aside)\b[\s\S]*?<\/\1>/g, ' '); return limpar((h.match(/<(article|main)\b[\s\S]*<\/\1>/) || [h])[0]); };
+/* Publicadas há até 6 meses, com prazo aberto. Sem prazo no texto, só as dos últimos 45 dias. */
+function vagasDoSite(xml, onde, hoje) {
+  return xml.split('<item>').slice(1).flatMap((b) => {
+    const [n] = itensRss(`<item>${b.split('</item>')[0]}</item>`, onde), link = (n.link || '').replace(/^http:/, 'https:').replace(/[?&]utm_[^#]*/, '');
+    return /^https:\/\//.test(link) && n.dia >= diasAntes(hoje, 180) && n.dia <= hoje && vagaNoSite(n.titulo, b) ? [{ titulo: n.titulo, onde, cidade: '', link, dia: n.dia, texto: limpar(b), noTexto: !temaDeCiber(n.titulo) }] : [];
+  });
+}
+async function lerSite([onde, base], hoje) {
+  const achadas = new Map();
+  for (const termo of ['ciberseguran%C3%A7a', 'seguran%C3%A7a+cibern%C3%A9tica']) {
+    const xml = await lerPagina(`https://${base}/?s=${termo}&feed=rss2&orderby=date`, 'sem leitura');
+    if (!/<rss/.test(xml)) throw new Error('a busca não devolveu RSS');
+    for (const v of vagasDoSite(xml, onde, hoje)) achadas.set(v.link, v);
+  }
+  const itens = [];
+  for (const { dia, texto, noTexto, ...v } of achadas.values()) {
+    const pagina = await buscar(v.link), fim = prazoNoTexto(`${texto} ${pagina.codigo === 200 ? miolo(pagina.texto) : ''}`, dia);
+    if (pagina.codigo === 404 || (fim ? fim < hoje : dia < diasAntes(hoje, 45))) continue;
+    const nota = [noTexto && 'Cibersegurança aparece no texto da vaga.', !fim && `Publicada em ${dia.split('-').reverse().join('/')}. Não achei a data-limite no texto: confirme antes.`].filter(Boolean).join(' ');
+    itens.push({ ...v, ...(fim && { fim }), ...(nota && { nota }) });
+  }
+  return { olhadas: achadas.size, itens };
+}
+
 const ciberNoTitulo = (b) => temaDeCiber(b.titulo) || /seguranca, criptografia/.test(simples(b.titulo));
 const MURAIS = {
   ufmg: { url: `${UFMG}/oportunidades/`, ler: muralUfmg },
@@ -188,13 +269,24 @@ const MURAIS = {
   unb: { url: UNB, ler: muralUnb, vazio: /Chamadas Públicas/ },
   smartness: { url: SMARTNESS + 'opportunities/', ler: muralSmartness, detalhe: async (b) => Object.assign(b, detalheSmartness((await buscar(b.link)).texto, JSON.parse(await lerPagina(SMARTNESS + 'wp-json/wp/v2/opportunities?per_page=100&_fields=date,link', 'datas do Smartness')), b.link)) },
   ufrn: { url: `${UFRN}/portal/editais`, ler: muralUfrn, abrir: async (b) => temaDeCiber(editalUfrn(await lerPagina(b.link, 'edital da UFRN'))) },
+  cnpq: { url: 'https://www.gov.br/cnpq/pt-br/chamadas/abertas-para-submissao', ler: muralCnpq },
+  iacr: { url: 'https://iacr.org/jobs/', ler: muralIacr, vazio: /id="position-\d/ },
+  rnp: { url: 'https://www.rnp.br/chamadas/chamadas-publicas/', ler: muralRnp, vazio: /EDITAIS ABERTOS/, abrir: async (b) => temaDeCiber(miolo(await lerPagina(b.link, 'chamada da RNP'))) },
 };
+const FONTES = [...Object.keys(MURAIS), ...Object.keys(SITES)];
 /* Cada mural é lido sozinho: se um cair, ficam as vagas da última leitura dele, por até 7 dias. */
 async function murais(hoje, antes = {}) {
-  const lidos = {}, itens = [], limite = new Date(Date.parse(hoje) - 7 * 864e5).toISOString().slice(0, 10);
+  const lidos = {}, itens = [], limite = diasAntes(hoje, 7), partes = {};
   let olhadas = 0;
-  const partes = await Promise.all(Object.entries(MURAIS).map(async ([mural, m]) => {
+  const ler = async (mural) => {
     try {
+      if (SITES[mural]) {
+        const s = await lerSite(SITES[mural], hoje);
+        olhadas += s.olhadas;
+        lidos[mural] = hoje;
+        return s.itens.map((b) => ({ mural, ...b }));
+      }
+      const m = MURAIS[mural];
       const html = await lerPagina(m.url, 'sem leitura'), lista = m.ler(html), ficam = [];
       if (!lista.length && !m.vazio?.test(html)) throw new Error('a página mudou');
       for (const b of lista.filter((b) => !b.fim || b.fim >= hoje)) if (b.ciber || ciberNoTitulo(b) || await m.abrir?.(b)) ficam.push(b);
@@ -208,10 +300,13 @@ async function murais(hoje, antes = {}) {
       lidos[mural] = antes.fontes[mural];
       return antes.itens.filter((b) => b.mural === mural);
     }
-  }));
+  };
+  await emFila(FONTES, 10, async (n) => { partes[n] = await ler(n); });
   if (!Object.values(lidos).includes(hoje)) throw new Error('nenhum mural respondeu');
-  itens.push(...partes.flat());
-  return { fontes: Object.fromEntries(Object.keys(MURAIS).filter((n) => lidos[n]).map((n) => [n, lidos[n]])), olhadas, itens };
+  /* A mesma vaga pode sair em mais de um site. */
+  const vistas = new Set();
+  for (const b of FONTES.flatMap((n) => partes[n])) { const chave = simples(b.titulo); if (!vistas.has(chave)) { vistas.add(chave); itens.push(b); } }
+  return { fontes: Object.fromEntries(FONTES.filter((n) => lidos[n]).map((n) => [n, lidos[n]])), olhadas, itens };
 }
 
 const diaIngles = (t) => { const m = t.match(/([A-Z][a-z]+) (\d{1,2}), (20\d\d)/), mes = m ? MESES.indexOf(m[1].toLowerCase()) + 1 : 0; return mes ? `${m[3]}-${String(mes).padStart(2, '0')}-${m[2].padStart(2, '0')}` : ''; };
@@ -271,9 +366,9 @@ async function atualizarPublicos() {
     try { return [nome, { lido: hoje, ...await fazer() }]; } catch (erro) { console.log(`${nome}: ${erro.message}; fica a leitura anterior`); return [nome, antes[nome]]; }
   })));
   for (const nome of Object.keys(tarefas)) if (resultado[nome]) depois[nome] = resultado[nome];
-  console.log(`concursos: ${Object.keys(depois.concursos?.prazos || {}).length} prazos conferidos, ${depois.concursos?.novos.length ?? 0} novos; bolsas ${depois.bolsas?.itens.length ?? 0} de ${depois.bolsas?.olhadas ?? 0} na FAPESP, ${depois.murais?.itens.length ?? 0} de ${depois.murais?.olhadas ?? 0} nos murais; notícias ${depois.noticias?.itens.length ?? 0}`);
+  console.log(`concursos: ${Object.keys(depois.concursos?.prazos || {}).length} prazos conferidos, ${depois.concursos?.novos.length ?? 0} novos; bolsas ${depois.bolsas?.itens.length ?? 0} de ${depois.bolsas?.olhadas ?? 0} na FAPESP, ${depois.murais?.itens.length ?? 0} de ${depois.murais?.olhadas ?? 0} em ${Object.values(depois.murais?.fontes || {}).filter((d) => d === hoje).length} de ${FONTES.length} murais e sites; notícias ${depois.noticias?.itens.length ?? 0}`);
   fs.writeFileSync(SAIDA, JSON.stringify(depois, null, 1) + '\n');
 }
 
-module.exports = { limpar, cargoDeCiber, temaDeCiber, noticiaDeParceria, prazoPci, comoTitulo, abertosPci, cargosPci, separar, listaFapesp, muralUfmg, muralIcmc, muralUnb, muralSmartness, detalheSmartness, muralUfrn, editalUfrn, murais, MURAIS, assuntoFapesp, PRAZOS, itensRss, atualizarPublicos };
+module.exports = { limpar, cargoDeCiber, temaDeCiber, noticiaDeParceria, prazoPci, comoTitulo, abertosPci, cargosPci, separar, listaFapesp, muralUfmg, muralIcmc, muralUnb, muralSmartness, detalheSmartness, muralUfrn, editalUfrn, muralCnpq, muralRnp, muralIacr, vagaNoSite, vagasDoSite, prazoNoTexto, murais, MURAIS, SITES, FONTES, assuntoFapesp, PRAZOS, itensRss, atualizarPublicos };
 if (require.main === module) atualizarPublicos().then(() => process.exit(0));
