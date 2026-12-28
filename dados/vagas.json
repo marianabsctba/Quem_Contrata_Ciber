@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-28T18:29:41.102Z",
+ "atualizado": "2026-12-28T18:40:24.648Z",
  "empresas": {
   "ogasec": {
    "link": "ok",
@@ -1821,7 +1821,7 @@
    "conferido": "2026-12-28"
   },
   "compwire": {
-   "link": "sem-resposta",
+   "link": "ok",
    "conferido": "2026-12-28"
   },
   "sysmanager": {
@@ -1829,7 +1829,7 @@
    "conferido": "2026-12-28"
   },
   "tecnocomp": {
-   "link": "sem-resposta",
+   "link": "ok",
    "conferido": "2026-12-28",
    "vagas": [],
    "lido": "2026-12-28"
@@ -2333,7 +2333,7 @@
    "lido": "2026-12-28"
   },
   "ciet": {
-   "link": "sem-resposta",
+   "link": "ok",
    "conferido": "2026-12-28",
    "vagas": [],
    "lido": "2026-12-28"
@@ -2429,8 +2429,8 @@
    "conferido": "2026-12-28"
   },
   "td-synnex": {
-   "link": "bloqueia-robo",
-   "conferido": "2026-12-26",
+   "link": "ok",
+   "conferido": "2026-12-28",
    "vagas": [],
    "lido": "2026-12-26",
    "falha": "429 em synnex.wd5.myworkdayjobs.com"
@@ -3127,7 +3127,7 @@
    "lido": "2026-12-26"
   },
   "beyondtrust": {
-   "link": "ok",
+   "link": "bloqueia-robo",
    "vagas": [],
    "lido": "2026-12-28",
    "conferido": "2026-12-28"
@@ -3257,7 +3257,9 @@
   "arctic-wolf": {
    "link": "ok",
    "conferido": "2026-12-28",
-   "falha": "429 em arcticwolf.wd1.myworkdayjobs.com"
+   "falha": "429 em arcticwolf.wd1.myworkdayjobs.com",
+   "vagas": [],
+   "lido": "2026-12-28"
   },
   "levelblue": {
    "link": "ok",
