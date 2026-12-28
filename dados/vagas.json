@@ -1,15 +1,15 @@
 {
- "atualizado": "2026-12-28T17:31:25.456Z",
+ "atualizado": "2026-12-28T18:27:05.190Z",
  "empresas": {
   "ogasec": {
-   "link": "ok",
+   "link": "sem-resposta",
    "conferido": "2026-12-28"
   },
   "rainforest-technologies": {
    "link": "bloqueia-robo"
   },
   "ibsec": {
-   "link": "ok",
+   "link": "bloqueia-robo",
    "conferido": "2026-12-28"
   },
   "hackone": {
@@ -303,7 +303,7 @@
    "lido": "2026-12-28"
   },
   "dinamo": {
-   "link": "ok",
+   "link": "sem-resposta",
    "conferido": "2026-12-28",
    "vagas": [
     {
@@ -412,7 +412,7 @@
    "conferido": "2026-12-28"
   },
   "e-trust": {
-   "link": "ok",
+   "link": "bloqueia-robo",
    "conferido": "2026-12-28"
   },
   "sec4u": {
@@ -753,8 +753,8 @@
    "lido": "2026-12-28"
   },
   "infomach": {
-   "link": "bloqueia-robo",
-   "conferido": "2026-12-26"
+   "link": "ok",
+   "conferido": "2026-12-28"
   },
   "fasthelp": {
    "link": "ok",
@@ -929,6 +929,13 @@
      "url": "https://asper.inhire.app/vagas/8fba3f1a-a275-4efa-b1d6-6ad98557e74e/assistente-de-infraestrutura-df",
      "publicada": "2026-11-25",
      "atualizada": "2026-12-18"
+    },
+    {
+     "titulo": "Especialista em Defesa Cibernética",
+     "local": "São Paulo, SP, BR",
+     "url": "https://asper.inhire.app/vagas/3ccef0ec-de55-4979-9bdb-319b5c5b5362/especialista-em-defesa-cibernetica",
+     "ciber": true,
+     "publicada": "2026-12-28"
     },
     {
      "titulo": "Especialista em Proteção de Dados e Criptografia (KMS)",
@@ -1512,13 +1519,6 @@
    "conferido": "2026-12-28",
    "vagas": [
     {
-     "titulo": "Analista Sênior - OT",
-     "local": "São Paulo, SP, BR",
-     "url": "https://tripla.inhire.app/vagas/6ee321c1-d1a1-47a4-b379-bea452588915/analista-senior-ot",
-     "publicada": "2026-11-03",
-     "atualizada": "2026-12-22"
-    },
-    {
      "titulo": "Consultor de segurança da informação Júnior",
      "local": "BR",
      "url": "https://tripla.inhire.app/vagas/1104223e-d17c-466e-8e6e-7dcdfc9ae032/consultor-de-seguranca-da-informacao-junior",
@@ -1540,7 +1540,7 @@
    "lido": "2026-12-28"
   },
   "e-safer": {
-   "link": "ok",
+   "link": "sem-resposta",
    "conferido": "2026-12-28"
   },
   "next4sec": {
@@ -1588,7 +1588,7 @@
    "conferido": "2026-12-28"
   },
   "inorpel-cybersecurity": {
-   "link": "ok",
+   "link": "sem-resposta",
    "conferido": "2026-12-28"
   },
   "under-protection": {
@@ -1608,7 +1608,7 @@
    "conferido": "2026-12-28"
   },
   "securebyte": {
-   "link": "ok",
+   "link": "sem-resposta",
    "conferido": "2026-12-28"
   },
   "cloud-target": {
@@ -1834,8 +1834,8 @@
    "lido": "2026-12-28"
   },
   "algar": {
-   "link": "bloqueia-robo",
-   "conferido": "2026-12-26",
+   "link": "ok",
+   "conferido": "2026-12-28",
    "vagas": [
     {
      "titulo": "Analista de PAM e Identidades Não Humanas | Pleno",
@@ -1916,6 +1916,13 @@
    "conferido": "2026-12-28",
    "vagas": [
     {
+     "titulo": "20257-Especialista Seguranca da Informacao",
+     "local": "São Paulo, SP, Brasil",
+     "url": "https://globalhitss.gupy.io/jobs/12960603",
+     "ciber": true,
+     "publicada": "2026-12-08"
+    },
+    {
      "titulo": "22645-Analista de Segurança da Informação",
      "local": "São Paulo, SP, Brasil",
      "url": "https://globalhitss.gupy.io/jobs/13018971",
@@ -1951,7 +1958,7 @@
    "conferido": "2026-12-28"
   },
   "sonda": {
-   "link": "ok",
+   "link": "bloqueia-robo",
    "conferido": "2026-12-28"
   },
   "kyndryl": {
@@ -2100,11 +2107,11 @@
    "lido": "2026-12-28"
   },
   "infosec-security": {
-   "link": "ok",
+   "link": "bloqueia-robo",
    "conferido": "2026-12-28"
   },
   "strong-security": {
-   "link": "ok",
+   "link": "bloqueia-robo",
    "conferido": "2026-12-28"
   },
   "ventura-erm": {
@@ -2337,8 +2344,8 @@
    "lido": "2026-12-28"
   },
   "zup": {
-   "link": "bloqueia-robo",
-   "conferido": "2026-12-26",
+   "link": "ok",
+   "conferido": "2026-12-28",
    "vagas": [],
    "lido": "2026-12-28"
   },
@@ -2862,8 +2869,8 @@
    "falha": "429 em crowdstrike.wd5.myworkdayjobs.com"
   },
   "check-point": {
-   "link": "bloqueia-robo",
-   "conferido": "2026-12-26",
+   "link": "ok",
+   "conferido": "2026-12-28",
    "vagas": [
     {
      "titulo": "Advanced Technical Account Manager",
@@ -3125,7 +3132,7 @@
    "lido": "2026-12-26"
   },
   "beyondtrust": {
-   "link": "ok",
+   "link": "bloqueia-robo",
    "vagas": [],
    "lido": "2026-12-28",
    "conferido": "2026-12-28"
@@ -3513,8 +3520,8 @@
    "lido": "2026-12-28"
   },
   "lumu": {
-   "link": "bloqueia-robo",
-   "conferido": "2026-12-26"
+   "link": "ok",
+   "conferido": "2026-12-28"
   },
   "darktrace": {
    "link": "ok",
@@ -3763,6 +3770,15 @@
      "pagina": "https://mtpbrasil.gupy.io/"
     },
     {
+     "titulo": "20257-Especialista Seguranca da Informacao",
+     "local": "São Paulo, São Paulo, Brasil",
+     "url": "https://globalhitss.gupy.io/jobs/12960603",
+     "ciber": true,
+     "publicada": "2026-12-08",
+     "empresa": "Hitss Brasil",
+     "pagina": "https://globalhitss.gupy.io/"
+    },
+    {
      "titulo": "22645-Analista de Segurança da Informação",
      "local": "São Paulo, São Paulo, Brasil",
      "url": "https://globalhitss.gupy.io/jobs/13018971",
@@ -3883,7 +3899,7 @@
     },
     {
      "titulo": "Analista de Cybersecurity Pl I",
-     "local": "Resende, Rio de Janeiro, Brasil",
+     "local": "São Paulo, São Paulo, Brasil",
      "url": "https://vwgs-sam.gupy.io/jobs/12938929",
      "ciber": true,
      "publicada": "2026-11-24",
@@ -4894,6 +4910,15 @@
      "publicada": "2026-12-22",
      "empresa": "Sicredi",
      "pagina": "https://sicredi.gupy.io/"
+    },
+    {
+     "titulo": "Cientista de Dados Pleno | Prevenção à Fraude",
+     "local": "São Paulo, São Paulo, Brasil",
+     "url": "https://vemproitau.gupy.io/jobs/13005971",
+     "ciber": true,
+     "publicada": "2026-12-09",
+     "empresa": "Itaú Unibanco",
+     "pagina": "https://vemproitau.gupy.io/"
     },
     {
      "titulo": "Consultor de Segurança da Informação Pleno",
@@ -6789,7 +6814,7 @@
      "empresa": "Pantheon",
      "pagina": "https://pantheon.inhire.app/vagas",
      "publicada": "2026-03-31",
-     "atualizada": "2026-11-27"
+     "atualizada": "2026-12-28"
     },
     {
      "titulo": "Banco de Talent | Analista de Segurança da Informação Sênior | Afirmativa para Pessoas com Deficiência - Brasil",
@@ -7084,7 +7109,7 @@
      "empresa": "Integrity Group",
      "pagina": "https://integritygroup.inhire.app/vagas",
      "publicada": "2026-12-02",
-     "atualizada": "2026-12-24"
+     "atualizada": "2026-12-28"
     },
     {
      "titulo": "Head of Security Engineering",
