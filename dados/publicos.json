@@ -97,6 +97,14 @@
    },
    {
     "mural": "ufmg",
+    "titulo": "Postdoctoral Fellowship – Open Positions in Cybersecurity",
+    "onde": "UFMG, Ciência da Computação",
+    "cidade": "Belo Horizonte",
+    "link": "https://dcc.ufmg.br/oportunidade/postdoctoral-fellowship-open-positions-in-cybersecurity/",
+    "publicada": "2022-09-22"
+   },
+   {
+    "mural": "ufmg",
     "titulo": "Bolsas de Iniciação Científica (IC) – Projeto de Detecção de Golpes Digitais",
     "onde": "UFMG, Ciência da Computação",
     "cidade": "Belo Horizonte",
@@ -110,14 +118,6 @@
     "cidade": "Belo Horizonte",
     "link": "https://dcc.ufmg.br/oportunidade/bolsa-de-pesquisa-graduando-seguranca-cibernetica-no-combate-ao-crime-organizado-programa-capacidades-analiticas-projeto-dcc-ufmg-gsi-mpmg/",
     "publicada": "2026-02-12"
-   },
-   {
-    "mural": "ufmg",
-    "titulo": "Postdoctoral Fellowship – Open Positions in Cybersecurity",
-    "onde": "UFMG, Ciência da Computação",
-    "cidade": "Belo Horizonte",
-    "link": "https://dcc.ufmg.br/oportunidade/postdoctoral-fellowship-open-positions-in-cybersecurity/",
-    "publicada": "2022-09-22"
    },
    {
     "mural": "ufmg",
@@ -194,7 +194,7 @@
     "link": "ok"
    },
    "guarulhos-2026": {
-    "link": "ok"
+    "link": "sem-leitura"
    },
    "dpepb-2026": {
     "link": "ok"
@@ -203,7 +203,7 @@
     "link": "ok"
    },
    "tjes-2027": {
-    "link": "ok"
+    "link": "sem-leitura"
    },
    "cissa": {
     "link": "ok"
@@ -229,7 +229,7 @@
     "link": "ok"
    },
    "bradesco-usp": {
-    "link": "ok"
+    "link": "sem-leitura"
    },
    "bb-unb": {
     "link": "ok"
@@ -247,7 +247,7 @@
     "link": "ok"
    },
    "tempest-ufpe": {
-    "link": "ok"
+    "link": "sem-leitura"
    },
    "motorola-uea": {
     "link": "ok"

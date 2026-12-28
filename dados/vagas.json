@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-28T18:40:24.648Z",
+ "atualizado": "2026-12-28T19:00:57.290Z",
  "empresas": {
   "ogasec": {
    "link": "ok",
@@ -300,7 +300,7 @@
    "lido": "2026-12-28"
   },
   "dinamo": {
-   "link": "ok",
+   "link": "sem-resposta",
    "conferido": "2026-12-28",
    "vagas": [
     {
@@ -2429,7 +2429,7 @@
    "conferido": "2026-12-28"
   },
   "td-synnex": {
-   "link": "ok",
+   "link": "bloqueia-robo",
    "conferido": "2026-12-28",
    "vagas": [],
    "lido": "2026-12-26",
@@ -2867,13 +2867,6 @@
    "link": "bloqueia-robo",
    "conferido": "2026-12-28",
    "vagas": [
-    {
-     "titulo": "Advanced Technical Account Manager",
-     "local": "São Paulo, SP, Brasil",
-     "url": "https://jobs.smartrecruiters.com/CheckPointSoftwareTechnologies2/744000165258469",
-     "remoto": true,
-     "publicada": "2026-12-04"
-    },
     {
      "titulo": "Security Engineer",
      "local": "Brasília, DF, Brasil",
