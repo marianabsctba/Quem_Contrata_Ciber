@@ -92,35 +92,40 @@
     "titulo": "Bolsa de Pós-Doutorado – Cibersegurança",
     "onde": "UFMG, Ciência da Computação",
     "cidade": "Belo Horizonte",
-    "link": "https://dcc.ufmg.br/oportunidade/bolsa-de-pos-doutorado-vagas-abertas-em-ciberseguranca/"
+    "link": "https://dcc.ufmg.br/oportunidade/bolsa-de-pos-doutorado-vagas-abertas-em-ciberseguranca/",
+    "publicada": "2024-06-03"
    },
    {
     "mural": "ufmg",
     "titulo": "Bolsas de Iniciação Científica (IC) – Projeto de Detecção de Golpes Digitais",
     "onde": "UFMG, Ciência da Computação",
     "cidade": "Belo Horizonte",
-    "link": "https://dcc.ufmg.br/oportunidade/bolsas-de-iniciacao-cientifica-ic-projeto-de-deteccao-de-golpes-digitais/"
-   },
-   {
-    "mural": "ufmg",
-    "titulo": "Bolsa de pesquisa – Mestrando (Direito) – Segurança Cibernética e LGPD no Combate ao Crime Organizado – Projeto GSI/MPMG",
-    "onde": "UFMG, Ciência da Computação",
-    "cidade": "Belo Horizonte",
-    "link": "https://dcc.ufmg.br/oportunidade/bolsa-de-pesquisa-mestrando-direito-seguranca-cibernetica-e-lgpd-no-combate-ao-crime-organizado-projeto-gsi-mpmg/"
+    "link": "https://dcc.ufmg.br/oportunidade/bolsas-de-iniciacao-cientifica-ic-projeto-de-deteccao-de-golpes-digitais/",
+    "publicada": "2026-08-21"
    },
    {
     "mural": "ufmg",
     "titulo": "Bolsa de pesquisa – Graduando – Segurança Cibernética no Combate ao Crime Organizado – Programa Capacidades Analíticas – Projeto DCC/UFMG – GSI/MPMG",
     "onde": "UFMG, Ciência da Computação",
     "cidade": "Belo Horizonte",
-    "link": "https://dcc.ufmg.br/oportunidade/bolsa-de-pesquisa-graduando-seguranca-cibernetica-no-combate-ao-crime-organizado-programa-capacidades-analiticas-projeto-dcc-ufmg-gsi-mpmg/"
+    "link": "https://dcc.ufmg.br/oportunidade/bolsa-de-pesquisa-graduando-seguranca-cibernetica-no-combate-ao-crime-organizado-programa-capacidades-analiticas-projeto-dcc-ufmg-gsi-mpmg/",
+    "publicada": "2026-02-12"
    },
    {
     "mural": "ufmg",
     "titulo": "Postdoctoral Fellowship – Open Positions in Cybersecurity",
     "onde": "UFMG, Ciência da Computação",
     "cidade": "Belo Horizonte",
-    "link": "https://dcc.ufmg.br/oportunidade/postdoctoral-fellowship-open-positions-in-cybersecurity/"
+    "link": "https://dcc.ufmg.br/oportunidade/postdoctoral-fellowship-open-positions-in-cybersecurity/",
+    "publicada": "2022-09-22"
+   },
+   {
+    "mural": "ufmg",
+    "titulo": "Bolsa de pesquisa – Mestrando (Direito) – Segurança Cibernética e LGPD no Combate ao Crime Organizado – Projeto GSI/MPMG",
+    "onde": "UFMG, Ciência da Computação",
+    "cidade": "Belo Horizonte",
+    "link": "https://dcc.ufmg.br/oportunidade/bolsa-de-pesquisa-mestrando-direito-seguranca-cibernetica-e-lgpd-no-combate-ao-crime-organizado-projeto-gsi-mpmg/",
+    "publicada": "2025-09-11"
    },
    {
     "mural": "icmc",
@@ -144,7 +149,8 @@
     "resumo": "Seleção de pesquisadores (PD&I, apoio técnico, apoio operacional e bolsa de graduação) para o projeto LATITUDE/UnB–COAF em Prevenção à Lavagem de Dinheiro.",
     "fim": "2028-06-30",
     "nota": "Segurança é um dos temas do projeto. Veja no edital quem pode concorrer.",
-    "link": "https://www.latitude.unb.br/wp-content/uploads/2026/12/CHAMADA-PUBLICA-COAF-No-001-2026.pdf"
+    "link": "https://www.latitude.unb.br/wp-content/uploads/2026/12/CHAMADA-PUBLICA-COAF-No-001-2026.pdf",
+    "publicada": "2026-12-07"
    },
    {
     "mural": "smartness",
@@ -152,7 +158,7 @@
     "onde": "Centro de pesquisa Smartness",
     "link": "https://smartness2030.tech/opportunities/trustable-devices-communication-and-efficient-cybersecurity-mechanisms-in-5g-and-b5g/",
     "cidade": "São Paulo, SP",
-    "nota": "Anúncio de 2023, ainda na lista de vagas abertas. Confirme antes."
+    "publicada": "2023-08-17"
    },
    {
     "mural": "smartness",
@@ -160,7 +166,7 @@
     "onde": "Centro de pesquisa Smartness",
     "link": "https://smartness2030.tech/opportunities/intrusion-detection-in-future-networks-powered-by-machine-learning-with-legal-regulations-compliance-2/",
     "cidade": "São Paulo",
-    "nota": "Anúncio de 2023, ainda na lista de vagas abertas. Confirme antes."
+    "publicada": "2023-10-27"
    },
    {
     "mural": "smartness",
@@ -168,7 +174,7 @@
     "onde": "Centro de pesquisa Smartness",
     "link": "https://smartness2030.tech/opportunities/intrusion-detection-in-future-networks-powered-by-machine-learning-with-legal-regulations-compliance/",
     "cidade": "São Paulo",
-    "nota": "Anúncio de 2023, ainda na lista de vagas abertas. Confirme antes."
+    "publicada": "2023-10-27"
    }
   ]
  },
@@ -185,10 +191,10 @@
     "link": "ok"
    },
    "cdhu-2026": {
-    "link": "sem-leitura"
+    "link": "ok"
    },
    "guarulhos-2026": {
-    "link": "sem-leitura"
+    "link": "ok"
    },
    "dpepb-2026": {
     "link": "ok"
@@ -197,7 +203,7 @@
     "link": "ok"
    },
    "tjes-2027": {
-    "link": "sem-leitura"
+    "link": "ok"
    },
    "cissa": {
     "link": "ok"
@@ -223,7 +229,7 @@
     "link": "ok"
    },
    "bradesco-usp": {
-    "link": "sem-leitura"
+    "link": "ok"
    },
    "bb-unb": {
     "link": "ok"
@@ -241,7 +247,7 @@
     "link": "ok"
    },
    "tempest-ufpe": {
-    "link": "sem-leitura"
+    "link": "ok"
    },
    "motorola-uea": {
     "link": "ok"

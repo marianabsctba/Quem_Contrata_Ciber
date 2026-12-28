@@ -51,6 +51,10 @@
     <label><span>Tipo</span><select id="tipo"><option value="">Todos</option></select></label>
   </div>
 
+  <div class="filtros" id="filtros-pesquisa" hidden>
+    <button class="chip" data-filtro="novidade" aria-pressed="false">Últimos 7 dias</button>
+  </div>
+
   <ul class="lista achadas" id="achadas" aria-label="Empresas com esse nome" hidden></ul>
   <button type="button" class="quantas" id="mais-achadas" hidden></button>
   <p class="contagem" id="contagem" role="status" aria-live="polite"></p>
@@ -73,6 +77,7 @@
   </details>
   <details>
     <summary>De onde vêm as parcerias de pesquisa</summary>
+    <p>"Nova" é a vaga ou notícia publicada nos últimos 7 dias, pela data do próprio anúncio. O filtro "Últimos 7 dias" mostra só essas. As parcerias e o mural do ICMC-USP não têm data, por isso ficam de fora dele.</p>
     <p>As parcerias foram conferidas à mão na fonte de cada uma. Todo dia, um robô confere se os links abrem, procura vagas de pesquisa em ciber na FAPESP, no CNPq, na RNP e em mais de 40 sites de universidades e centros de pesquisa, e notícias de parceria na Clavis, na Poli-USP, na UFC e no Convergência Digital. Estar na lista não quer dizer que há vaga aberta.</p>
   </details>
   <details>

@@ -57,7 +57,7 @@ teste('lê as vagas abertas do Smartness', () => {
   const v = (n, tipo, t) => `<article class="x"><a class="elementor-post-info__terms-list-item">${tipo}</a><p class="elementor-heading-title elementor-size-default"><a href="https://smartness2030.tech/opportunities/${n}/">${t}</a></p></article>`;
   const lidas = r.muralSmartness(`Open Opportunities${v('a', 'MSc', 'Using fuzzing to detect 5G vulnerabilities')}${v('b', 'PhD', 'Vehicular networks')}Closed Opportunities${v('c', 'PhD', 'Old')}`);
   certo.deepEqual(lidas.map((b) => [b.titulo, r.temaDeCiber(b.titulo)]), [['Mestrado: Using fuzzing to detect 5G vulnerabilities', true], ['Doutorado: Vehicular networks', false]]);
-  certo.deepEqual(r.detalheSmartness('Location: São Paulo Funding: FAPESP', [{ link: 'x', date: '2023-10-27T19:13:51' }], 'x'), { cidade: 'São Paulo', nota: 'Anúncio de 2023, ainda na lista de vagas abertas. Confirme antes.' });
+  certo.deepEqual(r.detalheSmartness('Location: São Paulo Funding: FAPESP', [{ link: 'x', date: '2023-10-27T19:13:51' }], 'x'), { cidade: 'São Paulo', publicada: '2023-10-27' });
 });
 teste('lê os editais da UFRN e ignora o menu de outros editais', () => {
   const html = '<a class="x" href="/portal/visualizar/887"> <span class="badge y">001/2026 - PROJETO AI4 CYBER GRTID</span><h5>PROCESSO</h5><span>Inscrições até 26/09/2026</span></a>';
@@ -94,6 +94,12 @@ teste('acha a data-limite escrita no texto', () => {
   certo.equal(p('Inscrições até 02/12. Entrevistas em 20/12/2026'), '2026-12-02');
   certo.equal(p('As aulas começam em 10/03/2027'), '');
 });
+teste('usa a data de publicação escrita pela fonte', () => {
+  certo.deepEqual(r.publicadaEm('Instituição: USP Publicado em: 21/12/2026 Inscrições até: 05/01/2027'), { publicada: '2026-12-21' });
+  certo.deepEqual(r.publicadaEm('Período do Processo: 18/12/2026 - 07/01/2027'), { publicada: '2026-12-18' });
+  certo.deepEqual(r.publicadaEm('Inscrições até 07/01/2027'), {});
+  certo.equal(r.muralIacr('<span id="position-9">PhD</span><h6 id="place-9">USP, Brazil</h6> posted on 2026-12-20 <hr/> posted on 2020-01-01')[0].publicada, '2026-12-20');
+});
 teste('acha o prazo na página do programa', () => {
   certo.deepEqual(r.PRAZOS.google('Applications open March 5, 2026 Applications close April 30, 2026 Notification'), { inicio: '2026-03-05', fim: '2026-04-30' });
   certo.deepEqual(r.PRAZOS.bloomberg('with all the necessary documents by Friday, July 17, 2026 (11:59 PM AoE)'), { fim: '2026-07-17' });
@@ -114,6 +120,6 @@ teste('toda parceria tem fonte segura, e o que o robô gravou aponta só para as
   for (const b of feito.bolsas.itens) certo.ok(b.link.startsWith('https://oportunidades.fapesp.br/') && dia.test(b.fim), b.link);
   const sites = new Set([...Object.values(r.MURAIS).map((m) => new URL(m.url).host), ...Object.values(r.SITES).map(([, base]) => base.split('/')[0])]);
   certo.equal(new Set(r.FONTES).size, r.FONTES.length);
-  for (const b of feito.murais.itens) certo.ok(b.titulo && b.link.startsWith('https://') && sites.has(new URL(b.link).host) && (!b.fim || dia.test(b.fim)), b.link);
+  for (const b of feito.murais.itens) certo.ok(b.titulo && b.link.startsWith('https://') && sites.has(new URL(b.link).host) && (!b.fim || dia.test(b.fim)) && (!b.publicada || dia.test(b.publicada)), b.link);
   for (const n of feito.noticias.itens) certo.ok(/^https:\/\/((www\.)?clavis\.com\.br|www\.poli\.usp\.br|convergenciadigital\.com\.br|dc\.ufc\.br)\//.test(n.link) && dia.test(n.dia), n.link);
 });

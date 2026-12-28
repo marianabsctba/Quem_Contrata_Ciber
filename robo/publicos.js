@@ -124,11 +124,24 @@ async function bolsas(hoje) {
   const lista = listaFapesp(await lerPagina(FAPESP, 'FAPESP sem lista')), saida = [];
   if (!lista.length) throw new Error('FAPESP sem bolsas: a página mudou');
   await emFila(lista.filter((b) => b.fim >= hoje), 5, async (b) => {
-    if (temaDeCiber(b.titulo) || temaDeCiber(assuntoFapesp((await buscar(b.link)).texto))) saida.push(b);
+    const { texto } = await buscar(b.link);
+    if (temaDeCiber(b.titulo) || temaDeCiber(assuntoFapesp(texto))) saida.push({ ...b, ...publicadaEm(limpar(texto)) });
   });
   return { olhadas: lista.length, itens: saida.sort((a, b) => a.fim.localeCompare(b.fim) || a.link.localeCompare(b.link)) };
 }
 
+/* Dia em que o anúncio saiu, sempre escrito pela própria fonte. A data da leitura do robô não entra aqui. */
+function publicadaEm(texto) {
+  const m = texto.match(/(?:Publicad[oa] em|Período do Processo):? (\d{2})\/(\d{2})\/(20\d\d)/);
+  return m ? { publicada: `${m[3]}-${m[2]}-${m[1]}` } : {};
+}
+/* O mural não mostra a data, mas a busca em RSS do mesmo site mostra. */
+async function publicadaNoRss(b, site, tipo) {
+  const termo = simples(b.titulo).split(/[^a-z0-9]+/).filter((p) => p.length > 3).slice(0, 6).join(' ');
+  const r = await buscar(`${site}/?post_type=${tipo}&feed=rss2&s=${encodeURIComponent(termo)}`);
+  const n = itensRss(r.texto, '').find((x) => simples(x.titulo) === simples(b.titulo));
+  return n?.dia ? { publicada: n.dia } : {};
+}
 /* Mural da Computação da UFMG: só o bloco "Chamadas abertas". */
 function muralUfmg(html) {
   const i = html.indexOf('Chamadas abertas'), f = html.indexOf('Chamadas fechadas');
@@ -170,7 +183,7 @@ function muralSmartness(html) {
 /* A página não mostra a data do anúncio; ela vem da lista pública do próprio site. */
 function detalheSmartness(html, lista, link) {
   const cidade = (limpar(html).match(/Location: (.{2,40}?) Funding:/) || [])[1], desde = lista.find((x) => x.link === link)?.date;
-  return { ...(cidade && { cidade }), ...(desde && { nota: `Anúncio de ${desde.slice(0, 4)}, ainda na lista de vagas abertas. Confirme antes.` }) };
+  return { ...(cidade && { cidade }), ...(desde && { publicada: desde.slice(0, 10) }) };
 }
 /* Instituto Metrópole Digital, da UFRN: o tema só aparece na página de cada edital. */
 function muralUfrn(html) {
@@ -198,7 +211,7 @@ function muralRnp(html) {
 /* IACR: mural mundial de criptografia. Só interessam as vagas no Brasil. */
 function muralIacr(html) {
   return [...html.matchAll(/id="position-(\d+)">([\s\S]*?)<\/span>[\s\S]*?<h6 id="place-\1"[^>]*>([\s\S]*?)<\/h6>/g)].filter((m) => /bra[sz]il/.test(simples(m[3])))
-    .map((m) => ({ titulo: limpar(m[2]), onde: limpar(m[3]), cidade: '', ciber: true, link: `https://iacr.org/jobs/item/${m[1]}` }));
+    .map((m) => ({ titulo: limpar(m[2]), onde: limpar(m[3]), cidade: '', ciber: true, link: `https://iacr.org/jobs/item/${m[1]}`, ...((d) => d && { publicada: d[1] })(html.slice(m.index).split('<hr')[0].match(/posted on (20\d\d-\d\d-\d\d)/)) }));
 }
 
 /* Sites que respondem à busca em RSS. A maioria não tem mural: a vaga sai como notícia. */
@@ -256,20 +269,20 @@ async function lerSite([onde, base], hoje) {
   for (const { dia, texto, noTexto, ...v } of achadas.values()) {
     const pagina = await buscar(v.link), fim = prazoNoTexto(`${texto} ${pagina.codigo === 200 ? miolo(pagina.texto) : ''}`, dia);
     if (pagina.codigo === 404 || (fim ? fim < hoje : dia < diasAntes(hoje, 45))) continue;
-    const nota = [noTexto && 'Cibersegurança aparece no texto da vaga.', !fim && `Publicada em ${dia.split('-').reverse().join('/')}. Não achei a data-limite no texto: confirme antes.`].filter(Boolean).join(' ');
-    itens.push({ ...v, ...(fim && { fim }), ...(nota && { nota }) });
+    const nota = [noTexto && 'Cibersegurança aparece no texto da vaga.', !fim && 'Não achei a data-limite no texto: confirme antes.'].filter(Boolean).join(' ');
+    itens.push({ ...v, publicada: dia, ...(fim && { fim }), ...(nota && { nota }) });
   }
   return { olhadas: achadas.size, itens };
 }
 
 const ciberNoTitulo = (b) => temaDeCiber(b.titulo) || /seguranca, criptografia/.test(simples(b.titulo));
 const MURAIS = {
-  ufmg: { url: `${UFMG}/oportunidades/`, ler: muralUfmg },
+  ufmg: { url: `${UFMG}/oportunidades/`, ler: muralUfmg, detalhe: async (b) => Object.assign(b, await publicadaNoRss(b, UFMG, 'oportunidade')) },
   icmc: { url: ICMC, ler: muralIcmc, vazio: /Bolsas/ },
-  unb: { url: UNB, ler: muralUnb, vazio: /Chamadas Públicas/ },
+  unb: { url: UNB, ler: muralUnb, vazio: /Chamadas Públicas/, detalhe: async (b) => Object.assign(b, await publicadaNoRss(b, 'https://www.latitude.unb.br', 'chamada')) },
   smartness: { url: SMARTNESS + 'opportunities/', ler: muralSmartness, detalhe: async (b) => Object.assign(b, detalheSmartness((await buscar(b.link)).texto, JSON.parse(await lerPagina(SMARTNESS + 'wp-json/wp/v2/opportunities?per_page=100&_fields=date,link', 'datas do Smartness')), b.link)) },
-  ufrn: { url: `${UFRN}/portal/editais`, ler: muralUfrn, abrir: async (b) => temaDeCiber(editalUfrn(await lerPagina(b.link, 'edital da UFRN'))) },
-  cnpq: { url: 'https://www.gov.br/cnpq/pt-br/chamadas/abertas-para-submissao', ler: muralCnpq },
+  ufrn: { url: `${UFRN}/portal/editais`, ler: muralUfrn, abrir: async (b) => { const t = editalUfrn(await lerPagina(b.link, 'edital da UFRN')); Object.assign(b, publicadaEm(t)); return temaDeCiber(t); } },
+  cnpq: { url: 'https://www.gov.br/cnpq/pt-br/chamadas/abertas-para-submissao', ler: muralCnpq, detalhe: async (b) => Object.assign(b, publicadaEm(limpar((await buscar(b.link)).texto))) },
   iacr: { url: 'https://iacr.org/jobs/', ler: muralIacr, vazio: /id="position-\d/ },
   rnp: { url: 'https://www.rnp.br/chamadas/chamadas-publicas/', ler: muralRnp, vazio: /EDITAIS ABERTOS/, abrir: async (b) => temaDeCiber(miolo(await lerPagina(b.link, 'chamada da RNP'))) },
 };
@@ -379,5 +392,5 @@ async function atualizarPublicos() {
   fs.writeFileSync(SAIDA, JSON.stringify(depois, null, 1) + '\n');
 }
 
-module.exports = { limpar, cargoDeCiber, temaDeCiber, noticiaDeParceria, prazoPci, comoTitulo, abertosPci, cargosPci, separar, listaFapesp, muralUfmg, muralIcmc, muralUnb, muralSmartness, detalheSmartness, muralUfrn, editalUfrn, muralCnpq, muralRnp, muralIacr, vagaNoSite, vagasDoSite, prazoNoTexto, murais, MURAIS, SITES, FONTES, assuntoFapesp, PRAZOS, itensRss, atualizarPublicos };
+module.exports = { limpar, cargoDeCiber, temaDeCiber, noticiaDeParceria, prazoPci, comoTitulo, abertosPci, cargosPci, separar, listaFapesp, muralUfmg, muralIcmc, muralUnb, muralSmartness, detalheSmartness, muralUfrn, editalUfrn, publicadaEm, muralCnpq, muralRnp, muralIacr, vagaNoSite, vagasDoSite, prazoNoTexto, murais, MURAIS, SITES, FONTES, assuntoFapesp, PRAZOS, itensRss, atualizarPublicos };
 if (require.main === module) atualizarPublicos().then(() => process.exit(0));
