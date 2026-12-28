@@ -1,15 +1,15 @@
 {
- "atualizado": "2026-12-28T18:27:05.190Z",
+ "atualizado": "2026-12-28T18:29:41.102Z",
  "empresas": {
   "ogasec": {
-   "link": "sem-resposta",
+   "link": "ok",
    "conferido": "2026-12-28"
   },
   "rainforest-technologies": {
    "link": "bloqueia-robo"
   },
   "ibsec": {
-   "link": "bloqueia-robo",
+   "link": "ok",
    "conferido": "2026-12-28"
   },
   "hackone": {
@@ -303,7 +303,7 @@
    "lido": "2026-12-28"
   },
   "dinamo": {
-   "link": "sem-resposta",
+   "link": "ok",
    "conferido": "2026-12-28",
    "vagas": [
     {
@@ -412,7 +412,7 @@
    "conferido": "2026-12-28"
   },
   "e-trust": {
-   "link": "bloqueia-robo",
+   "link": "ok",
    "conferido": "2026-12-28"
   },
   "sec4u": {
@@ -753,7 +753,7 @@
    "lido": "2026-12-28"
   },
   "infomach": {
-   "link": "ok",
+   "link": "bloqueia-robo",
    "conferido": "2026-12-28"
   },
   "fasthelp": {
@@ -935,6 +935,12 @@
      "local": "São Paulo, SP, BR",
      "url": "https://asper.inhire.app/vagas/3ccef0ec-de55-4979-9bdb-319b5c5b5362/especialista-em-defesa-cibernetica",
      "ciber": true,
+     "publicada": "2026-12-28"
+    },
+    {
+     "titulo": "Especialista em Engenharia de Vendas Sênior",
+     "local": "São Paulo, SP, BR",
+     "url": "https://asper.inhire.app/vagas/9b53cf63-9bb7-4a5f-ac8a-881203ef9dce/especialista-em-engenharia-de-vendas-senior",
      "publicada": "2026-12-28"
     },
     {
@@ -1540,7 +1546,7 @@
    "lido": "2026-12-28"
   },
   "e-safer": {
-   "link": "sem-resposta",
+   "link": "ok",
    "conferido": "2026-12-28"
   },
   "next4sec": {
@@ -1588,7 +1594,7 @@
    "conferido": "2026-12-28"
   },
   "inorpel-cybersecurity": {
-   "link": "sem-resposta",
+   "link": "ok",
    "conferido": "2026-12-28"
   },
   "under-protection": {
@@ -1608,7 +1614,7 @@
    "conferido": "2026-12-28"
   },
   "securebyte": {
-   "link": "sem-resposta",
+   "link": "ok",
    "conferido": "2026-12-28"
   },
   "cloud-target": {
@@ -1820,7 +1826,7 @@
    "conferido": "2026-12-28"
   },
   "compwire": {
-   "link": "ok",
+   "link": "sem-resposta",
    "conferido": "2026-12-28"
   },
   "sysmanager": {
@@ -1828,13 +1834,13 @@
    "conferido": "2026-12-28"
   },
   "tecnocomp": {
-   "link": "ok",
+   "link": "sem-resposta",
    "conferido": "2026-12-28",
    "vagas": [],
    "lido": "2026-12-28"
   },
   "algar": {
-   "link": "ok",
+   "link": "bloqueia-robo",
    "conferido": "2026-12-28",
    "vagas": [
     {
@@ -1958,7 +1964,7 @@
    "conferido": "2026-12-28"
   },
   "sonda": {
-   "link": "bloqueia-robo",
+   "link": "ok",
    "conferido": "2026-12-28"
   },
   "kyndryl": {
@@ -2107,11 +2113,11 @@
    "lido": "2026-12-28"
   },
   "infosec-security": {
-   "link": "bloqueia-robo",
+   "link": "ok",
    "conferido": "2026-12-28"
   },
   "strong-security": {
-   "link": "bloqueia-robo",
+   "link": "ok",
    "conferido": "2026-12-28"
   },
   "ventura-erm": {
@@ -2338,13 +2344,13 @@
    "lido": "2026-12-28"
   },
   "ciet": {
-   "link": "ok",
+   "link": "sem-resposta",
    "conferido": "2026-12-28",
    "vagas": [],
    "lido": "2026-12-28"
   },
   "zup": {
-   "link": "ok",
+   "link": "bloqueia-robo",
    "conferido": "2026-12-28",
    "vagas": [],
    "lido": "2026-12-28"
@@ -2869,7 +2875,7 @@
    "falha": "429 em crowdstrike.wd5.myworkdayjobs.com"
   },
   "check-point": {
-   "link": "ok",
+   "link": "bloqueia-robo",
    "conferido": "2026-12-28",
    "vagas": [
     {
@@ -3132,7 +3138,7 @@
    "lido": "2026-12-26"
   },
   "beyondtrust": {
-   "link": "bloqueia-robo",
+   "link": "ok",
    "vagas": [],
    "lido": "2026-12-28",
    "conferido": "2026-12-28"
@@ -3520,7 +3526,7 @@
    "lido": "2026-12-28"
   },
   "lumu": {
-   "link": "ok",
+   "link": "bloqueia-robo",
    "conferido": "2026-12-28"
   },
   "darktrace": {

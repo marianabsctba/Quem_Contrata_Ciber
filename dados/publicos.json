@@ -85,14 +85,14 @@
    "unbppee": "2026-12-28",
    "unicamp": "2026-12-28"
   },
-  "olhadas": 60,
+  "olhadas": 72,
   "itens": [
    {
     "mural": "ufmg",
-    "titulo": "Bolsa de Pós-Doutorado – Cibersegurança",
+    "titulo": "Bolsas de Iniciação Científica (IC) – Projeto de Detecção de Golpes Digitais",
     "onde": "UFMG, Ciência da Computação",
     "cidade": "Belo Horizonte",
-    "link": "https://dcc.ufmg.br/oportunidade/bolsa-de-pos-doutorado-vagas-abertas-em-ciberseguranca/"
+    "link": "https://dcc.ufmg.br/oportunidade/bolsas-de-iniciacao-cientifica-ic-projeto-de-deteccao-de-golpes-digitais/"
    },
    {
     "mural": "ufmg",
@@ -103,13 +103,6 @@
    },
    {
     "mural": "ufmg",
-    "titulo": "Postdoctoral Fellowship – Open Positions in Cybersecurity",
-    "onde": "UFMG, Ciência da Computação",
-    "cidade": "Belo Horizonte",
-    "link": "https://dcc.ufmg.br/oportunidade/postdoctoral-fellowship-open-positions-in-cybersecurity/"
-   },
-   {
-    "mural": "ufmg",
     "titulo": "Bolsa de pesquisa – Graduando – Segurança Cibernética no Combate ao Crime Organizado – Programa Capacidades Analíticas – Projeto DCC/UFMG – GSI/MPMG",
     "onde": "UFMG, Ciência da Computação",
     "cidade": "Belo Horizonte",
@@ -117,10 +110,17 @@
    },
    {
     "mural": "ufmg",
-    "titulo": "Bolsas de Iniciação Científica (IC) – Projeto de Detecção de Golpes Digitais",
+    "titulo": "Postdoctoral Fellowship – Open Positions in Cybersecurity",
     "onde": "UFMG, Ciência da Computação",
     "cidade": "Belo Horizonte",
-    "link": "https://dcc.ufmg.br/oportunidade/bolsas-de-iniciacao-cientifica-ic-projeto-de-deteccao-de-golpes-digitais/"
+    "link": "https://dcc.ufmg.br/oportunidade/postdoctoral-fellowship-open-positions-in-cybersecurity/"
+   },
+   {
+    "mural": "ufmg",
+    "titulo": "Bolsa de Pós-Doutorado – Cibersegurança",
+    "onde": "UFMG, Ciência da Computação",
+    "cidade": "Belo Horizonte",
+    "link": "https://dcc.ufmg.br/oportunidade/bolsa-de-pos-doutorado-vagas-abertas-em-ciberseguranca/"
    },
    {
     "mural": "icmc",
@@ -223,7 +223,7 @@
     "link": "ok"
    },
    "bradesco-usp": {
-    "link": "ok"
+    "link": "sem-leitura"
    },
    "bb-unb": {
     "link": "ok"
@@ -244,13 +244,13 @@
     "link": "sem-leitura"
    },
    "motorola-uea": {
-    "link": "ok"
+    "link": "sem-leitura"
    },
    "usp-larc": {
     "link": "ok"
    },
    "telios-unimar": {
-    "link": "sem-leitura"
+    "link": "ok"
    },
    "lenovo-facens": {
     "link": "ok"
