@@ -96,11 +96,11 @@
   "itens": [
    {
     "mural": "ufmg",
-    "titulo": "Bolsas de Iniciação Científica (IC) – Projeto de Detecção de Golpes Digitais",
+    "titulo": "Bolsa de pesquisa – Mestrando (Direito) – Segurança Cibernética e LGPD no Combate ao Crime Organizado – Projeto GSI/MPMG",
     "onde": "UFMG, Ciência da Computação",
     "cidade": "Belo Horizonte",
-    "link": "https://dcc.ufmg.br/oportunidade/bolsas-de-iniciacao-cientifica-ic-projeto-de-deteccao-de-golpes-digitais/",
-    "publicada": "2026-08-21"
+    "link": "https://dcc.ufmg.br/oportunidade/bolsa-de-pesquisa-mestrando-direito-seguranca-cibernetica-e-lgpd-no-combate-ao-crime-organizado-projeto-gsi-mpmg/",
+    "publicada": "2025-09-11"
    },
    {
     "mural": "ufmg",
@@ -112,19 +112,11 @@
    },
    {
     "mural": "ufmg",
-    "titulo": "Bolsa de pesquisa – Mestrando (Direito) – Segurança Cibernética e LGPD no Combate ao Crime Organizado – Projeto GSI/MPMG",
+    "titulo": "Bolsas de Iniciação Científica (IC) – Projeto de Detecção de Golpes Digitais",
     "onde": "UFMG, Ciência da Computação",
     "cidade": "Belo Horizonte",
-    "link": "https://dcc.ufmg.br/oportunidade/bolsa-de-pesquisa-mestrando-direito-seguranca-cibernetica-e-lgpd-no-combate-ao-crime-organizado-projeto-gsi-mpmg/",
-    "publicada": "2025-09-11"
-   },
-   {
-    "mural": "ufmg",
-    "titulo": "Postdoctoral Fellowship – Open Positions in Cybersecurity",
-    "onde": "UFMG, Ciência da Computação",
-    "cidade": "Belo Horizonte",
-    "link": "https://dcc.ufmg.br/oportunidade/postdoctoral-fellowship-open-positions-in-cybersecurity/",
-    "publicada": "2022-09-22"
+    "link": "https://dcc.ufmg.br/oportunidade/bolsas-de-iniciacao-cientifica-ic-projeto-de-deteccao-de-golpes-digitais/",
+    "publicada": "2026-08-21"
    },
    {
     "mural": "ufmg",
@@ -133,6 +125,14 @@
     "cidade": "Belo Horizonte",
     "link": "https://dcc.ufmg.br/oportunidade/bolsa-de-pesquisa-graduando-seguranca-cibernetica-no-combate-ao-crime-organizado-programa-capacidades-analiticas-projeto-dcc-ufmg-gsi-mpmg/",
     "publicada": "2026-02-12"
+   },
+   {
+    "mural": "ufmg",
+    "titulo": "Postdoctoral Fellowship – Open Positions in Cybersecurity",
+    "onde": "UFMG, Ciência da Computação",
+    "cidade": "Belo Horizonte",
+    "link": "https://dcc.ufmg.br/oportunidade/postdoctoral-fellowship-open-positions-in-cybersecurity/",
+    "publicada": "2022-09-22"
    },
    {
     "mural": "icmc",
@@ -201,7 +201,7 @@
     "link": "ok"
    },
    "guarulhos-2026": {
-    "link": "ok"
+    "link": "sem-leitura"
    },
    "dpepb-2026": {
     "link": "ok"
@@ -210,7 +210,7 @@
     "link": "ok"
    },
    "tjes-2027": {
-    "link": "ok"
+    "link": "sem-leitura"
    },
    "cissa": {
     "link": "ok"
@@ -236,7 +236,7 @@
     "link": "ok"
    },
    "bradesco-usp": {
-    "link": "ok"
+    "link": "sem-leitura"
    },
    "bb-unb": {
     "link": "ok"
@@ -254,7 +254,7 @@
     "link": "ok"
    },
    "tempest-ufpe": {
-    "link": "ok"
+    "link": "sem-leitura"
    },
    "motorola-uea": {
     "link": "ok"
