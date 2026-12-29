@@ -1,6 +1,6 @@
 {
  "concursos": {
-  "lido": "2026-12-28",
+  "lido": "2026-12-29",
   "prazos": {
    "cdhu-2026": {
     "fim": "2027-02-18",
@@ -56,64 +56,72 @@
   ]
  },
  "bolsas": {
-  "lido": "2026-12-28",
-  "olhadas": 98,
+  "lido": "2026-12-29",
+  "olhadas": 96,
   "itens": []
  },
  "murais": {
-  "lido": "2026-12-28",
+  "lido": "2026-12-29",
   "fontes": {
-   "ufmg": "2026-12-28",
-   "icmc": "2026-12-28",
-   "unb": "2026-12-28",
-   "smartness": "2026-12-28",
-   "ufrn": "2026-12-28",
-   "cnpq": "2026-12-28",
-   "rnp": "2026-12-28",
-   "cpqd": "2026-12-28",
-   "each": "2026-12-28",
-   "facepe": "2026-12-28",
-   "facti": "2026-12-28",
-   "fapesc": "2026-12-28",
-   "finatec": "2026-12-28",
-   "ime": "2026-12-28",
-   "larc": "2026-12-28",
-   "lsitec": "2026-12-28",
+   "ufmg": "2026-12-29",
+   "icmc": "2026-12-29",
+   "unb": "2026-12-29",
+   "smartness": "2026-12-29",
+   "ufrn": "2026-12-29",
+   "cnpq": "2026-12-29",
+   "rnp": "2026-12-29",
+   "cpqd": "2026-12-29",
+   "each": "2026-12-29",
+   "facepe": "2026-12-29",
+   "facti": "2026-12-29",
+   "fapesc": "2026-12-29",
+   "finatec": "2026-12-29",
+   "ime": "2026-12-29",
+   "larc": "2026-12-29",
+   "lsitec": "2026-12-29",
    "poli": "2026-12-28",
-   "pucrio": "2026-12-28",
-   "rnpnoticias": "2026-12-28",
-   "sbc": "2026-12-28",
-   "cimatec": "2026-12-28",
-   "uece": "2026-12-28",
-   "uerj": "2026-12-28",
-   "ufc": "2026-12-28",
-   "great": "2026-12-28",
-   "insight": "2026-12-28",
-   "ufcg": "2026-12-28",
-   "ufersa": "2026-12-28",
-   "uffic": "2026-12-28",
-   "uff": "2026-12-28",
-   "ufjf": "2026-12-28",
-   "ufjfpos": "2026-12-28",
-   "ufms": "2026-12-28",
-   "ufpb": "2026-12-28",
-   "ufpe": "2026-12-28",
-   "ufpel": "2026-12-28",
-   "ufpr": "2026-12-28",
-   "ufrgs": "2026-12-28",
-   "ufrgspos": "2026-12-28",
-   "ufrrj": "2026-12-28",
+   "pucrio": "2026-12-29",
+   "rnpnoticias": "2026-12-29",
+   "sbc": "2026-12-29",
+   "cimatec": "2026-12-29",
+   "uece": "2026-12-29",
+   "uerj": "2026-12-29",
+   "ufc": "2026-12-29",
+   "great": "2026-12-29",
+   "insight": "2026-12-29",
+   "ufcg": "2026-12-29",
+   "ufersa": "2026-12-29",
+   "uffic": "2026-12-29",
+   "uff": "2026-12-29",
+   "ufjf": "2026-12-29",
+   "ufjfpos": "2026-12-29",
+   "ufms": "2026-12-29",
+   "ufpb": "2026-12-29",
+   "ufpe": "2026-12-29",
+   "ufpel": "2026-12-29",
+   "ufpr": "2026-12-29",
+   "ufrgs": "2026-12-29",
+   "ufrgspos": "2026-12-29",
+   "ufrrj": "2026-12-29",
    "ufsc": "2026-12-28",
    "ufscine": "2026-12-28",
    "labsec": "2026-12-28",
-   "ufv": "2026-12-28",
-   "unbcic": "2026-12-28",
-   "unbdpg": "2026-12-28",
-   "unbppee": "2026-12-28",
-   "unicamp": "2026-12-28"
+   "ufv": "2026-12-29",
+   "unbcic": "2026-12-29",
+   "unbdpg": "2026-12-29",
+   "unbppee": "2026-12-29",
+   "unicamp": "2026-12-29"
   },
   "olhadas": 72,
   "itens": [
+   {
+    "mural": "ufmg",
+    "titulo": "Bolsa de pesquisa – Graduando – Segurança Cibernética no Combate ao Crime Organizado – Programa Capacidades Analíticas – Projeto DCC/UFMG – GSI/MPMG",
+    "onde": "UFMG, Ciência da Computação",
+    "cidade": "Belo Horizonte",
+    "link": "https://dcc.ufmg.br/oportunidade/bolsa-de-pesquisa-graduando-seguranca-cibernetica-no-combate-ao-crime-organizado-programa-capacidades-analiticas-projeto-dcc-ufmg-gsi-mpmg/",
+    "publicada": "2026-02-12"
+   },
    {
     "mural": "ufmg",
     "titulo": "Bolsas de Iniciação Científica (IC) – Projeto de Detecção de Golpes Digitais",
@@ -137,14 +145,6 @@
     "cidade": "Belo Horizonte",
     "link": "https://dcc.ufmg.br/oportunidade/bolsa-de-pesquisa-mestrando-direito-seguranca-cibernetica-e-lgpd-no-combate-ao-crime-organizado-projeto-gsi-mpmg/",
     "publicada": "2025-09-11"
-   },
-   {
-    "mural": "ufmg",
-    "titulo": "Bolsa de pesquisa – Graduando – Segurança Cibernética no Combate ao Crime Organizado – Programa Capacidades Analíticas – Projeto DCC/UFMG – GSI/MPMG",
-    "onde": "UFMG, Ciência da Computação",
-    "cidade": "Belo Horizonte",
-    "link": "https://dcc.ufmg.br/oportunidade/bolsa-de-pesquisa-graduando-seguranca-cibernetica-no-combate-ao-crime-organizado-programa-capacidades-analiticas-projeto-dcc-ufmg-gsi-mpmg/",
-    "publicada": "2026-02-12"
    },
    {
     "mural": "ufmg",
@@ -206,7 +206,7 @@
   ]
  },
  "paginas": {
-  "lido": "2026-12-28",
+  "lido": "2026-12-29",
   "itens": {
    "anpd-2026": {
     "link": "ok"
@@ -268,7 +268,7 @@
     "link": "ok"
    },
    "kryptus-usp": {
-    "link": "ok"
+    "link": "sem-leitura"
    },
    "clavis-unifei": {
     "link": "ok"
@@ -277,7 +277,7 @@
     "link": "sem-leitura"
    },
    "motorola-uea": {
-    "link": "ok"
+    "link": "sem-leitura"
    },
    "usp-larc": {
     "link": "ok"
