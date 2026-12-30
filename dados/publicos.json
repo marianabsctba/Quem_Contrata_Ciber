@@ -1,6 +1,6 @@
 {
  "concursos": {
-  "lido": "2026-12-29",
+  "lido": "2026-12-30",
   "prazos": {
    "cdhu-2026": {
     "fim": "2027-02-18",
@@ -56,71 +56,72 @@
   ]
  },
  "bolsas": {
-  "lido": "2026-12-29",
+  "lido": "2026-12-30",
   "olhadas": 96,
   "itens": []
  },
  "murais": {
-  "lido": "2026-12-29",
+  "lido": "2026-12-30",
   "fontes": {
-   "ufmg": "2026-12-29",
-   "icmc": "2026-12-29",
-   "unb": "2026-12-29",
-   "smartness": "2026-12-29",
-   "ufrn": "2026-12-29",
-   "cnpq": "2026-12-29",
-   "rnp": "2026-12-29",
-   "cpqd": "2026-12-29",
-   "each": "2026-12-29",
-   "facepe": "2026-12-29",
-   "facti": "2026-12-29",
-   "fapesc": "2026-12-29",
-   "finatec": "2026-12-29",
-   "ime": "2026-12-29",
-   "larc": "2026-12-29",
-   "lsitec": "2026-12-29",
-   "poli": "2026-12-28",
-   "pucrio": "2026-12-29",
-   "rnpnoticias": "2026-12-29",
-   "sbc": "2026-12-29",
-   "cimatec": "2026-12-29",
-   "uece": "2026-12-29",
-   "uerj": "2026-12-29",
-   "ufc": "2026-12-29",
-   "great": "2026-12-29",
-   "insight": "2026-12-29",
-   "ufcg": "2026-12-29",
-   "ufersa": "2026-12-29",
-   "uffic": "2026-12-29",
-   "uff": "2026-12-29",
-   "ufjf": "2026-12-29",
-   "ufjfpos": "2026-12-29",
-   "ufms": "2026-12-29",
-   "ufpb": "2026-12-29",
-   "ufpe": "2026-12-29",
-   "ufpel": "2026-12-29",
-   "ufpr": "2026-12-29",
-   "ufrgs": "2026-12-29",
-   "ufrgspos": "2026-12-29",
-   "ufrrj": "2026-12-29",
+   "ufmg": "2026-12-30",
+   "icmc": "2026-12-30",
+   "unb": "2026-12-30",
+   "smartness": "2026-12-30",
+   "ufrn": "2026-12-30",
+   "cnpq": "2026-12-30",
+   "iacr": "2026-12-30",
+   "rnp": "2026-12-30",
+   "cpqd": "2026-12-30",
+   "each": "2026-12-30",
+   "facepe": "2026-12-30",
+   "facti": "2026-12-30",
+   "fapesc": "2026-12-30",
+   "finatec": "2026-12-30",
+   "ime": "2026-12-30",
+   "larc": "2026-12-30",
+   "lsitec": "2026-12-30",
+   "poli": "2026-12-30",
+   "pucrio": "2026-12-30",
+   "rnpnoticias": "2026-12-30",
+   "sbc": "2026-12-30",
+   "cimatec": "2026-12-30",
+   "uece": "2026-12-30",
+   "uerj": "2026-12-30",
+   "ufc": "2026-12-30",
+   "great": "2026-12-30",
+   "insight": "2026-12-30",
+   "ufcg": "2026-12-30",
+   "ufersa": "2026-12-30",
+   "uffic": "2026-12-30",
+   "uff": "2026-12-30",
+   "ufjf": "2026-12-30",
+   "ufjfpos": "2026-12-30",
+   "ufms": "2026-12-30",
+   "ufpb": "2026-12-30",
+   "ufpe": "2026-12-30",
+   "ufpel": "2026-12-30",
+   "ufpr": "2026-12-30",
+   "ufrgs": "2026-12-30",
+   "ufrgspos": "2026-12-30",
+   "ufrrj": "2026-12-30",
    "ufsc": "2026-12-28",
    "ufscine": "2026-12-28",
    "labsec": "2026-12-28",
-   "ufv": "2026-12-29",
-   "unbcic": "2026-12-29",
-   "unbdpg": "2026-12-29",
-   "unbppee": "2026-12-29",
-   "unicamp": "2026-12-29"
+   "ufv": "2026-12-30",
+   "unbcic": "2026-12-30",
+   "unbdpg": "2026-12-30",
+   "unbppee": "2026-12-30",
+   "unicamp": "2026-12-30"
   },
   "olhadas": 72,
   "itens": [
    {
     "mural": "ufmg",
-    "titulo": "Bolsa de pesquisa – Graduando – Segurança Cibernética no Combate ao Crime Organizado – Programa Capacidades Analíticas – Projeto DCC/UFMG – GSI/MPMG",
+    "titulo": "Postdoctoral Fellowship – Open Positions in Cybersecurity",
     "onde": "UFMG, Ciência da Computação",
     "cidade": "Belo Horizonte",
-    "link": "https://dcc.ufmg.br/oportunidade/bolsa-de-pesquisa-graduando-seguranca-cibernetica-no-combate-ao-crime-organizado-programa-capacidades-analiticas-projeto-dcc-ufmg-gsi-mpmg/",
-    "publicada": "2026-02-12"
+    "link": "https://dcc.ufmg.br/oportunidade/postdoctoral-fellowship-open-positions-in-cybersecurity/",
+    "publicada": "2022-09-22"
    },
    {
     "mural": "ufmg",
@@ -132,11 +133,19 @@
    },
    {
     "mural": "ufmg",
-    "titulo": "Postdoctoral Fellowship – Open Positions in Cybersecurity",
+    "titulo": "Bolsa de Pós-Doutorado – Cibersegurança",
     "onde": "UFMG, Ciência da Computação",
     "cidade": "Belo Horizonte",
-    "link": "https://dcc.ufmg.br/oportunidade/postdoctoral-fellowship-open-positions-in-cybersecurity/",
-    "publicada": "2022-09-22"
+    "link": "https://dcc.ufmg.br/oportunidade/bolsa-de-pos-doutorado-vagas-abertas-em-ciberseguranca/",
+    "publicada": "2024-06-03"
+   },
+   {
+    "mural": "ufmg",
+    "titulo": "Bolsa de pesquisa – Graduando – Segurança Cibernética no Combate ao Crime Organizado – Programa Capacidades Analíticas – Projeto DCC/UFMG – GSI/MPMG",
+    "onde": "UFMG, Ciência da Computação",
+    "cidade": "Belo Horizonte",
+    "link": "https://dcc.ufmg.br/oportunidade/bolsa-de-pesquisa-graduando-seguranca-cibernetica-no-combate-ao-crime-organizado-programa-capacidades-analiticas-projeto-dcc-ufmg-gsi-mpmg/",
+    "publicada": "2026-02-12"
    },
    {
     "mural": "ufmg",
@@ -145,14 +154,6 @@
     "cidade": "Belo Horizonte",
     "link": "https://dcc.ufmg.br/oportunidade/bolsa-de-pesquisa-mestrando-direito-seguranca-cibernetica-e-lgpd-no-combate-ao-crime-organizado-projeto-gsi-mpmg/",
     "publicada": "2025-09-11"
-   },
-   {
-    "mural": "ufmg",
-    "titulo": "Bolsa de Pós-Doutorado – Cibersegurança",
-    "onde": "UFMG, Ciência da Computação",
-    "cidade": "Belo Horizonte",
-    "link": "https://dcc.ufmg.br/oportunidade/bolsa-de-pos-doutorado-vagas-abertas-em-ciberseguranca/",
-    "publicada": "2024-06-03"
    },
    {
     "mural": "icmc",
@@ -206,7 +207,7 @@
   ]
  },
  "paginas": {
-  "lido": "2026-12-29",
+  "lido": "2026-12-30",
   "itens": {
    "anpd-2026": {
     "link": "ok"
@@ -268,7 +269,7 @@
     "link": "ok"
    },
    "kryptus-usp": {
-    "link": "sem-leitura"
+    "link": "ok"
    },
    "clavis-unifei": {
     "link": "ok"
@@ -280,7 +281,7 @@
     "link": "sem-leitura"
    },
    "usp-larc": {
-    "link": "ok"
+    "link": "sem-leitura"
    },
    "telios-unimar": {
     "link": "ok"
@@ -297,7 +298,7 @@
   }
  },
  "noticias": {
-  "lido": "2026-12-28",
+  "lido": "2026-12-30",
   "itens": [
    {
     "titulo": "Evento reúne universidades e Clavis para discutir tópicos emergentes em cibersegurança",
