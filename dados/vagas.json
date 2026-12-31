@@ -1,16 +1,16 @@
 {
- "atualizado": "2026-12-30T17:10:50.614Z",
+ "atualizado": "2026-12-31T17:23:04.216Z",
  "empresas": {
   "ogasec": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "rainforest-technologies": {
    "link": "bloqueia-robo"
   },
   "ibsec": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "hackone": {
    "link": "bloqueia-robo",
@@ -18,7 +18,7 @@
   },
   "solyd": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "segura-ex-senhasegura": {
    "link": "bloqueia-robo",
@@ -78,19 +78,19 @@
      "publicada": "2026-12-14"
     }
    ],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "axur": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "apura-cyber-intelligence": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "conviso": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [
     {
      "titulo": "Junior/Pleno Application Security Consultant - Remote",
@@ -109,19 +109,19 @@
      "publicada": "2026-12-04"
     }
    ],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "blockbit": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "bluepex": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "gocache": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [
     {
      "titulo": "Banco de Talentos l GERAL",
@@ -140,39 +140,39 @@
      "publicada": "2026-04-28"
     }
    ],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "huge-networks": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "bughunt": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "vantico": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "gat-infosec": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "tenchi-security": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "zenox": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "ecotrust": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "vultus": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [
     {
      "titulo": "Analista de Blue Team Sênior (Foco em Resposta a Incidente)",
@@ -199,35 +199,35 @@
      "publicada": "2026-12-09"
     }
    ],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "hacker-rangers": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "eskive": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "phishx": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "beephish": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "gatefy": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "hsc-labs": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "lumiun": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [
     {
      "titulo": "Estágio em Comunicação e Marketing Digital",
@@ -237,35 +237,35 @@
      "publicada": "2019-02-10"
     }
    ],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "starti": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "winco": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "syhunt": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "netsensor": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "vaultone": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "netadmin-software": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "kryptus": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [
     {
      "titulo": "🟡Desenvolvedor(a) de FPGA - Criptografia e Redes de Alto Desempenho | HÍBRIDO-CAMPINAS/SP",
@@ -297,11 +297,11 @@
      "publicada": "2020-10-30"
     }
    ],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "dinamo": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [
     {
      "titulo": "ANALISTA DE SUPORTE PL",
@@ -330,23 +330,23 @@
      "publicada": "2026-12-04"
     }
    ],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "eval": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "first-tech": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "modulo": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "privacy-tools": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [
     {
      "titulo": "Analista de Sucesso ao Cliente Jr - Porto Alegre (presencial)",
@@ -376,11 +376,11 @@
      "publicada": "2026-11-24"
     }
    ],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "dponet": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [
     {
      "titulo": "Banco de Talentos - Área Comercial SaaS B2B",
@@ -402,29 +402,29 @@
      "publicada": "2026-12-09"
     }
    ],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "zerum": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "e-trust": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "sec4u": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "netbr-sek": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "efi": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [
     {
      "titulo": "Pessoa Engenheira de Cibersegurança Júnior",
@@ -444,21 +444,21 @@
      "publicada": "2026-12-23"
     }
    ],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "celcoin": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "quod": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "unico": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [
     {
      "titulo": "Customer Success Operations Intern",
@@ -469,11 +469,11 @@
      "atualizada": "2026-12-14"
     }
    ],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "certta-ex-caf": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [
     {
      "titulo": "Analista Legal Pleno",
@@ -509,21 +509,21 @@
      "atualizada": "2026-11-30"
     }
    ],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "idwall": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "clearsale": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "incognia": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [
     {
      "titulo": "Banco de Talentos Incognia",
@@ -549,11 +549,11 @@
      "atualizada": "2026-10-23"
     }
    ],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "serasa-experian": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [
     {
      "titulo": "Analista de GRC Corporativo Sênior - Implementação de IA",
@@ -587,11 +587,11 @@
      "publicada": "2026-11-06"
     }
    ],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "topaz": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [
     {
      "titulo": "RiskOps Analyst (Threat-Intelligence)",
@@ -608,33 +608,33 @@
      "publicada": "2026-12-21"
     }
    ],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "neoway": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "valid": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "certisign": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "soluti": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "safeweb": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [
     {
      "titulo": "Analista de Segurança da Informação Sênior",
@@ -645,39 +645,39 @@
      "atualizada": "2026-12-17"
     }
    ],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "bry": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "oz-forensics": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "feedzai": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "biocatch": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "jumio": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "sumsub": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "grupo-ntsec": {
    "link": "bloqueia-robo"
@@ -687,7 +687,7 @@
   },
   "security-first": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [
     {
      "titulo": "Analista Comercial JR",
@@ -747,7 +747,7 @@
      "publicada": "2026-10-12"
     }
    ],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "infomach": {
    "link": "bloqueia-robo",
@@ -755,23 +755,23 @@
   },
   "fasthelp": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "interatell": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "ostec": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "lc-sec": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "tempest": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [
     {
      "titulo": "Analista de Segurança da Informação 2 - Gestão de Identidades e Acessos (IAM/PAM)",
@@ -798,11 +798,11 @@
      "atualizada": "2026-10-06"
     }
    ],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "ish-tecnologia": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [
     {
      "titulo": "Analista de Alianças e Parcerias (Comercial)",
@@ -825,11 +825,11 @@
      "publicada": "2026-12-18"
     }
    ],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "clavis": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [
     {
      "titulo": "Analista de Operações de Segurança - Defesa/MSS",
@@ -837,14 +837,16 @@
      "url": "https://clavis.inhire.app/vagas/681e15b0-b5c7-4318-a86b-a3d3e0e8bd9a/analista-de-operacoes-de-seguranca-defesa-mss",
      "remoto": true,
      "ciber": true,
-     "publicada": "2026-12-29"
+     "publicada": "2026-12-29",
+     "atualizada": "2026-12-30"
     },
     {
      "titulo": "Analista de Operações de Segurança - Defesa/MSS (Presencial São Paulo/SP)",
      "local": "São Paulo, SP, BR",
      "url": "https://clavis.inhire.app/vagas/0bbaf9ee-136d-4b07-ae94-a0f17389da44/analista-de-operacoes-de-seguranca-defesa-mss-presencial-sao-paulo-sp",
      "ciber": true,
-     "publicada": "2026-12-29"
+     "publicada": "2026-12-29",
+     "atualizada": "2026-12-30"
     },
     {
      "titulo": "Analista/Técnico de Operações de Segurança - InfraSec/MSS - Presencial RJ",
@@ -852,14 +854,14 @@
      "url": "https://clavis.inhire.app/vagas/b052856b-536c-457a-88b7-31918ec7a354/analista-tecnico-de-operacoes-de-seguranca-infrasec-mss-presencial-rj",
      "ciber": true,
      "publicada": "2026-10-21",
-     "atualizada": "2026-12-07"
+     "atualizada": "2026-12-30"
     }
    ],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "asper": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [
     {
      "titulo": "Analista de Entrega de Serviços de Cibersegurança (SDA) Pleno",
@@ -971,11 +973,11 @@
      "atualizada": "2026-12-22"
     }
    ],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "redbelt-security": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [
     {
      "titulo": "Analista de Pré-Vendas Sênior",
@@ -1051,28 +1053,35 @@
      "publicada": "2026-10-14"
     }
    ],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "sek": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [
     {
      "titulo": "Analista de Infraestrutura Pleno",
      "local": "São Paulo, BR",
      "url": "https://jobs.quickin.io/sek/jobs/6b184ef65007f600122cab31",
      "publicada": "2026-12-08"
+    },
+    {
+     "titulo": "Analista de Segurança da Informação Pleno - Foco em Windows",
+     "local": "São Paulo, BR",
+     "url": "https://jobs.quickin.io/sek/jobs/6af32f9a3e548f0013eb11f7",
+     "ciber": true,
+     "publicada": "2026-11-10"
     }
    ],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "cipher-prosegur": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "stefanini": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [
     {
      "titulo": "ADVOGADO PL- Privacidade & Proteção de Dados",
@@ -1080,13 +1089,6 @@
      "url": "https://stefanini.gupy.io/jobs/12480529",
      "ciber": true,
      "publicada": "2026-09-18"
-    },
-    {
-     "titulo": "Analista Administrativo Pré-vendas Pleno - Telecom & Cybersecurity",
-     "local": "São Paulo, SP, Brasil",
-     "url": "https://stefanini.gupy.io/jobs/12951033",
-     "ciber": true,
-     "publicada": "2026-11-27"
     },
     {
      "titulo": "Analista de Cyber Threat Intelligence (CTI) Sênior",
@@ -1147,15 +1149,15 @@
      "publicada": "2026-12-28"
     }
    ],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "vortex-security": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "novared": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [
     {
      "titulo": "Analista de Segurança da Informação Pleno - Zscaler",
@@ -1172,15 +1174,15 @@
      "publicada": "2026-12-03"
     }
    ],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "scunna": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "netsecurity": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [
     {
      "titulo": "Analista de Segurança da Informação - N2 (12x36 - Noturno)",
@@ -1202,15 +1204,15 @@
      "publicada": "2026-09-25"
     }
    ],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "network-secure": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "future": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [
     {
      "titulo": "ANALISTA DE DETECÇÃO E TRIAGEM DE INCIDENTES",
@@ -1279,15 +1281,15 @@
      "publicada": "2026-10-15"
     }
    ],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "cg-one-ex-compugraf": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "netconn": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [
     {
      "titulo": "Banco de Talentos - Executivo de Vendas - Cibersegurança",
@@ -1306,11 +1308,11 @@
      "publicada": "2025-04-29"
     }
    ],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "solo-network": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [
     {
      "titulo": "Analista de Governança de Serviços de TI PL Cooperado",
@@ -1429,11 +1431,11 @@
      "publicada": "2026-12-15"
     }
    ],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "qos-tecnologia": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [
     {
      "titulo": "Analista de Segurança da Informação PL- Gestão de Vulnerabilidades",
@@ -1450,11 +1452,11 @@
      "publicada": "2026-11-10"
     }
    ],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "tripla": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [
     {
      "titulo": "Account Manager Sênior",
@@ -1494,15 +1496,15 @@
      "publicada": "2026-12-28"
     }
    ],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "e-safer": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "next4sec": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "solor": {
    "link": "bloqueia-robo",
@@ -1514,23 +1516,23 @@
   },
   "vigilant": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "arx-cyber-ex-brasiline": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "alleasy": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "leadcomm": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "athena-security": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "ol-tecnologia": {
    "link": "bloqueia-robo",
@@ -1538,49 +1540,49 @@
   },
   "aser-security": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "oplium": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "inorpel-cybersecurity": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "under-protection": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "contacta": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "cylk": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "ngsx": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "securebyte": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "cloud-target": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "globalweb": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "csp-tech": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [
     {
      "titulo": "Analista de Segurança da Informação Sênior | Incident Response (CSIR)",
@@ -1597,29 +1599,29 @@
      "publicada": "2026-11-19"
     }
    ],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "7comm": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "decatron": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "microhard": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "kumulus": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "logicalis": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [
     {
      "titulo": "Cyber Security Automation (SIEM/SOAR)",
@@ -1636,17 +1638,17 @@
      "publicada": "2026-12-21"
     }
    ],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "claranet-brasil": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "teltec-solutions": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [
     {
      "titulo": "Analista de SOC I - Monitoramento",
@@ -1656,15 +1658,15 @@
      "publicada": "2026-12-23"
     }
    ],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "service-it": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "it-one": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [
     {
      "titulo": "[Banco de Talentos] Analista de Segurança da Informação Pleno",
@@ -1682,11 +1684,11 @@
      "publicada": "2026-12-01"
     }
    ],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "lanlink": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [
     {
      "titulo": "Administrador de Cibersegurança - Natal RN",
@@ -1718,17 +1720,17 @@
      "publicada": "2026-10-13"
     }
    ],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "approach": {
    "link": "ok",
    "vagas": [],
-   "lido": "2026-12-30",
-   "conferido": "2026-12-30"
+   "lido": "2026-12-31",
+   "conferido": "2026-12-31"
   },
   "altasnet": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [
     {
      "titulo": "Analista de Cibersegurança Junior — Defensive Cybersecurity",
@@ -1805,27 +1807,27 @@
      "publicada": "2026-12-29"
     }
    ],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "techbiz": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "penso": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "sencinet": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "hexa-it": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "compwire": {
    "link": "quebrado",
@@ -1833,13 +1835,13 @@
   },
   "sysmanager": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "tecnocomp": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "algar": {
    "link": "bloqueia-robo",
@@ -1905,23 +1907,23 @@
      "publicada": "2026-12-24"
     }
    ],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "claro": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "claro-empresas-embratel": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "global-hitss": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [
     {
      "titulo": "22645-Analista de Segurança da Informação",
@@ -1944,63 +1946,112 @@
      "url": "https://globalhitss.gupy.io/jobs/12994807",
      "ciber": true,
      "publicada": "2026-12-18"
+    },
+    {
+     "titulo": "23228-Especialista Segurança da Informação SR.",
+     "local": "São Paulo, SP, Brasil",
+     "url": "https://globalhitss.gupy.io/jobs/13089439",
+     "ciber": true,
+     "publicada": "2026-12-30"
+    },
+    {
+     "titulo": "23229-Especialista Segurança da Informação SR",
+     "local": "São Paulo, SP, Brasil",
+     "url": "https://globalhitss.gupy.io/jobs/13089430",
+     "ciber": true,
+     "publicada": "2026-12-30"
+    },
+    {
+     "titulo": "23230-Especialista Segurança da Informação SR",
+     "local": "São Paulo, SP, Brasil",
+     "url": "https://globalhitss.gupy.io/jobs/13089433",
+     "ciber": true,
+     "publicada": "2026-12-30"
+    },
+    {
+     "titulo": "23233-Especialista Segurança da Informação",
+     "local": "São Paulo, SP, Brasil",
+     "url": "https://globalhitss.gupy.io/jobs/13089440",
+     "ciber": true,
+     "publicada": "2026-12-30"
+    },
+    {
+     "titulo": "23234-Especialista Segurança da Informação",
+     "local": "São Paulo, SP, Brasil",
+     "url": "https://globalhitss.gupy.io/jobs/13089441",
+     "ciber": true,
+     "publicada": "2026-12-30"
+    },
+    {
+     "titulo": "23235-Especialista Segurança da Informação",
+     "local": "São Paulo, SP, Brasil",
+     "url": "https://globalhitss.gupy.io/jobs/13089442",
+     "ciber": true,
+     "publicada": "2026-12-30"
+    },
+    {
+     "titulo": "23236-Especialista Segurança da Informação",
+     "local": "São Paulo, SP, Brasil",
+     "url": "https://globalhitss.gupy.io/jobs/13089429",
+     "ciber": true,
+     "publicada": "2026-12-30"
     }
    ],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "vivo": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "tivit": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "sonda": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "kyndryl": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [],
    "lido": "2026-12-26",
    "falha": "429 em kyndryl.wd5.myworkdayjobs.com"
   },
   "ntt-data": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "eviden-atos": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "unisys": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [],
    "lido": "2026-12-26",
    "falha": "429 em unisys.wd5.myworkdayjobs.com"
   },
   "locaweb-lwsa": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "inmetrics": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "positivo-tecnologia": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "daryus": {
    "link": "bloqueia-robo"
@@ -2013,7 +2064,7 @@
   },
   "vonbz": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [
     {
      "titulo": "Analista de Cybersecurity | ZTNA| Híbrido",
@@ -2040,19 +2091,19 @@
      "atualizada": "2026-10-14"
     }
    ],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "blaze-information-security": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "hakai-security": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "ibliss": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [
     {
      "titulo": "Application Security Jr.",
@@ -2083,45 +2134,45 @@
      "publicada": "2026-11-23"
     }
    ],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "safeway": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "afrika-tecnologia": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "berghem": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "resh": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "guardsi": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "infosec-security": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "strong-security": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "ventura-erm": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "deloitte": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [
     {
      "titulo": "Analista de Cybersecurity Pleno - São Paulo",
@@ -2238,19 +2289,19 @@
      "publicada": "2026-12-10"
     }
    ],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "pwc": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "ey": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "kpmg": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [
     {
      "titulo": "Analista SecOps & FinOps Pleno (Azure)",
@@ -2292,44 +2343,44 @@
      "atualizada": "2026-12-01"
     }
    ],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "accenture": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "falha": "429 em accenture.wd103.myworkdayjobs.com"
   },
   "capgemini": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "dxc-technology": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "bdo": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "grant-thornton": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "forvis-mazars": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "protiviti": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "kroll": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "control-risks": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [
     {
      "titulo": "Cyber Incident Response Analyst - Night Shift",
@@ -2339,25 +2390,25 @@
      "publicada": "2026-12-15"
     }
    ],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "fti-consulting": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "marsh": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "peers": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "ciet": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [
     {
      "titulo": "[Job-32921] Senior Cyber & AI Developer, Brazil",
@@ -2408,53 +2459,53 @@
      "publicada": "2026-12-29"
     }
    ],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "zup": {
    "link": "bloqueia-robo",
    "conferido": "2026-12-28",
    "vagas": [],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "gft": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "cesar": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "cpqd": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "sidi": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "venturus": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "instituto-eldorado": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "rnp": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "m3corp": {
    "link": "bloqueia-robo"
@@ -2467,11 +2518,11 @@
   },
   "clm": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "nova8": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "aiqon": {
    "link": "bloqueia-robo",
@@ -2479,29 +2530,29 @@
   },
   "esy": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "netsafe-corp": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "adistec": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "exclusive-networks": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "falha": "429 em exclusivenetworks.wd103.myworkdayjobs.com"
   },
   "westcon-comstor": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "td-synnex": {
-   "link": "ok",
+   "link": "bloqueia-robo",
    "conferido": "2026-12-30",
    "vagas": [],
    "lido": "2026-12-26",
@@ -2512,19 +2563,19 @@
   },
   "scansource-brasil": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "arrow": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [],
    "lido": "2026-12-26"
   },
   "wdc-networks": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [
     {
      "titulo": "Gerente de Produtos / Cibersegurança",
@@ -2534,17 +2585,17 @@
      "publicada": "2026-11-24"
     }
    ],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "connectoway": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "brasoftware": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [
     {
      "titulo": "Analista de Serviços SR (Security)",
@@ -2555,41 +2606,41 @@
      "atualizada": "2026-11-13"
     }
    ],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "portnet": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "algosec": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "tufin": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "versa-networks": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "aqua-security": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "sysdig": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "orca-security": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "securityscorecard": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [
     {
      "titulo": "Distinguished Software Engineer, AI",
@@ -2629,48 +2680,48 @@
      "publicada": "2026-11-20"
     }
    ],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "bitsight": {
    "link": "bloqueia-robo"
   },
   "zerofox": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "flashpoint": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "cellebrite": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "magnet-forensics": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "zimperium": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "lookout": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "malwarebytes": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "semgrep": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "mimecast": {
    "link": "bloqueia-robo"
@@ -2689,41 +2740,41 @@
   },
   "graylog": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "nord-security": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "n-able": {
    "link": "bloqueia-robo"
   },
   "kaseya": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "arcserve": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "nutanix": {
    "link": "bloqueia-robo"
   },
   "citrix-cloud-software-group": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "gitlab": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "jamf": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "fortinet": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [
     {
      "titulo": "Sales Apprentice",
@@ -2733,11 +2784,11 @@
      "publicada": "2026-11-24"
     }
    ],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "palo-alto-networks": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "falha": "429 em paloaltonetworks.wd5.myworkdayjobs.com",
    "vagas": [
     {
@@ -2893,7 +2944,7 @@
   },
   "crowdstrike": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [
     {
      "titulo": "Corporate Account Executive (Remote, BRA)",
@@ -2948,28 +2999,28 @@
      "publicada": "2026-12-09"
     }
    ],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "cisco-e-splunk": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "trend-micro": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "falha": "429 em trendmicro.wd3.myworkdayjobs.com"
   },
   "kaspersky": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "eset": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "sophos": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [
     {
      "titulo": "Channel Account Executive - MSSP (Spanish, Portuguese, and English)",
@@ -2986,17 +3037,17 @@
      "publicada": "2026-11-19"
     }
    ],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "sonicwall": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "watchguard": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [
     {
      "titulo": "DevOps Engineer",
@@ -3011,11 +3062,11 @@
      "publicada": "2026-12-17"
     }
    ],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "zscaler": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [
     {
      "titulo": "Sales Account Executive - Majors",
@@ -3032,11 +3083,11 @@
      "atualizada": "2026-12-17"
     }
    ],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "netskope": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [
     {
      "titulo": "Channel Solutions Engineer",
@@ -3067,17 +3118,17 @@
      "atualizada": "2026-12-16"
     }
    ],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "cato-networks": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "cloudflare": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [
     {
      "titulo": "Business Development Representative (BDR), LATAM Portuguese Speaking",
@@ -3106,37 +3157,37 @@
      "local": "Distributed",
      "url": "https://boards.greenhouse.io/cloudflare/jobs/8415399?gh_jid=8415399",
      "publicada": "2026-11-24",
-     "atualizada": "2026-12-16"
+     "atualizada": "2026-12-30"
     }
    ],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "akamai": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "f5": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "falha": "429 em ffive.wd5.myworkdayjobs.com",
    "vagas": [],
    "lido": "2026-12-28"
   },
   "thales-imperva": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "radware": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "a10-networks": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "netscout": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [
     {
      "titulo": "Sales Engineer",
@@ -3149,31 +3200,31 @@
   },
   "appgate": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "hillstone-networks": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "extreme-networks": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [],
    "lido": "2026-12-26"
   },
   "huawei": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "hpe-aruba": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "okta": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [
     {
      "titulo": "Regional Alliance Manager, Brazil",
@@ -3182,24 +3233,24 @@
      "publicada": "2026-12-11"
     }
    ],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "sailpoint": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "falha": "429 em sailpoint.wd1.myworkdayjobs.com",
    "vagas": [],
    "lido": "2026-12-26"
   },
   "beyondtrust": {
-   "link": "ok",
+   "link": "bloqueia-robo",
    "vagas": [],
-   "lido": "2026-12-30",
+   "lido": "2026-12-31",
    "conferido": "2026-12-30"
   },
   "delinea": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [
     {
      "titulo": "Regional Sales Director - LATAM",
@@ -3208,33 +3259,33 @@
      "publicada": "2026-12-15"
     }
    ],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "ping-identity": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "saviynt": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "semperis": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "silverfort": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "yubico": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [
     {
      "titulo": "Commercial Named Account Executive, Brazil",
@@ -3244,35 +3295,35 @@
      "atualizada": "2026-12-22"
     }
    ],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "onespan": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "digicert": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "sectigo": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "keeper-security": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "tenable": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [
     {
      "titulo": "Technical Support Engineer - Bilingual English/Portuguese – Brasil/ São Paulo (Remote)",
@@ -3291,54 +3342,54 @@
      "atualizada": "2026-12-21"
     }
    ],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "qualys": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "falha": "429 em qualys.wd5.myworkdayjobs.com"
   },
   "rapid7": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "sentinelone": {
    "link": "bloqueia-robo",
    "vagas": [],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "trellix": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "bitdefender": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "threatlocker": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "arctic-wolf": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "falha": "429 em arcticwolf.wd1.myworkdayjobs.com",
    "vagas": [],
    "lido": "2026-12-28"
   },
   "levelblue": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "huntress": {
    "link": "ok",
    "vagas": [],
-   "lido": "2026-12-30",
-   "conferido": "2026-12-30"
+   "lido": "2026-12-31",
+   "conferido": "2026-12-31"
   },
   "elastic": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [
     {
      "titulo": "Principal Solutions Architect, Security Specialist",
@@ -3349,60 +3400,60 @@
      "atualizada": "2026-12-08"
     }
    ],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "wazuh": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "exabeam": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "securonix": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "sumo-logic": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "datadog": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "dynatrace": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "zabbix": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "grafana-labs": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "varonis": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "forcepoint": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "falha": "429 em forcepoint.wd1.myworkdayjobs.com",
    "vagas": [],
    "lido": "2026-12-26"
   },
   "proofpoint": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "falha": "429 em proofpoint.wd5.myworkdayjobs.com",
    "vagas": [
     {
@@ -3453,11 +3504,11 @@
   },
   "abnormal-ai": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "knowbe4": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [
     {
      "titulo": "Core Support Manager (Fluent in English)",
@@ -3527,6 +3578,12 @@
      "publicada": "2026-12-16"
     },
     {
+     "titulo": "Lead Talent Acquisition Partner (Located in São Paulo, Brazil)",
+     "local": "São Paulo, Brazil",
+     "url": "https://job-boards.greenhouse.io/knowbe4/jobs/9003662002",
+     "publicada": "2026-12-31"
+    },
+    {
      "titulo": "Renewal Specialist (Tech Touch) (Hybrid)",
      "local": "São Paulo, Brazil",
      "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8655295002",
@@ -3575,37 +3632,37 @@
      "atualizada": "2026-11-25"
     }
    ],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "onetrust": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "teramind": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "recorded-future": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "group-ib": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "socradar": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "lumu": {
    "link": "bloqueia-robo",
@@ -3613,54 +3670,54 @@
   },
   "darktrace": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "falha": "429 em darktrace.wd3.myworkdayjobs.com"
   },
   "vectra-ai": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "extrahop": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "claroty": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "nozomi-networks": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "dragos": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "tanium": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "ivanti": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "manageengine-zoho": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "wiz": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [
     {
      "titulo": "Manager, Solutions Support Engineering - São Paulo (SP), Brazil",
@@ -3679,11 +3736,11 @@
      "atualizada": "2026-11-20"
     }
    ],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "snyk": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [
     {
      "titulo": "Senior Solutions Engineer - Portuguese Speaking",
@@ -3693,35 +3750,35 @@
      "publicada": "2026-11-20"
     }
    ],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "checkmarx": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "veracode": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "appdome": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "pentera": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "picus-security": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "cymulate": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [
     {
      "titulo": "Technical Account Manager",
@@ -3730,55 +3787,55 @@
      "publicada": "2026-12-28"
     }
    ],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "hackerone": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "bugcrowd": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "strike": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "illumio": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "fortra": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [],
    "lido": "2026-12-26"
   },
   "veeam": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "commvault": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "cohesity": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "rubrik": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "vagas": [
     {
      "titulo": "Account Executive, LatAm - Brazil",
@@ -3792,57 +3849,63 @@
      "local": "Sao Paulo, Brazil",
      "url": "https://www.rubrik.com/company/careers/departments/job.8399924?gh_jid=8399924",
      "publicada": "2026-12-30"
+    },
+    {
+     "titulo": "Sr. Sales Engineer, LatAm - Brazil",
+     "local": "Sao Paulo, Brazil",
+     "url": "https://www.rubrik.com/company/careers/departments/job.8464375?gh_jid=8464375",
+     "publicada": "2026-12-30"
     }
    ],
-   "lido": "2026-12-30"
+   "lido": "2026-12-31"
   },
   "acronis": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "broadcom-symantec": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "opentext": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "microsoft": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "google": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "aws": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "ibm": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "red-hat": {
    "link": "ok",
-   "conferido": "2026-12-30",
+   "conferido": "2026-12-31",
    "falha": "429 em redhat.wd5.myworkdayjobs.com",
    "vagas": [],
    "lido": "2026-12-26"
   },
   "oracle": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   },
   "genetec": {
    "link": "ok",
-   "conferido": "2026-12-30"
+   "conferido": "2026-12-31"
   }
  },
  "mercado": {
   "gupy": {
-   "lido": "2026-12-30",
+   "lido": "2026-12-31",
    "vagas": [
     {
      "titulo": "💳 Analista Júnior de IAM - Híbrido/SP",
@@ -3893,6 +3956,69 @@
      "pagina": "https://globalhitss.gupy.io/"
     },
     {
+     "titulo": "23228-Especialista Segurança da Informação SR.",
+     "local": "São Paulo, São Paulo, Brasil",
+     "url": "https://globalhitss.gupy.io/jobs/13089439",
+     "ciber": true,
+     "publicada": "2026-12-30",
+     "empresa": "Hitss Brasil",
+     "pagina": "https://globalhitss.gupy.io/"
+    },
+    {
+     "titulo": "23229-Especialista Segurança da Informação SR",
+     "local": "São Paulo, São Paulo, Brasil",
+     "url": "https://globalhitss.gupy.io/jobs/13089430",
+     "ciber": true,
+     "publicada": "2026-12-30",
+     "empresa": "Hitss Brasil",
+     "pagina": "https://globalhitss.gupy.io/"
+    },
+    {
+     "titulo": "23230-Especialista Segurança da Informação SR",
+     "local": "São Paulo, São Paulo, Brasil",
+     "url": "https://globalhitss.gupy.io/jobs/13089433",
+     "ciber": true,
+     "publicada": "2026-12-30",
+     "empresa": "Hitss Brasil",
+     "pagina": "https://globalhitss.gupy.io/"
+    },
+    {
+     "titulo": "23233-Especialista Segurança da Informação",
+     "local": "São Paulo, São Paulo, Brasil",
+     "url": "https://globalhitss.gupy.io/jobs/13089440",
+     "ciber": true,
+     "publicada": "2026-12-30",
+     "empresa": "Hitss Brasil",
+     "pagina": "https://globalhitss.gupy.io/"
+    },
+    {
+     "titulo": "23234-Especialista Segurança da Informação",
+     "local": "São Paulo, São Paulo, Brasil",
+     "url": "https://globalhitss.gupy.io/jobs/13089441",
+     "ciber": true,
+     "publicada": "2026-12-30",
+     "empresa": "Hitss Brasil",
+     "pagina": "https://globalhitss.gupy.io/"
+    },
+    {
+     "titulo": "23235-Especialista Segurança da Informação",
+     "local": "São Paulo, São Paulo, Brasil",
+     "url": "https://globalhitss.gupy.io/jobs/13089442",
+     "ciber": true,
+     "publicada": "2026-12-30",
+     "empresa": "Hitss Brasil",
+     "pagina": "https://globalhitss.gupy.io/"
+    },
+    {
+     "titulo": "23236-Especialista Segurança da Informação",
+     "local": "São Paulo, São Paulo, Brasil",
+     "url": "https://globalhitss.gupy.io/jobs/13089429",
+     "ciber": true,
+     "publicada": "2026-12-30",
+     "empresa": "Hitss Brasil",
+     "pagina": "https://globalhitss.gupy.io/"
+    },
+    {
      "titulo": "Administrador de Cibersegurança - Natal RN",
      "local": "Natal, Rio Grande do Norte, Brasil",
      "url": "https://vempralanlink.gupy.io/jobs/12694243",
@@ -3917,15 +4043,6 @@
      "url": "https://stefanini.gupy.io/jobs/12480529",
      "ciber": true,
      "publicada": "2026-09-18",
-     "empresa": "Stefanini Group",
-     "pagina": "https://stefanini.gupy.io/"
-    },
-    {
-     "titulo": "Analista Administrativo Pré-vendas Pleno - Telecom & Cybersecurity",
-     "local": "São Paulo, São Paulo, Brasil",
-     "url": "https://stefanini.gupy.io/jobs/12951033",
-     "ciber": true,
-     "publicada": "2026-11-27",
      "empresa": "Stefanini Group",
      "pagina": "https://stefanini.gupy.io/"
     },
@@ -4084,6 +4201,24 @@
      "pagina": "https://sicoobpro.gupy.io/"
     },
     {
+     "titulo": "Analista de GRC e Privacidade Sênior",
+     "local": "São Paulo, São Paulo, Brasil",
+     "url": "https://abtatividades.gupy.io/jobs/13089761",
+     "ciber": true,
+     "publicada": "2026-12-30",
+     "empresa": "ABT Atividades",
+     "pagina": "https://abtatividades.gupy.io/"
+    },
+    {
+     "titulo": "Analista de Infraestrutura Sr (Gestão de Vulnerabilidades) - Unidade São Bento- SP (híbrido)",
+     "local": "São Paulo, São Paulo, Brasil",
+     "url": "https://atentoti.gupy.io/jobs/13088762",
+     "ciber": true,
+     "publicada": "2026-12-30",
+     "empresa": "Atento TI",
+     "pagina": "https://atentoti.gupy.io/"
+    },
+    {
      "titulo": "Analista de Prevenção a Fraude",
      "local": "Uberlândia, Minas Gerais, Brasil",
      "url": "https://socialbank.gupy.io/jobs/4505388",
@@ -4203,16 +4338,6 @@
      "publicada": "2026-12-17",
      "empresa": "Lanlink Informática",
      "pagina": "https://vempralanlink.gupy.io/"
-    },
-    {
-     "titulo": "Analista de Relacionamento Pleno (Prevenção a Fraudes)",
-     "local": "Brasil",
-     "url": "https://unicredbr.gupy.io/jobs/12898843",
-     "remoto": true,
-     "ciber": true,
-     "publicada": "2026-11-17",
-     "empresa": "Unicred",
-     "pagina": "https://unicredbr.gupy.io/"
     },
     {
      "titulo": "Analista de Risco Operacional e Controle Internos (Cyber) - PL",
@@ -4398,6 +4523,15 @@
      "publicada": "2026-11-17",
      "empresa": "Dasa Tecnologia",
      "pagina": "https://dasatecnologia.gupy.io/"
+    },
+    {
+     "titulo": "Analista de Segurança da Informação Pleno | IAM, Governança de Acessos e Cyber Security",
+     "local": "São Paulo, São Paulo, Brasil",
+     "url": "https://vagasfgc.gupy.io/jobs/12765169",
+     "ciber": true,
+     "publicada": "2026-10-21",
+     "empresa": "FGC - Fundo Garantidor de Créditos",
+     "pagina": "https://vagasfgc.gupy.io/"
     },
     {
      "titulo": "Analista de Segurança da Informação Sênior",
@@ -4931,6 +5065,15 @@
      "pagina": "https://credsystem.gupy.io/"
     },
     {
+     "titulo": "ATENTO ESCALADA - Analista de Infraestrutura Sr (Gestão de Vulnerabilidades) - híbrido",
+     "local": "São Paulo, São Paulo, Brasil",
+     "url": "https://escalada.gupy.io/jobs/13089117",
+     "ciber": true,
+     "publicada": "2026-12-30",
+     "empresa": "Escalada",
+     "pagina": "https://escalada.gupy.io/"
+    },
+    {
      "titulo": "Banco de Talentos - Executivo de Vendas - Cibersegurança",
      "local": "São Paulo, São Paulo, Brasil",
      "url": "https://netconn.gupy.io/jobs/9632383",
@@ -5073,7 +5216,7 @@
      "pagina": "https://redbeltsecurity.gupy.io/"
     },
     {
-     "titulo": "Consultor(a) ServiceNow – GRC/IRM",
+     "titulo": "Consultor(a) GRC/IRM",
      "local": "Brasil",
      "url": "https://aircompany.gupy.io/jobs/13062517",
      "remoto": true,
@@ -5081,15 +5224,6 @@
      "publicada": "2026-12-30",
      "empresa": "Air Company",
      "pagina": "https://aircompany.gupy.io/"
-    },
-    {
-     "titulo": "Coordenação de Prevenção a Fraudes",
-     "local": "São Paulo, São Paulo, Brasil",
-     "url": "https://vemproitau.gupy.io/jobs/12664091",
-     "ciber": true,
-     "publicada": "2026-10-02",
-     "empresa": "Itaú Unibanco",
-     "pagina": "https://vemproitau.gupy.io/"
     },
     {
      "titulo": "Coordenação de Segurança da Informação - Foco DevSecOps",
@@ -5191,6 +5325,15 @@
      "publicada": "2026-12-23",
      "empresa": "TIM Brasil",
      "pagina": "https://vemprotime.gupy.io/"
+    },
+    {
+     "titulo": "CYBERSECURITY ENGINEERING SPECIALIST | Híbrido (Belo Horizonte ou São Paulo)",
+     "local": "São Paulo, São Paulo, Brasil",
+     "url": "https://localiza.gupy.io/jobs/12914006",
+     "ciber": true,
+     "publicada": "2026-12-31",
+     "empresa": "Localiza&Co",
+     "pagina": "https://localiza.gupy.io/"
     },
     {
      "titulo": "Engenheiro de Segurança da Informação Jr. (AppSec)",
@@ -5303,6 +5446,15 @@
      "pagina": "https://pulsus.gupy.io/"
     },
     {
+     "titulo": "Especialista DevSecOps",
+     "local": "Fortaleza, Ceará, Brasil",
+     "url": "https://solarcocacola.gupy.io/jobs/11272353",
+     "ciber": true,
+     "publicada": "2026-05-12",
+     "empresa": "Solar Coca-Cola",
+     "pagina": "https://solarcocacola.gupy.io/"
+    },
+    {
      "titulo": "Especialista DevSecOps - Esteiras de Desenvolvimento com IA",
      "local": "São Paulo, São Paulo, Brasil",
      "url": "https://gruposysmap.gupy.io/jobs/12908094",
@@ -5355,6 +5507,16 @@
      "publicada": "2026-12-28",
      "empresa": "Banco Industrial do Brasil",
      "pagina": "https://bib.gupy.io/"
+    },
+    {
+     "titulo": "Especialista em Segurança da Informação (Governança)",
+     "local": "Brasil",
+     "url": "https://atlas-governance.gupy.io/jobs/13074167",
+     "remoto": true,
+     "ciber": true,
+     "publicada": "2026-12-30",
+     "empresa": "Atlas Governance",
+     "pagina": "https://atlas-governance.gupy.io/"
     },
     {
      "titulo": "Especialista em Segurança da Informação (GRC) | TRACK&FIELD | São Paulo",
@@ -5676,7 +5838,7 @@
      "pagina": "https://vagaslogicalisbrasil.gupy.io/"
     },
     {
-     "titulo": "Supervisão de Atendimento - Central Cartão (Prevenção à Fraude)",
+     "titulo": "Supervisão de Atendimento - Central Cartão (Prevenção à Fraude - Madrugada)",
      "local": "São Paulo, São Paulo, Brasil",
      "url": "https://porto.gupy.io/jobs/13008780",
      "ciber": true,
@@ -5705,7 +5867,7 @@
    ]
   },
   "solides": {
-   "lido": "2026-12-30",
+   "lido": "2026-12-31",
    "vagas": [
     {
      "titulo": "[Banco de Talentos] Analista de Segurança da Informação Pleno",
@@ -6477,18 +6639,8 @@
    ]
   },
   "inhire": {
-   "lido": "2026-12-30",
+   "lido": "2026-12-31",
    "vagas": [
-    {
-     "titulo": "[Tecnologia] Gerente de Segurança da Informação| GRC e IAM",
-     "local": "São Paulo, SP, BR",
-     "url": "https://contabilizei.inhire.app/vagas/cf72ac56-b9b8-47f8-91e6-ee67b2400121/tecnologia-gerente-de-seguranca-da-informacao-grc-e-iam",
-     "ciber": true,
-     "empresa": "Contabilizei",
-     "pagina": "https://contabilizei.inhire.app/vagas",
-     "publicada": "2026-08-04",
-     "atualizada": "2026-09-28"
-    },
     {
      "titulo": "309893 - Analista de Cibersegurança Sênior",
      "local": "São Paulo, SP, BR",
@@ -6658,7 +6810,8 @@
      "ciber": true,
      "empresa": "Clavis",
      "pagina": "https://clavis.inhire.app/vagas",
-     "publicada": "2026-12-29"
+     "publicada": "2026-12-29",
+     "atualizada": "2026-12-30"
     },
     {
      "titulo": "Analista de Operações de Segurança - Defesa/MSS (Presencial São Paulo/SP)",
@@ -6667,7 +6820,8 @@
      "ciber": true,
      "empresa": "Clavis",
      "pagina": "https://clavis.inhire.app/vagas",
-     "publicada": "2026-12-29"
+     "publicada": "2026-12-29",
+     "atualizada": "2026-12-30"
     },
     {
      "titulo": "ANALISTA DE PREVENÇÃO A FRAUDES SÊNIOR",
@@ -6969,7 +7123,7 @@
      "empresa": "Clavis",
      "pagina": "https://clavis.inhire.app/vagas",
      "publicada": "2026-10-21",
-     "atualizada": "2026-12-07"
+     "atualizada": "2026-12-30"
     },
     {
      "titulo": "Arquiteto de Segurança da Informação",
@@ -7320,15 +7474,6 @@
      "atualizada": "2026-12-02"
     },
     {
-     "titulo": "Incident Response Analyst Pleno",
-     "local": "São Paulo, SP, BR",
-     "url": "https://aarin.inhire.app/vagas/5a5de2fe-7e8b-44cb-9164-63576c68cc74/incident-response-analyst-pleno",
-     "ciber": true,
-     "empresa": "Aarin Techfin",
-     "pagina": "https://aarin.inhire.app/vagas",
-     "publicada": "2026-12-28"
-    },
-    {
      "titulo": "Red Team Specialist",
      "local": "BR",
      "url": "https://frete.inhire.app/vagas/ec96287d-02f0-409b-9bb1-5e6a25ce6686/red-team-specialist",
@@ -7338,18 +7483,6 @@
      "pagina": "https://frete.inhire.app/vagas",
      "publicada": "2026-12-11",
      "atualizada": "2026-12-16"
-    },
-    {
-     "titulo": "Security Operations Jr - DevSecOps",
-     "local": "BR",
-     "url": "https://frete.inhire.app/vagas/deaf5d0d-a161-4257-9d3f-cb98ab28da05/security-operations-jr-devsecops",
-     "remoto": true,
-     "ciber": true,
-     "entrada": true,
-     "empresa": "frete.com",
-     "pagina": "https://frete.inhire.app/vagas",
-     "publicada": "2026-11-30",
-     "atualizada": "2026-12-22"
     },
     {
      "titulo": "Senior Application Security",
