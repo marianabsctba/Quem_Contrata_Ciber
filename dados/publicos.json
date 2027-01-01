@@ -1,6 +1,6 @@
 {
  "concursos": {
-  "lido": "2026-12-31",
+  "lido": "2027-01-01",
   "prazos": {
    "cdhu-2026": {
     "fim": "2027-02-18",
@@ -56,72 +56,72 @@
   ]
  },
  "bolsas": {
-  "lido": "2026-12-31",
-  "olhadas": 91,
+  "lido": "2027-01-01",
+  "olhadas": 87,
   "itens": []
  },
  "murais": {
-  "lido": "2026-12-31",
+  "lido": "2027-01-01",
   "fontes": {
-   "ufmg": "2026-12-31",
-   "icmc": "2026-12-31",
-   "unb": "2026-12-31",
-   "smartness": "2026-12-31",
-   "ufrn": "2026-12-31",
-   "cnpq": "2026-12-31",
-   "iacr": "2026-12-31",
-   "rnp": "2026-12-31",
-   "cpqd": "2026-12-31",
-   "each": "2026-12-31",
-   "facepe": "2026-12-31",
-   "facti": "2026-12-31",
-   "fapesc": "2026-12-31",
-   "finatec": "2026-12-31",
-   "ime": "2026-12-31",
-   "larc": "2026-12-31",
-   "lsitec": "2026-12-31",
-   "poli": "2026-12-31",
-   "pucrio": "2026-12-31",
-   "rnpnoticias": "2026-12-31",
-   "sbc": "2026-12-31",
-   "cimatec": "2026-12-31",
-   "uece": "2026-12-31",
-   "uerj": "2026-12-31",
-   "ufc": "2026-12-31",
-   "great": "2026-12-31",
-   "insight": "2026-12-31",
-   "ufcg": "2026-12-31",
-   "ufersa": "2026-12-31",
-   "uffic": "2026-12-31",
-   "uff": "2026-12-31",
-   "ufjf": "2026-12-31",
-   "ufjfpos": "2026-12-31",
-   "ufms": "2026-12-31",
-   "ufpb": "2026-12-31",
+   "ufmg": "2027-01-01",
+   "icmc": "2027-01-01",
+   "unb": "2027-01-01",
+   "smartness": "2027-01-01",
+   "ufrn": "2027-01-01",
+   "cnpq": "2027-01-01",
+   "iacr": "2027-01-01",
+   "rnp": "2027-01-01",
+   "cpqd": "2027-01-01",
+   "each": "2027-01-01",
+   "facepe": "2027-01-01",
+   "facti": "2027-01-01",
+   "fapesc": "2027-01-01",
+   "finatec": "2027-01-01",
+   "ime": "2027-01-01",
+   "larc": "2027-01-01",
+   "lsitec": "2027-01-01",
+   "poli": "2027-01-01",
+   "pucrio": "2027-01-01",
+   "rnpnoticias": "2027-01-01",
+   "sbc": "2027-01-01",
+   "cimatec": "2027-01-01",
+   "uece": "2027-01-01",
+   "uerj": "2027-01-01",
+   "ufc": "2027-01-01",
+   "great": "2027-01-01",
+   "insight": "2027-01-01",
+   "ufcg": "2027-01-01",
+   "ufersa": "2027-01-01",
+   "uffic": "2027-01-01",
+   "uff": "2027-01-01",
+   "ufjf": "2027-01-01",
+   "ufjfpos": "2027-01-01",
+   "ufms": "2027-01-01",
+   "ufpb": "2027-01-01",
    "ufpe": "2026-12-31",
-   "ufpel": "2026-12-31",
-   "ufpr": "2026-12-31",
-   "ufrgs": "2026-12-31",
-   "ufrgspos": "2026-12-31",
-   "ufrrj": "2026-12-31",
+   "ufpel": "2027-01-01",
+   "ufpr": "2027-01-01",
+   "ufrgs": "2027-01-01",
+   "ufrgspos": "2027-01-01",
+   "ufrrj": "2027-01-01",
    "ufsc": "2026-12-31",
    "ufscine": "2026-12-31",
    "labsec": "2026-12-31",
-   "ufv": "2026-12-31",
-   "unbcic": "2026-12-31",
-   "unbdpg": "2026-12-31",
-   "unbppee": "2026-12-31",
-   "unicamp": "2026-12-31"
+   "ufv": "2027-01-01",
+   "unbcic": "2027-01-01",
+   "unbdpg": "2027-01-01",
+   "unbppee": "2027-01-01",
+   "unicamp": "2027-01-01"
   },
-  "olhadas": 72,
+  "olhadas": 70,
   "itens": [
    {
     "mural": "ufmg",
-    "titulo": "Bolsa de pesquisa – Mestrando (Direito) – Segurança Cibernética e LGPD no Combate ao Crime Organizado – Projeto GSI/MPMG",
+    "titulo": "Bolsas de Iniciação Científica (IC) – Projeto de Detecção de Golpes Digitais",
     "onde": "UFMG, Ciência da Computação",
     "cidade": "Belo Horizonte",
-    "link": "https://dcc.ufmg.br/oportunidade/bolsa-de-pesquisa-mestrando-direito-seguranca-cibernetica-e-lgpd-no-combate-ao-crime-organizado-projeto-gsi-mpmg/",
-    "publicada": "2025-09-11"
+    "link": "https://dcc.ufmg.br/oportunidade/bolsas-de-iniciacao-cientifica-ic-projeto-de-deteccao-de-golpes-digitais/",
+    "publicada": "2026-08-21"
    },
    {
     "mural": "ufmg",
@@ -141,19 +141,19 @@
    },
    {
     "mural": "ufmg",
-    "titulo": "Bolsas de Iniciação Científica (IC) – Projeto de Detecção de Golpes Digitais",
-    "onde": "UFMG, Ciência da Computação",
-    "cidade": "Belo Horizonte",
-    "link": "https://dcc.ufmg.br/oportunidade/bolsas-de-iniciacao-cientifica-ic-projeto-de-deteccao-de-golpes-digitais/",
-    "publicada": "2026-08-21"
-   },
-   {
-    "mural": "ufmg",
     "titulo": "Postdoctoral Fellowship – Open Positions in Cybersecurity",
     "onde": "UFMG, Ciência da Computação",
     "cidade": "Belo Horizonte",
     "link": "https://dcc.ufmg.br/oportunidade/postdoctoral-fellowship-open-positions-in-cybersecurity/",
     "publicada": "2022-09-22"
+   },
+   {
+    "mural": "ufmg",
+    "titulo": "Bolsa de pesquisa – Mestrando (Direito) – Segurança Cibernética e LGPD no Combate ao Crime Organizado – Projeto GSI/MPMG",
+    "onde": "UFMG, Ciência da Computação",
+    "cidade": "Belo Horizonte",
+    "link": "https://dcc.ufmg.br/oportunidade/bolsa-de-pesquisa-mestrando-direito-seguranca-cibernetica-e-lgpd-no-combate-ao-crime-organizado-projeto-gsi-mpmg/",
+    "publicada": "2025-09-11"
    },
    {
     "mural": "icmc",
@@ -207,7 +207,7 @@
   ]
  },
  "paginas": {
-  "lido": "2026-12-31",
+  "lido": "2027-01-01",
   "itens": {
    "anpd-2026": {
     "link": "ok"
@@ -251,7 +251,8 @@
     "inicio": "2026-03-05"
    },
    "bloomberg-phd": {
-    "link": "sem-leitura"
+    "link": "ok",
+    "fim": "2026-07-17"
    },
    "kunumi-ufmg": {
     "link": "ok"
@@ -278,7 +279,7 @@
     "link": "sem-leitura"
    },
    "motorola-uea": {
-    "link": "ok"
+    "link": "sem-leitura"
    },
    "usp-larc": {
     "link": "ok"
@@ -298,7 +299,7 @@
   }
  },
  "noticias": {
-  "lido": "2026-12-31",
+  "lido": "2027-01-01",
   "itens": [
    {
     "titulo": "Evento reúne universidades e Clavis para discutir tópicos emergentes em cibersegurança",
